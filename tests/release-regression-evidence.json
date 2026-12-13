@@ -1,0 +1,22 @@
+{
+  "engineBlob": "697c8d64078b47fe027ca614eea68b729c95fa0c",
+  "results": [
+    {
+      "path": "tests/launch-smoke.cjs",
+      "logs": [
+        "3708 assertions passed",
+        "54 mystery and save regression cases passed",
+        "36 expansion assertions passed"
+      ],
+      "pass": true
+    },
+    {
+      "path": "tests/progression-save-regression.cjs",
+      "logs": [
+        "348 progression and save assertions passed"
+      ],
+      "pass": true
+    }
+  ],
+  "limitations": "Simulated DOM and storage only; real browser, device, audio, human playtest and deferred balance remain open."
+}
