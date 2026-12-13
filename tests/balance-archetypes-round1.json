@@ -1,0 +1,3335 @@
+{
+  "engineBlob": "4814924623aa2332396f660e86c92046f710fa26",
+  "seeds": [
+    1601,
+    1612
+  ],
+  "builds": [
+    [
+      [
+        "Temporal Striker",
+        "repeat",
+        "clock",
+        "pierce",
+        "storm"
+      ],
+      [
+        "Timekeeper",
+        "delay",
+        "freeze",
+        "ward",
+        "riposte"
+      ],
+      [
+        "Endless Cycle",
+        "rewind",
+        "mirror",
+        "spark",
+        "omen"
+      ]
+    ],
+    [
+      [
+        "Crimson Weaver",
+        "thread",
+        "sew",
+        "curse"
+      ],
+      [
+        "Blood Reaper",
+        "harvest",
+        "drain",
+        "pierce"
+      ],
+      [
+        "Blood Guardian",
+        "knot",
+        "mend",
+        "ward",
+        "riposte"
+      ]
+    ],
+    [
+      [
+        "Iron Juggernaut",
+        "rage",
+        "repeat",
+        "storm"
+      ],
+      [
+        "Armor Breaker",
+        "quake",
+        "crush",
+        "pierce"
+      ],
+      [
+        "Eternal Bastion",
+        "stance",
+        "rush",
+        "ward",
+        "riposte"
+      ]
+    ],
+    [
+      [
+        "Mirror Sentinel",
+        "reflect",
+        "ward",
+        "riposte"
+      ],
+      [
+        "Prismblade",
+        "prism",
+        "pierce",
+        "storm"
+      ],
+      [
+        "Infinite Reflection",
+        "double",
+        "spark",
+        "omen",
+        "reflect"
+      ]
+    ],
+    [
+      [
+        "Eternal Bloom",
+        "seed",
+        "mend",
+        "riposte"
+      ],
+      [
+        "Thornwarden",
+        "thorn",
+        "curse",
+        "pierce"
+      ],
+      [
+        "Nature's Bulwark",
+        "bark",
+        "ward",
+        "riposte",
+        "aegis"
+      ]
+    ],
+    [
+      [
+        "Gravity Master",
+        "gravity",
+        "ward",
+        "riposte"
+      ],
+      [
+        "Astral Surge",
+        "collapse",
+        "storm",
+        "pierce"
+      ],
+      [
+        "Orbital Engine",
+        "orbit",
+        "spark",
+        "omen",
+        "feint"
+      ]
+    ]
+  ],
+  "summary": [
+    {
+      "name": "Temporal Striker",
+      "wins": 6,
+      "focused": 64,
+      "focusedWins": 6
+    },
+    {
+      "name": "Timekeeper",
+      "wins": 2,
+      "focused": 65,
+      "focusedWins": 2
+    },
+    {
+      "name": "Endless Cycle",
+      "wins": 7,
+      "focused": 56,
+      "focusedWins": 7
+    },
+    {
+      "name": "Crimson Weaver",
+      "wins": 4,
+      "focused": 42,
+      "focusedWins": 4
+    },
+    {
+      "name": "Blood Reaper",
+      "wins": 3,
+      "focused": 60,
+      "focusedWins": 3
+    },
+    {
+      "name": "Blood Guardian",
+      "wins": 6,
+      "focused": 52,
+      "focusedWins": 6
+    },
+    {
+      "name": "Iron Juggernaut",
+      "wins": 2,
+      "focused": 32,
+      "focusedWins": 1
+    },
+    {
+      "name": "Armor Breaker",
+      "wins": 0,
+      "focused": 63,
+      "focusedWins": 0
+    },
+    {
+      "name": "Eternal Bastion",
+      "wins": 12,
+      "focused": 58,
+      "focusedWins": 12
+    },
+    {
+      "name": "Mirror Sentinel",
+      "wins": 7,
+      "focused": 51,
+      "focusedWins": 7
+    },
+    {
+      "name": "Prismblade",
+      "wins": 3,
+      "focused": 49,
+      "focusedWins": 3
+    },
+    {
+      "name": "Infinite Reflection",
+      "wins": 28,
+      "focused": 55,
+      "focusedWins": 28
+    },
+    {
+      "name": "Eternal Bloom",
+      "wins": 7,
+      "focused": 69,
+      "focusedWins": 7
+    },
+    {
+      "name": "Thornwarden",
+      "wins": 4,
+      "focused": 51,
+      "focusedWins": 4
+    },
+    {
+      "name": "Nature's Bulwark",
+      "wins": 3,
+      "focused": 46,
+      "focusedWins": 3
+    },
+    {
+      "name": "Gravity Master",
+      "wins": 3,
+      "focused": 45,
+      "focusedWins": 3
+    },
+    {
+      "name": "Astral Surge",
+      "wins": 8,
+      "focused": 31,
+      "focusedWins": 8
+    },
+    {
+      "name": "Orbital Engine",
+      "wins": 10,
+      "focused": 57,
+      "focusedWins": 10
+    }
+  ],
+  "rows": [
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        4,
+        2,
+        2
+      ],
+      "focused": 11,
+      "focusedWins": 2,
+      "counts": {
+        "pierce": 31,
+        "repeat": 18,
+        "clock": 26,
+        "spark": 7,
+        "delay": 3,
+        "feint": 2,
+        "mirror": 4,
+        "storm": 5,
+        "omen": 6,
+        "legendU2": 1,
+        "riposte": 2,
+        "mend": 2,
+        "legend0_0": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        5,
+        3,
+        3
+      ],
+      "focused": 11,
+      "focusedWins": 3,
+      "counts": {
+        "pierce": 33,
+        "repeat": 25,
+        "clock": 31,
+        "spark": 8,
+        "delay": 3,
+        "storm": 15,
+        "omen": 7,
+        "feint": 2,
+        "legendU2": 1,
+        "riposte": 2,
+        "mend": 3,
+        "freeze": 1,
+        "legend0_0": 1,
+        "mirror": 2
+      }
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        5,
+        3,
+        1
+      ],
+      "focused": 11,
+      "focusedWins": 1,
+      "counts": {
+        "pierce": 38,
+        "repeat": 34,
+        "clock": 25,
+        "storm": 9,
+        "mirror": 1,
+        "delay": 4,
+        "spark": 3,
+        "omen": 5,
+        "legend0_0": 1,
+        "feint": 1,
+        "riposte": 1,
+        "legendU2": 3
+      }
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        5,
+        0,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 29,
+        "repeat": 21,
+        "clock": 17,
+        "storm": 6,
+        "delay": 4,
+        "myth0_1": 1,
+        "feint": 4,
+        "riposte": 2,
+        "omen": 4,
+        "legend0_0": 1,
+        "mirror": 1,
+        "legendU2": 2
+      }
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        5,
+        1,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 28,
+        "repeat": 15,
+        "clock": 22,
+        "storm": 10,
+        "delay": 4,
+        "spark": 3,
+        "omen": 5,
+        "riposte": 1,
+        "mend": 1,
+        "feint": 3,
+        "mirror": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        4,
+        1,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 24,
+        "repeat": 13,
+        "clock": 20,
+        "storm": 11,
+        "mirror": 4,
+        "delay": 6,
+        "spark": 5,
+        "omen": 4,
+        "riposte": 2,
+        "feint": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        7,
+        4,
+        0
+      ],
+      "focused": 12,
+      "focusedWins": 0,
+      "counts": {
+        "feint": 2,
+        "riposte": 33,
+        "mend": 12,
+        "pierce": 4,
+        "spark": 18,
+        "repeat": 6,
+        "ward": 29,
+        "delay": 35,
+        "omen": 24,
+        "freeze": 19,
+        "mirror": 7,
+        "legend0_2": 3,
+        "legendU0": 1,
+        "legendU5": 1,
+        "legendU2": 1,
+        "legendU1": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        7,
+        2,
+        0
+      ],
+      "focused": 12,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 37,
+        "ward": 13,
+        "delay": 33,
+        "spark": 9,
+        "omen": 16,
+        "freeze": 22,
+        "mirror": 10,
+        "mend": 8,
+        "clock": 1,
+        "repeat": 2,
+        "aegis": 2,
+        "legendU3": 1,
+        "legendU0": 2,
+        "pierce": 2,
+        "legend0_2": 1,
+        "legendU5": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        6,
+        1,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 20,
+        "ward": 17,
+        "delay": 21,
+        "freeze": 12,
+        "spark": 8,
+        "omen": 25,
+        "legendU1": 2,
+        "mirror": 3,
+        "myth0_0": 3,
+        "mend": 8,
+        "repeat": 2,
+        "legendU5": 1,
+        "feint": 1,
+        "pierce": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        6,
+        2,
+        1
+      ],
+      "focused": 11,
+      "focusedWins": 1,
+      "counts": {
+        "delay": 25,
+        "repeat": 4,
+        "omen": 26,
+        "riposte": 19,
+        "freeze": 12,
+        "spark": 14,
+        "ward": 12,
+        "mend": 9,
+        "legendU1": 3,
+        "mirror": 3,
+        "myth0_0": 1,
+        "aegis": 2,
+        "pierce": 2,
+        "legendU5": 1,
+        "feint": 1,
+        "myth0_1": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        6,
+        3,
+        1
+      ],
+      "focused": 10,
+      "focusedWins": 1,
+      "counts": {
+        "delay": 44,
+        "repeat": 5,
+        "omen": 34,
+        "riposte": 24,
+        "freeze": 11,
+        "ward": 13,
+        "mend": 8,
+        "pierce": 4,
+        "spark": 16,
+        "legend0_2": 3,
+        "mirror": 4,
+        "myth0_0": 1,
+        "aegis": 1,
+        "legendU1": 1,
+        "feint": 1,
+        "myth0_1": 1,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        5,
+        2,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "delay": 32,
+        "repeat": 5,
+        "riposte": 23,
+        "omen": 18,
+        "ward": 9,
+        "spark": 16,
+        "legendU3": 1,
+        "freeze": 7,
+        "mirror": 5,
+        "legendU1": 1,
+        "mend": 9,
+        "clock": 1,
+        "legendU4": 1,
+        "aegis": 1,
+        "legend0_0": 1,
+        "legend0_2": 1,
+        "pierce": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        7,
+        2,
+        2
+      ],
+      "focused": 9,
+      "focusedWins": 2,
+      "counts": {
+        "omen": 34,
+        "delay": 21,
+        "mend": 17,
+        "spark": 28,
+        "legendU5": 1,
+        "mirror": 26,
+        "rewind": 10,
+        "freeze": 2,
+        "legend0_2": 4,
+        "pierce": 11,
+        "repeat": 3,
+        "clock": 2,
+        "legend0_0": 1,
+        "legendU2": 1,
+        "legend0_1": 1,
+        "legendU0": 1,
+        "riposte": 2,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        5,
+        3,
+        2
+      ],
+      "focused": 9,
+      "focusedWins": 2,
+      "counts": {
+        "omen": 42,
+        "delay": 22,
+        "mend": 18,
+        "spark": 37,
+        "legendU5": 1,
+        "legendU2": 3,
+        "repeat": 3,
+        "pierce": 7,
+        "rewind": 6,
+        "legendU0": 2,
+        "mirror": 21,
+        "freeze": 7,
+        "aegis": 1,
+        "riposte": 2,
+        "legendU4": 1,
+        "legend0_2": 1,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        4,
+        1,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 25,
+        "delay": 14,
+        "legendU4": 3,
+        "mirror": 14,
+        "repeat": 6,
+        "pierce": 7,
+        "mend": 18,
+        "riposte": 8,
+        "spark": 30,
+        "rewind": 13,
+        "legend0_2": 2,
+        "legend0_0": 1,
+        "freeze": 2,
+        "legendU1": 1,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        3,
+        1,
+        1
+      ],
+      "focused": 10,
+      "focusedWins": 1,
+      "counts": {
+        "omen": 27,
+        "delay": 15,
+        "legendU4": 2,
+        "mirror": 21,
+        "freeze": 5,
+        "mend": 15,
+        "spark": 24,
+        "repeat": 3,
+        "riposte": 6,
+        "legend0_0": 1,
+        "rewind": 4,
+        "pierce": 3,
+        "legendU3": 1,
+        "clock": 1,
+        "legend0_2": 1
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        4,
+        2,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "omen": 26,
+        "mend": 18,
+        "clock": 2,
+        "mirror": 19,
+        "spark": 18,
+        "riposte": 4,
+        "myth0_1": 1,
+        "pierce": 3,
+        "rewind": 9,
+        "delay": 18,
+        "freeze": 5,
+        "repeat": 8,
+        "feint": 1,
+        "myth0_0": 1,
+        "legendU4": 1,
+        "legendU3": 1,
+        "legend0_2": 2
+      }
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        2,
+        2,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "delay": 13,
+        "mend": 11,
+        "clock": 4,
+        "omen": 22,
+        "myth0_1": 1,
+        "spark": 24,
+        "mirror": 15,
+        "feint": 3,
+        "freeze": 7,
+        "pierce": 7,
+        "aegis": 1,
+        "rewind": 10,
+        "repeat": 2,
+        "riposte": 2,
+        "legendU3": 2,
+        "legendU2": 2
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        7,
+        5,
+        2
+      ],
+      "focused": 7,
+      "focusedWins": 2,
+      "counts": {
+        "sew": 46,
+        "pierce": 6,
+        "thread": 35,
+        "feint": 2,
+        "spark": 23,
+        "mend": 4,
+        "curse": 7,
+        "riposte": 3,
+        "legendU0": 2,
+        "drain": 6,
+        "legendU4": 2,
+        "omen": 19,
+        "knot": 7,
+        "legendU2": 2,
+        "storm": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        7,
+        2,
+        0
+      ],
+      "focused": 6,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 28,
+        "pierce": 7,
+        "thread": 24,
+        "feint": 4,
+        "spark": 13,
+        "legendU1": 1,
+        "knot": 5,
+        "legend1_2": 1,
+        "drain": 2,
+        "curse": 2,
+        "legendU4": 1,
+        "legendU2": 2,
+        "omen": 9,
+        "riposte": 1,
+        "mend": 1,
+        "storm": 1,
+        "legendU0": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        7,
+        1,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "sew": 30,
+        "pierce": 9,
+        "thread": 22,
+        "omen": 10,
+        "mend": 2,
+        "curse": 5,
+        "feint": 3,
+        "drain": 1,
+        "spark": 5,
+        "storm": 1,
+        "knot": 9,
+        "legendU2": 2,
+        "legendU0": 2,
+        "legend1_2": 1,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        6,
+        1,
+        1
+      ],
+      "focused": 7,
+      "focusedWins": 1,
+      "counts": {
+        "sew": 28,
+        "pierce": 9,
+        "thread": 20,
+        "omen": 10,
+        "mend": 2,
+        "curse": 9,
+        "feint": 3,
+        "drain": 2,
+        "spark": 6,
+        "storm": 1,
+        "knot": 10,
+        "legendU0": 1,
+        "legendU2": 1,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        5,
+        2,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 31,
+        "pierce": 8,
+        "thread": 30,
+        "legendU2": 1,
+        "omen": 12,
+        "feint": 4,
+        "drain": 3,
+        "spark": 10,
+        "curse": 3,
+        "storm": 1,
+        "knot": 9,
+        "mend": 1,
+        "legendU0": 1,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        4,
+        0,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 23,
+        "pierce": 7,
+        "thread": 15,
+        "legendU2": 1,
+        "omen": 5,
+        "feint": 4,
+        "drain": 5,
+        "spark": 10,
+        "curse": 2,
+        "knot": 5,
+        "mend": 1,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        10,
+        3,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 22,
+        "pierce": 35,
+        "drain": 39,
+        "legendU5": 1,
+        "knot": 4,
+        "ward": 4,
+        "harvest": 4,
+        "omen": 30,
+        "spark": 23,
+        "riposte": 3,
+        "legend1_2": 1,
+        "mend": 2,
+        "legendU3": 1,
+        "legend1_1": 1,
+        "aegis": 6,
+        "legendU0": 1,
+        "legendU4": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        9,
+        1,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 16,
+        "pierce": 26,
+        "drain": 33,
+        "legendU5": 1,
+        "knot": 4,
+        "ward": 3,
+        "harvest": 4,
+        "omen": 20,
+        "spark": 16,
+        "riposte": 3,
+        "legend1_2": 1,
+        "mend": 2,
+        "legendU3": 1,
+        "aegis": 5,
+        "legendU0": 1,
+        "legendU4": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        8,
+        5,
+        3
+      ],
+      "focused": 11,
+      "focusedWins": 3,
+      "counts": {
+        "sew": 17,
+        "pierce": 45,
+        "drain": 27,
+        "spark": 39,
+        "thread": 1,
+        "knot": 8,
+        "ward": 4,
+        "omen": 26,
+        "legendU5": 2,
+        "riposte": 1,
+        "legendU1": 2,
+        "legendU3": 2,
+        "legend1_1": 1,
+        "aegis": 5,
+        "harvest": 6,
+        "myth1_0": 1,
+        "mend": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        7,
+        3,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 24,
+        "harvest": 9,
+        "drain": 22,
+        "spark": 23,
+        "aegis": 4,
+        "ward": 4,
+        "omen": 23,
+        "knot": 7,
+        "thread": 2,
+        "sew": 16,
+        "mend": 1,
+        "riposte": 1,
+        "legendU3": 1,
+        "legendU1": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        7,
+        2,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 22,
+        "harvest": 5,
+        "drain": 26,
+        "spark": 24,
+        "aegis": 5,
+        "ward": 3,
+        "omen": 23,
+        "knot": 7,
+        "thread": 2,
+        "sew": 12,
+        "riposte": 1,
+        "legend1_1": 1,
+        "legendU3": 1,
+        "mend": 1,
+        "legendU1": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        6,
+        1,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 21,
+        "harvest": 4,
+        "drain": 21,
+        "spark": 16,
+        "aegis": 7,
+        "ward": 3,
+        "omen": 23,
+        "knot": 3,
+        "thread": 5,
+        "sew": 13,
+        "riposte": 1,
+        "legend1_1": 1,
+        "myth1_2": 1,
+        "legendU1": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        8,
+        4,
+        4
+      ],
+      "focused": 9,
+      "focusedWins": 4,
+      "counts": {
+        "sew": 30,
+        "riposte": 6,
+        "ward": 13,
+        "omen": 28,
+        "mend": 36,
+        "knot": 33,
+        "spark": 29,
+        "legend1_2": 2,
+        "legendU5": 1,
+        "pierce": 1,
+        "thread": 3,
+        "legendU4": 1,
+        "drain": 3,
+        "legendU2": 3
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        7,
+        4,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "sew": 22,
+        "riposte": 6,
+        "ward": 6,
+        "omen": 25,
+        "mend": 32,
+        "knot": 35,
+        "spark": 22,
+        "legend1_2": 1,
+        "thread": 4,
+        "legendU4": 1,
+        "pierce": 1,
+        "drain": 1,
+        "legendU2": 3
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        8,
+        2,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 14,
+        "riposte": 7,
+        "ward": 8,
+        "omen": 21,
+        "knot": 33,
+        "mend": 30,
+        "spark": 25,
+        "feint": 1,
+        "thread": 2,
+        "myth1_0": 1,
+        "pierce": 2,
+        "drain": 2,
+        "legendU0": 1,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        8,
+        3,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "sew": 14,
+        "riposte": 10,
+        "ward": 6,
+        "omen": 14,
+        "knot": 36,
+        "mend": 27,
+        "spark": 31,
+        "myth1_0": 1,
+        "thread": 3,
+        "feint": 2,
+        "pierce": 2,
+        "legendU0": 1,
+        "drain": 2,
+        "myth1_1": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        6,
+        2,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 11,
+        "riposte": 8,
+        "ward": 3,
+        "omen": 8,
+        "knot": 26,
+        "mend": 24,
+        "spark": 25,
+        "myth1_0": 1,
+        "thread": 3,
+        "pierce": 2,
+        "legendU0": 1,
+        "drain": 1,
+        "myth1_1": 1,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        8,
+        2,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "sew": 9,
+        "riposte": 3,
+        "ward": 5,
+        "omen": 12,
+        "knot": 36,
+        "mend": 31,
+        "spark": 20,
+        "thread": 4,
+        "legend1_0": 1,
+        "pierce": 3,
+        "myth1_1": 1,
+        "legendU0": 1,
+        "drain": 1,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        8,
+        3,
+        1
+      ],
+      "focused": 6,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 5,
+        "pierce": 13,
+        "rage": 23,
+        "storm": 33,
+        "stance": 10,
+        "spark": 10,
+        "omen": 23,
+        "aegis": 1,
+        "crush": 11,
+        "feint": 3,
+        "mend": 3,
+        "rush": 1,
+        "quake": 2,
+        "legendU4": 2
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        7,
+        1,
+        0
+      ],
+      "focused": 3,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 5,
+        "rage": 20,
+        "spark": 18,
+        "crush": 7,
+        "stance": 4,
+        "storm": 11,
+        "pierce": 7,
+        "omen": 9,
+        "mend": 4,
+        "rush": 3,
+        "quake": 5,
+        "feint": 1,
+        "legendU4": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        8,
+        4,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 6,
+        "rage": 29,
+        "pierce": 14,
+        "storm": 25,
+        "spark": 20,
+        "stance": 6,
+        "omen": 16,
+        "rush": 4,
+        "legend2_0": 1,
+        "crush": 7,
+        "mend": 3,
+        "quake": 5,
+        "legendU4": 2,
+        "feint": 2,
+        "legend2_2": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        7,
+        2,
+        0
+      ],
+      "focused": 5,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 6,
+        "rage": 10,
+        "pierce": 13,
+        "legendU0": 1,
+        "spark": 10,
+        "storm": 26,
+        "stance": 10,
+        "omen": 12,
+        "rush": 3,
+        "legend2_0": 1,
+        "myth2_1": 2,
+        "mend": 3,
+        "quake": 6,
+        "legendU4": 1,
+        "crush": 4,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        6,
+        2,
+        0
+      ],
+      "focused": 5,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 4,
+        "rage": 12,
+        "pierce": 14,
+        "legendU0": 1,
+        "spark": 13,
+        "storm": 22,
+        "stance": 4,
+        "omen": 11,
+        "rush": 5,
+        "legend2_0": 1,
+        "mend": 3,
+        "quake": 6,
+        "legendU4": 1,
+        "crush": 3,
+        "feint": 2
+      }
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        5,
+        1,
+        1
+      ],
+      "focused": 6,
+      "focusedWins": 1,
+      "counts": {
+        "riposte": 3,
+        "rage": 13,
+        "pierce": 11,
+        "legendU0": 1,
+        "spark": 15,
+        "storm": 19,
+        "quake": 6,
+        "stance": 4,
+        "omen": 8,
+        "crush": 3,
+        "rush": 5,
+        "legend2_0": 1,
+        "mend": 3,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        8,
+        6,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 4,
+        "pierce": 33,
+        "crush": 41,
+        "spark": 22,
+        "omen": 21,
+        "ward": 8,
+        "stance": 27,
+        "quake": 10,
+        "mend": 4,
+        "rush": 1,
+        "legend2_1": 2,
+        "aegis": 9,
+        "rage": 1,
+        "legendU2": 1,
+        "legendU3": 1,
+        "legendU5": 2
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        9,
+        5,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 4,
+        "crush": 37,
+        "pierce": 31,
+        "spark": 21,
+        "omen": 16,
+        "aegis": 11,
+        "quake": 11,
+        "stance": 25,
+        "rush": 1,
+        "ward": 8,
+        "legend2_1": 1,
+        "rage": 2,
+        "mend": 2,
+        "feint": 1,
+        "legendU2": 1,
+        "legendU3": 1,
+        "legendU0": 1,
+        "legendU5": 2
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        9,
+        2,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 5,
+        "crush": 29,
+        "pierce": 24,
+        "spark": 11,
+        "stance": 18,
+        "omen": 22,
+        "rush": 1,
+        "ward": 4,
+        "legendU2": 2,
+        "aegis": 6,
+        "quake": 6,
+        "rage": 1,
+        "legend2_0": 1,
+        "myth2_0": 1,
+        "feint": 1,
+        "legendU1": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        10,
+        5,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 7,
+        "crush": 38,
+        "pierce": 28,
+        "spark": 18,
+        "stance": 30,
+        "omen": 26,
+        "rush": 1,
+        "ward": 5,
+        "legendU2": 3,
+        "aegis": 6,
+        "mend": 1,
+        "myth2_1": 1,
+        "quake": 7,
+        "rage": 1,
+        "legend2_0": 1,
+        "legendU3": 1,
+        "legendU1": 1,
+        "legend2_1": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        8,
+        4,
+        0
+      ],
+      "focused": 11,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 2,
+        "crush": 31,
+        "pierce": 24,
+        "spark": 17,
+        "stance": 23,
+        "omen": 15,
+        "rush": 1,
+        "legendU2": 1,
+        "mend": 3,
+        "ward": 3,
+        "quake": 7,
+        "legendU1": 2,
+        "aegis": 6,
+        "myth2_1": 2,
+        "myth2_0": 2,
+        "legend2_0": 1,
+        "legendU0": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        7,
+        4,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 2,
+        "crush": 19,
+        "pierce": 26,
+        "stance": 25,
+        "omen": 15,
+        "spark": 16,
+        "ward": 5,
+        "mend": 2,
+        "aegis": 5,
+        "rage": 2,
+        "quake": 6,
+        "legendU3": 2,
+        "legend2_0": 1,
+        "myth2_1": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        9,
+        7,
+        5
+      ],
+      "focused": 11,
+      "focusedWins": 5,
+      "counts": {
+        "riposte": 23,
+        "spark": 26,
+        "stance": 33,
+        "omen": 57,
+        "crush": 8,
+        "rage": 15,
+        "rush": 15,
+        "mend": 8,
+        "ward": 20,
+        "legend2_0": 2,
+        "quake": 1,
+        "legendU4": 1,
+        "legend2_2": 1,
+        "pierce": 2
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        10,
+        7,
+        5
+      ],
+      "focused": 11,
+      "focusedWins": 5,
+      "counts": {
+        "riposte": 22,
+        "rage": 13,
+        "rush": 22,
+        "ward": 19,
+        "omen": 51,
+        "mend": 7,
+        "spark": 29,
+        "stance": 40,
+        "crush": 8,
+        "legend2_0": 2,
+        "quake": 1,
+        "legendU2": 1,
+        "pierce": 4,
+        "legendU4": 1,
+        "legend2_2": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        10,
+        5,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "riposte": 18,
+        "rage": 7,
+        "rush": 23,
+        "ward": 18,
+        "omen": 28,
+        "mend": 6,
+        "pierce": 3,
+        "stance": 39,
+        "crush": 7,
+        "myth2_0": 1,
+        "spark": 18,
+        "legendU4": 1,
+        "legendU0": 2,
+        "quake": 1,
+        "legend2_2": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        10,
+        6,
+        0
+      ],
+      "focused": 10,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 17,
+        "rage": 7,
+        "rush": 19,
+        "ward": 16,
+        "omen": 27,
+        "crush": 8,
+        "stance": 56,
+        "spark": 19,
+        "mend": 5,
+        "legendU4": 2,
+        "myth2_1": 1,
+        "quake": 2,
+        "legendU0": 1,
+        "legend2_2": 1,
+        "pierce": 2,
+        "myth2_0": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        8,
+        5,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "riposte": 13,
+        "rage": 8,
+        "rush": 24,
+        "ward": 15,
+        "omen": 23,
+        "crush": 8,
+        "stance": 32,
+        "spark": 14,
+        "pierce": 3,
+        "mend": 4,
+        "myth2_0": 2,
+        "legend2_2": 1,
+        "quake": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        5,
+        3,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "riposte": 13,
+        "rage": 6,
+        "rush": 14,
+        "stance": 20,
+        "omen": 20,
+        "spark": 10,
+        "ward": 13,
+        "pierce": 3,
+        "mend": 1,
+        "crush": 4,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        3,
+        1,
+        1
+      ],
+      "focused": 10,
+      "focusedWins": 1,
+      "counts": {
+        "ward": 15,
+        "reflect": 13,
+        "spark": 11,
+        "riposte": 31,
+        "omen": 12,
+        "storm": 1,
+        "prism": 3,
+        "legend3_2": 1,
+        "pierce": 2,
+        "feint": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        6,
+        3,
+        2
+      ],
+      "focused": 9,
+      "focusedWins": 2,
+      "counts": {
+        "ward": 24,
+        "riposte": 37,
+        "prism": 2,
+        "mend": 1,
+        "spark": 19,
+        "legendU4": 2,
+        "omen": 27,
+        "reflect": 19,
+        "pierce": 9,
+        "legend3_0": 1,
+        "storm": 1,
+        "legendU2": 3
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        5,
+        2,
+        2
+      ],
+      "focused": 10,
+      "focusedWins": 2,
+      "counts": {
+        "ward": 23,
+        "riposte": 38,
+        "prism": 1,
+        "mend": 2,
+        "spark": 14,
+        "pierce": 7,
+        "omen": 20,
+        "reflect": 21,
+        "legend3_2": 1,
+        "feint": 3,
+        "storm": 2,
+        "legendU2": 3,
+        "legendU4": 1,
+        "legend3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        3,
+        2,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "ward": 19,
+        "riposte": 27,
+        "prism": 3,
+        "mend": 1,
+        "spark": 12,
+        "pierce": 5,
+        "omen": 25,
+        "reflect": 12,
+        "legend3_2": 1,
+        "storm": 3,
+        "feint": 2
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        4,
+        1,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "ward": 15,
+        "riposte": 28,
+        "prism": 3,
+        "mend": 1,
+        "spark": 20,
+        "pierce": 4,
+        "omen": 14,
+        "reflect": 13,
+        "legend3_2": 1,
+        "storm": 3,
+        "myth3_1": 1,
+        "legendU2": 1,
+        "feint": 2
+      }
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        0,
+        0,
+        0
+      ],
+      "focused": 6,
+      "focusedWins": 0,
+      "counts": {
+        "ward": 7,
+        "riposte": 12,
+        "prism": 1,
+        "mend": 1,
+        "spark": 12,
+        "omen": 7,
+        "reflect": 8,
+        "pierce": 1,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        9,
+        5,
+        2
+      ],
+      "focused": 9,
+      "focusedWins": 2,
+      "counts": {
+        "pierce": 72,
+        "omen": 35,
+        "prism": 33,
+        "storm": 9,
+        "spark": 27,
+        "mend": 2,
+        "legend3_1": 2,
+        "ward": 6,
+        "aegis": 2,
+        "reflect": 10,
+        "riposte": 1,
+        "legendU3": 2
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        9,
+        4,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "pierce": 54,
+        "omen": 31,
+        "prism": 28,
+        "storm": 11,
+        "spark": 25,
+        "mend": 1,
+        "riposte": 3,
+        "aegis": 5,
+        "reflect": 7,
+        "legendU2": 1,
+        "legend3_2": 1,
+        "ward": 1,
+        "legendU3": 2
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        6,
+        3,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 41,
+        "omen": 25,
+        "prism": 33,
+        "riposte": 4,
+        "storm": 7,
+        "aegis": 5,
+        "spark": 19,
+        "reflect": 10,
+        "mend": 1,
+        "ward": 4,
+        "myth3_0": 2,
+        "legend3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        2,
+        0,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 24,
+        "omen": 22,
+        "prism": 17,
+        "riposte": 2,
+        "storm": 4,
+        "reflect": 4,
+        "myth3_1": 1,
+        "spark": 8,
+        "aegis": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        3,
+        2,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 36,
+        "omen": 22,
+        "prism": 20,
+        "riposte": 3,
+        "storm": 10,
+        "reflect": 4,
+        "myth3_1": 1,
+        "spark": 10,
+        "aegis": 1,
+        "myth3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        3,
+        0,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "pierce": 28,
+        "prism": 23,
+        "spark": 11,
+        "riposte": 1,
+        "omen": 21,
+        "reflect": 3,
+        "legendU1": 1,
+        "storm": 3,
+        "aegis": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        10,
+        9,
+        9
+      ],
+      "focused": 11,
+      "focusedWins": 9,
+      "counts": {
+        "mend": 43,
+        "spark": 65,
+        "reflect": 54,
+        "legendU0": 3,
+        "omen": 64,
+        "double": 34,
+        "prism": 5,
+        "pierce": 20,
+        "legendU5": 1,
+        "riposte": 9,
+        "legend3_2": 3,
+        "legendU4": 7,
+        "feint": 2,
+        "legendU1": 1,
+        "legendU3": 2,
+        "legend3_1": 2,
+        "legendU2": 4,
+        "legend3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        8,
+        6,
+        6
+      ],
+      "focused": 9,
+      "focusedWins": 6,
+      "counts": {
+        "mend": 37,
+        "spark": 43,
+        "reflect": 32,
+        "legendU0": 1,
+        "omen": 45,
+        "double": 24,
+        "prism": 6,
+        "pierce": 23,
+        "legendU5": 1,
+        "legendU2": 3,
+        "riposte": 7,
+        "feint": 1,
+        "legendU4": 3,
+        "legendU3": 1,
+        "legend3_2": 1,
+        "legendU1": 3,
+        "legend3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        6,
+        5,
+        5
+      ],
+      "focused": 10,
+      "focusedWins": 5,
+      "counts": {
+        "mend": 25,
+        "spark": 35,
+        "reflect": 29,
+        "riposte": 9,
+        "omen": 41,
+        "double": 36,
+        "legendU2": 2,
+        "legendU3": 1,
+        "pierce": 12,
+        "legendU4": 2,
+        "feint": 2,
+        "legend3_2": 1,
+        "aegis": 1,
+        "legend3_1": 1,
+        "legend3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        6,
+        5,
+        4
+      ],
+      "focused": 9,
+      "focusedWins": 4,
+      "counts": {
+        "mend": 34,
+        "spark": 38,
+        "reflect": 29,
+        "riposte": 7,
+        "omen": 43,
+        "legend3_0": 2,
+        "prism": 5,
+        "double": 16,
+        "feint": 3,
+        "pierce": 16,
+        "legend3_2": 3,
+        "aegis": 1,
+        "myth3_1": 1,
+        "legendU0": 2,
+        "myth3_0": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        5,
+        4,
+        4
+      ],
+      "focused": 9,
+      "focusedWins": 4,
+      "counts": {
+        "mend": 22,
+        "spark": 37,
+        "reflect": 24,
+        "riposte": 9,
+        "pierce": 13,
+        "double": 15,
+        "omen": 30,
+        "feint": 2,
+        "aegis": 1,
+        "legendU4": 2,
+        "legendU2": 2,
+        "legendU0": 2,
+        "legend3_0": 1,
+        "legend3_1": 1,
+        "prism": 1,
+        "legend3_2": 1
+      }
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        4,
+        1,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "mend": 13,
+        "spark": 21,
+        "reflect": 11,
+        "riposte": 9,
+        "pierce": 11,
+        "aegis": 2,
+        "omen": 20,
+        "double": 7,
+        "legend3_1": 1,
+        "legend3_2": 1,
+        "legend3_0": 1,
+        "myth3_1": 1,
+        "prism": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        11,
+        8,
+        4
+      ],
+      "focused": 12,
+      "focusedWins": 4,
+      "counts": {
+        "riposte": 100,
+        "mend": 44,
+        "pierce": 21,
+        "spark": 31,
+        "seed": 53,
+        "legend4_0": 2,
+        "omen": 24,
+        "legendU5": 1,
+        "legend4_1": 1,
+        "thorn": 8,
+        "storm": 4,
+        "legendU4": 1,
+        "legend4_2": 1,
+        "bark": 1,
+        "feint": 7,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        11,
+        9,
+        1
+      ],
+      "focused": 12,
+      "focusedWins": 1,
+      "counts": {
+        "riposte": 79,
+        "mend": 62,
+        "pierce": 22,
+        "spark": 43,
+        "seed": 50,
+        "thorn": 11,
+        "omen": 23,
+        "legend4_0": 2,
+        "legendU4": 4,
+        "legend4_2": 1,
+        "feint": 5,
+        "storm": 3,
+        "legend4_1": 1,
+        "legendU2": 1,
+        "bark": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        11,
+        10,
+        0
+      ],
+      "focused": 12,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 36,
+        "mend": 41,
+        "seed": 70,
+        "spark": 38,
+        "thorn": 14,
+        "riposte": 94,
+        "legend4_0": 1,
+        "legendU3": 2,
+        "pierce": 15,
+        "legend4_2": 1,
+        "legendU2": 2,
+        "legend4_1": 1,
+        "storm": 4,
+        "feint": 8,
+        "legendU0": 1,
+        "legendU4": 3,
+        "myth4_0": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        9,
+        7,
+        1
+      ],
+      "focused": 12,
+      "focusedWins": 1,
+      "counts": {
+        "omen": 34,
+        "mend": 37,
+        "seed": 51,
+        "spark": 20,
+        "legendU0": 3,
+        "riposte": 65,
+        "feint": 3,
+        "pierce": 8,
+        "bark": 1,
+        "legendU4": 1,
+        "thorn": 4,
+        "legendU2": 1,
+        "myth4_1": 3,
+        "legend4_0": 2
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        9,
+        5,
+        0
+      ],
+      "focused": 12,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 24,
+        "mend": 35,
+        "seed": 38,
+        "spark": 22,
+        "legendU0": 4,
+        "feint": 5,
+        "pierce": 7,
+        "riposte": 61,
+        "thorn": 6,
+        "legendU2": 1,
+        "legend4_0": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        5,
+        4,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "omen": 22,
+        "riposte": 45,
+        "seed": 39,
+        "thorn": 4,
+        "mend": 18,
+        "feint": 2,
+        "spark": 11,
+        "pierce": 11,
+        "legendU0": 1,
+        "myth4_1": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        9,
+        5,
+        2
+      ],
+      "focused": 10,
+      "focusedWins": 2,
+      "counts": {
+        "thorn": 26,
+        "omen": 48,
+        "spark": 50,
+        "aegis": 13,
+        "pierce": 57,
+        "bark": 8,
+        "legendU1": 3,
+        "legend4_1": 2,
+        "curse": 26,
+        "legendU5": 1,
+        "riposte": 3,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        9,
+        4,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "thorn": 24,
+        "omen": 48,
+        "spark": 47,
+        "aegis": 13,
+        "pierce": 47,
+        "bark": 5,
+        "legendU1": 1,
+        "legendU3": 1,
+        "seed": 1,
+        "curse": 17,
+        "legend4_1": 1,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        9,
+        1,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "thorn": 15,
+        "omen": 47,
+        "spark": 41,
+        "aegis": 4,
+        "legendU1": 1,
+        "pierce": 43,
+        "myth4_0": 1,
+        "bark": 4,
+        "curse": 11,
+        "ward": 2,
+        "legendU5": 1,
+        "legendU3": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        8,
+        3,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "thorn": 17,
+        "omen": 45,
+        "spark": 52,
+        "aegis": 3,
+        "legendU1": 2,
+        "pierce": 36,
+        "myth4_1": 2,
+        "ward": 2,
+        "legendU5": 1,
+        "curse": 3,
+        "bark": 3,
+        "legend4_0": 1,
+        "legendU0": 1,
+        "myth4_0": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        6,
+        5,
+        1
+      ],
+      "focused": 7,
+      "focusedWins": 1,
+      "counts": {
+        "thorn": 25,
+        "omen": 39,
+        "spark": 52,
+        "aegis": 4,
+        "legendU1": 1,
+        "pierce": 38,
+        "myth4_1": 5,
+        "bark": 5,
+        "curse": 10,
+        "ward": 2,
+        "legendU5": 1,
+        "legend4_1": 1,
+        "myth4_0": 3,
+        "riposte": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        3,
+        1,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 28,
+        "riposte": 5,
+        "pierce": 25,
+        "curse": 4,
+        "ward": 1,
+        "spark": 29,
+        "thorn": 12,
+        "aegis": 3,
+        "legendU3": 1,
+        "legend4_1": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        5,
+        2,
+        2
+      ],
+      "focused": 9,
+      "focusedWins": 2,
+      "counts": {
+        "riposte": 33,
+        "bark": 23,
+        "mend": 3,
+        "ward": 9,
+        "pierce": 3,
+        "spark": 42,
+        "omen": 28,
+        "aegis": 7,
+        "feint": 1,
+        "legend4_2": 1,
+        "seed": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        5,
+        2,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 31,
+        "bark": 7,
+        "spark": 44,
+        "riposte": 34,
+        "mend": 3,
+        "seed": 3,
+        "ward": 7,
+        "aegis": 5,
+        "legendU3": 1,
+        "pierce": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        6,
+        3,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "omen": 50,
+        "bark": 27,
+        "spark": 43,
+        "aegis": 8,
+        "riposte": 25,
+        "ward": 11,
+        "pierce": 4,
+        "seed": 6,
+        "legendU2": 1,
+        "thorn": 1,
+        "legendU0": 1,
+        "mend": 1
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        6,
+        2,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 44,
+        "bark": 21,
+        "spark": 46,
+        "aegis": 10,
+        "ward": 6,
+        "riposte": 20,
+        "legendU2": 1,
+        "myth4_1": 1,
+        "seed": 3,
+        "pierce": 2
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        8,
+        4,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 64,
+        "bark": 11,
+        "spark": 56,
+        "myth4_1": 3,
+        "riposte": 22,
+        "mend": 5,
+        "feint": 1,
+        "aegis": 14,
+        "seed": 2,
+        "legendU1": 1,
+        "legendU2": 1,
+        "ward": 4,
+        "pierce": 3
+      }
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        4,
+        3,
+        0
+      ],
+      "focused": 5,
+      "focusedWins": 0,
+      "counts": {
+        "omen": 39,
+        "riposte": 27,
+        "spark": 32,
+        "bark": 9,
+        "aegis": 9,
+        "mend": 3,
+        "seed": 3,
+        "myth4_1": 1,
+        "ward": 1,
+        "pierce": 3,
+        "feint": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        4,
+        3,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "gravity": 25,
+        "pierce": 6,
+        "spark": 18,
+        "ward": 18,
+        "orbit": 18,
+        "riposte": 27,
+        "omen": 7,
+        "feint": 4,
+        "legend5_0": 3,
+        "legend5_2": 1,
+        "collapse": 1,
+        "legendU4": 1,
+        "legendU0": 1,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        2,
+        2,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "gravity": 17,
+        "pierce": 4,
+        "spark": 13,
+        "ward": 17,
+        "orbit": 8,
+        "riposte": 24,
+        "omen": 5,
+        "feint": 2,
+        "legend5_0": 1,
+        "legendU0": 2,
+        "legendU2": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        3,
+        3,
+        1
+      ],
+      "focused": 8,
+      "focusedWins": 1,
+      "counts": {
+        "gravity": 20,
+        "pierce": 12,
+        "spark": 6,
+        "ward": 20,
+        "orbit": 8,
+        "riposte": 35,
+        "omen": 11,
+        "feint": 3,
+        "collapse": 1,
+        "legendU4": 2,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        0,
+        0,
+        0
+      ],
+      "focused": 6,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 8,
+        "pierce": 4,
+        "spark": 6,
+        "ward": 13,
+        "orbit": 5,
+        "omen": 5,
+        "feint": 1,
+        "storm": 1,
+        "riposte": 8,
+        "legendU2": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        2,
+        1,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 13,
+        "pierce": 6,
+        "spark": 11,
+        "ward": 10,
+        "orbit": 9,
+        "riposte": 18,
+        "omen": 5,
+        "legendU2": 1,
+        "storm": 1,
+        "feint": 1,
+        "legend5_0": 1,
+        "legend5_2": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        1,
+        0,
+        0
+      ],
+      "focused": 7,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 11,
+        "pierce": 5,
+        "spark": 5,
+        "ward": 9,
+        "orbit": 7,
+        "riposte": 16,
+        "omen": 2,
+        "feint": 1,
+        "legend5_0": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        6,
+        4,
+        4
+      ],
+      "focused": 8,
+      "focusedWins": 4,
+      "counts": {
+        "gravity": 7,
+        "pierce": 45,
+        "spark": 23,
+        "omen": 35,
+        "orbit": 29,
+        "storm": 6,
+        "aegis": 3,
+        "collapse": 13,
+        "ward": 1,
+        "legendU2": 2,
+        "mend": 1,
+        "legendU3": 2,
+        "legendU5": 1,
+        "riposte": 1,
+        "legendU0": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        7,
+        3,
+        1
+      ],
+      "focused": 7,
+      "focusedWins": 1,
+      "counts": {
+        "gravity": 4,
+        "pierce": 51,
+        "spark": 18,
+        "omen": 35,
+        "orbit": 25,
+        "storm": 5,
+        "aegis": 2,
+        "collapse": 12,
+        "ward": 5,
+        "legendU2": 2,
+        "mend": 1,
+        "legendU3": 1,
+        "riposte": 1,
+        "legendU0": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        3,
+        3,
+        3
+      ],
+      "focused": 5,
+      "focusedWins": 3,
+      "counts": {
+        "gravity": 7,
+        "pierce": 41,
+        "spark": 10,
+        "orbit": 16,
+        "omen": 26,
+        "collapse": 6,
+        "mend": 1,
+        "ward": 7,
+        "riposte": 3,
+        "storm": 4,
+        "aegis": 2,
+        "myth5_0": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        3,
+        1,
+        0
+      ],
+      "focused": 4,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 10,
+        "pierce": 28,
+        "spark": 11,
+        "orbit": 12,
+        "omen": 18,
+        "collapse": 9,
+        "mend": 1,
+        "ward": 4,
+        "riposte": 2,
+        "storm": 3
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        2,
+        1,
+        0
+      ],
+      "focused": 3,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 5,
+        "pierce": 21,
+        "spark": 19,
+        "collapse": 4,
+        "orbit": 9,
+        "storm": 1,
+        "omen": 11,
+        "mend": 1,
+        "ward": 1,
+        "aegis": 1,
+        "riposte": 3,
+        "myth5_0": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        2,
+        0,
+        0
+      ],
+      "focused": 4,
+      "focusedWins": 0,
+      "counts": {
+        "gravity": 5,
+        "pierce": 25,
+        "spark": 10,
+        "collapse": 5,
+        "orbit": 11,
+        "storm": 1,
+        "omen": 11,
+        "mend": 1,
+        "ward": 1,
+        "aegis": 1,
+        "riposte": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 0,
+      "count": 12,
+      "totals": [
+        6,
+        5,
+        5
+      ],
+      "focused": 11,
+      "focusedWins": 5,
+      "counts": {
+        "feint": 36,
+        "omen": 32,
+        "pierce": 5,
+        "spark": 31,
+        "legendU2": 1,
+        "orbit": 51,
+        "legendU0": 2,
+        "collapse": 2,
+        "gravity": 7,
+        "mend": 11,
+        "legend5_2": 2,
+        "riposte": 4,
+        "legendU4": 1,
+        "legendU5": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 1,
+      "count": 12,
+      "totals": [
+        5,
+        4,
+        4
+      ],
+      "focused": 11,
+      "focusedWins": 4,
+      "counts": {
+        "feint": 30,
+        "omen": 27,
+        "pierce": 6,
+        "spark": 23,
+        "legendU2": 1,
+        "orbit": 37,
+        "legendU0": 1,
+        "collapse": 2,
+        "gravity": 3,
+        "mend": 10,
+        "legend5_2": 1,
+        "legendU4": 2,
+        "riposte": 3,
+        "legendU5": 1,
+        "legend5_0": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 2,
+      "count": 12,
+      "totals": [
+        3,
+        1,
+        1
+      ],
+      "focused": 9,
+      "focusedWins": 1,
+      "counts": {
+        "feint": 21,
+        "omen": 15,
+        "pierce": 1,
+        "mend": 10,
+        "orbit": 14,
+        "legendU2": 2,
+        "spark": 13,
+        "collapse": 2,
+        "gravity": 5,
+        "riposte": 6,
+        "aegis": 1
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 3,
+      "count": 12,
+      "totals": [
+        2,
+        1,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "feint": 24,
+        "omen": 13,
+        "pierce": 2,
+        "collapse": 2,
+        "orbit": 19,
+        "gravity": 5,
+        "mend": 4,
+        "spark": 12,
+        "riposte": 5
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 4,
+      "count": 12,
+      "totals": [
+        2,
+        1,
+        0
+      ],
+      "focused": 9,
+      "focusedWins": 0,
+      "counts": {
+        "feint": 15,
+        "omen": 9,
+        "pierce": 1,
+        "collapse": 1,
+        "orbit": 20,
+        "gravity": 3,
+        "mend": 7,
+        "spark": 16,
+        "legend5_0": 1,
+        "riposte": 2
+      }
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 5,
+      "count": 12,
+      "totals": [
+        1,
+        0,
+        0
+      ],
+      "focused": 8,
+      "focusedWins": 0,
+      "counts": {
+        "feint": 11,
+        "omen": 8,
+        "collapse": 1,
+        "orbit": 13,
+        "gravity": 4,
+        "mend": 5,
+        "spark": 10,
+        "riposte": 2
+      }
+    }
+  ],
+  "limitations": "Focus means at least two distinct target cards acquired; not final deck retention or independent viability proof."
+}
