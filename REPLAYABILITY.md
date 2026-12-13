@@ -10,3 +10,5 @@ Specific set effects, thresholds, encounter frequencies and rewards are provisio
 
 ## Approved discovery introductions
 Secret encounters and convergence bosses must have a dramatic introductory overlay before combat: darkened screen, controlled red glow/pulse (no rapid strobe), magical sigil, explicit discovery announcement, enemy reveal, and dismiss/continue control. Other milestone discoveries (artifact set completion, awakening, mythical unlock, codex discovery) should have distinct readable celebratory notifications. Respect reduced motion, avoid duplicate announcements on resume, and never consume a combat turn. Audio cue optional pending iPhone audio fix.
+
+Visual requirement: replace star/pentagram-style discovery sigils with an original biohazard-inspired three-lobed Convergence Mark. No pentagrams or star-shaped warning symbols. Use controlled crimson pulse, warning text and enemy reveal.
