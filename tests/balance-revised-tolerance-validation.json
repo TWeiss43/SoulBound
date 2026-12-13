@@ -1,0 +1,1308 @@
+{
+  "engineBlob": "01bc95bc3c23e652f47c38fec1e6688d1f8ad653",
+  "seeds": [
+    2501,
+    2525
+  ],
+  "rows": [
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        20,
+        16,
+        14
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        19,
+        14,
+        14
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        16,
+        15,
+        13
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        16,
+        15,
+        14
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        14,
+        11,
+        8
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        13,
+        10,
+        6
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        21,
+        16,
+        7
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        21,
+        20,
+        5
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        20,
+        17,
+        8
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        19,
+        14,
+        5
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        19,
+        15,
+        4
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        16,
+        13,
+        5
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        15,
+        11,
+        8
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        15,
+        12,
+        9
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        15,
+        7,
+        4
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        15,
+        12,
+        3
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        12,
+        7,
+        2
+      ]
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        9,
+        7,
+        3
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        13,
+        2,
+        2
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        14,
+        3,
+        3
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        12,
+        4,
+        1
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        9,
+        6,
+        1
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        8,
+        4,
+        1
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        21,
+        17,
+        10
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        21,
+        19,
+        12
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        20,
+        16,
+        4
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        19,
+        15,
+        4
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        13,
+        4,
+        1
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        16,
+        7,
+        4
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        17,
+        6,
+        2
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        13,
+        4,
+        3
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        13,
+        6,
+        3
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        14,
+        7,
+        4
+      ]
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        11,
+        3,
+        1
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        22,
+        13,
+        7
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        20,
+        11,
+        2
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        19,
+        11,
+        7
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        16,
+        13,
+        5
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        14,
+        9,
+        1
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        10,
+        5,
+        1
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        23,
+        17,
+        10
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        22,
+        16,
+        11
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        17,
+        13,
+        3
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        18,
+        14,
+        4
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        19,
+        15,
+        2
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        18,
+        15,
+        1
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        20,
+        17,
+        11
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        21,
+        18,
+        11
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        21,
+        13,
+        5
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        21,
+        12,
+        6
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        19,
+        14,
+        5
+      ]
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        18,
+        12,
+        1
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        17,
+        14,
+        13
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        17,
+        13,
+        10
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        17,
+        12,
+        9
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        15,
+        10,
+        8
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        15,
+        8,
+        5
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        11,
+        6,
+        0
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        20,
+        14,
+        7
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        18,
+        10,
+        5
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        17,
+        9,
+        1
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        15,
+        7,
+        1
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        14,
+        8,
+        0
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        12,
+        5,
+        0
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        22,
+        18,
+        18
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        19,
+        16,
+        15
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        15,
+        11,
+        10
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        15,
+        10,
+        7
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        16,
+        9,
+        9
+      ]
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        14,
+        7,
+        5
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        22,
+        19,
+        12
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        18,
+        17,
+        9
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        18,
+        12,
+        2
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        13,
+        11,
+        2
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        12,
+        10,
+        3
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        13,
+        7,
+        2
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        18,
+        13,
+        2
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        19,
+        11,
+        1
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        19,
+        11,
+        0
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        17,
+        13,
+        0
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        18,
+        9,
+        0
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        10,
+        4,
+        0
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        22,
+        22,
+        15
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        22,
+        22,
+        6
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        23,
+        18,
+        3
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        19,
+        17,
+        4
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        14,
+        13,
+        1
+      ]
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        14,
+        11,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        12,
+        10,
+        9
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        7,
+        4,
+        4
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        17,
+        11,
+        10
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        13,
+        10,
+        5
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        9,
+        3,
+        1
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        6,
+        4,
+        2
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        7,
+        2,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        7,
+        2,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 0,
+      "count": 25,
+      "totals": [
+        10,
+        9,
+        9
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 1,
+      "count": 25,
+      "totals": [
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 2,
+      "count": 25,
+      "totals": [
+        8,
+        5,
+        5
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 3,
+      "count": 25,
+      "totals": [
+        6,
+        3,
+        0
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 4,
+      "count": 25,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "diff": 5,
+      "count": 25,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "hero": 0,
+      "style": 0,
+      "wins": 46,
+      "passed": 3
+    },
+    {
+      "hero": 0,
+      "style": 1,
+      "wins": 22.666666666666664,
+      "passed": 4
+    },
+    {
+      "hero": 0,
+      "style": 2,
+      "wins": 19.333333333333332,
+      "passed": 14
+    },
+    {
+      "hero": 1,
+      "style": 0,
+      "wins": 6,
+      "passed": 4
+    },
+    {
+      "hero": 1,
+      "style": 1,
+      "wins": 22,
+      "passed": 6
+    },
+    {
+      "hero": 1,
+      "style": 2,
+      "wins": 11.333333333333332,
+      "passed": 13
+    },
+    {
+      "hero": 2,
+      "style": 0,
+      "wins": 15.333333333333332,
+      "passed": 10
+    },
+    {
+      "hero": 2,
+      "style": 1,
+      "wins": 20.666666666666668,
+      "passed": 5
+    },
+    {
+      "hero": 2,
+      "style": 2,
+      "wins": 26,
+      "passed": 2
+    },
+    {
+      "hero": 3,
+      "style": 0,
+      "wins": 30,
+      "passed": 7
+    },
+    {
+      "hero": 3,
+      "style": 1,
+      "wins": 9.333333333333334,
+      "passed": 12
+    },
+    {
+      "hero": 3,
+      "style": 2,
+      "wins": 42.66666666666667,
+      "passed": 3
+    },
+    {
+      "hero": 4,
+      "style": 0,
+      "wins": 20,
+      "passed": 8
+    },
+    {
+      "hero": 4,
+      "style": 1,
+      "wins": 2,
+      "passed": 5
+    },
+    {
+      "hero": 4,
+      "style": 2,
+      "wins": 19.333333333333332,
+      "passed": 5
+    },
+    {
+      "hero": 5,
+      "style": 0,
+      "wins": 18,
+      "passed": 4
+    },
+    {
+      "hero": 5,
+      "style": 1,
+      "wins": 12,
+      "passed": 5
+    },
+    {
+      "hero": 5,
+      "style": 2,
+      "wins": 17.333333333333336,
+      "passed": 4
+    }
+  ],
+  "limitations": "25 seeds per cell; single heuristic policy family; distinct decks and human play not verified"
+}
