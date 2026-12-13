@@ -1,0 +1,634 @@
+{
+  "engineBlob": "fab3e4b5c05bb1e3c64f041ff07bd9d4fbaa13b7",
+  "seeds": [
+    3001,
+    3020
+  ],
+  "rows": [
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        15,
+        12,
+        11
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        16,
+        12,
+        7
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        11,
+        7,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        11,
+        7,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        10,
+        7,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        11,
+        6,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        12,
+        6,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        13,
+        6,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        13,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        12,
+        8,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        13,
+        6,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        11,
+        6,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        12,
+        11,
+        11
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        14,
+        14,
+        12
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        14,
+        11,
+        9
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        13,
+        10,
+        8
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        9,
+        6,
+        3
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        12,
+        8,
+        7
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        15,
+        12,
+        10
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        12,
+        10
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        15,
+        10,
+        5
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        12,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        16,
+        12,
+        6
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        18,
+        8,
+        4
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        15,
+        7,
+        2
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        10,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        17,
+        14,
+        13
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        17,
+        15,
+        13
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        13,
+        11
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        16,
+        9,
+        4
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        12,
+        9,
+        6
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        7,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        8,
+        7,
+        5
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        7,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        9,
+        7,
+        4
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        11,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        8,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        13,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        16,
+        11,
+        3
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        19,
+        10,
+        3
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        18,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        15,
+        6,
+        1
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        16,
+        6,
+        0
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        16,
+        14,
+        13
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        18,
+        15,
+        14
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        13,
+        11
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        15,
+        12,
+        7
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        19,
+        13,
+        8
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        17,
+        11,
+        5
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "name": "control",
+      "wins": [
+        29,
+        12,
+        56
+      ]
+    },
+    {
+      "name": "draw tradeoff",
+      "wins": [
+        34,
+        15,
+        50
+      ]
+    },
+    {
+      "name": "cost tradeoff",
+      "wins": [
+        17,
+        9,
+        58
+      ]
+    }
+  ],
+  "variants": [
+    "control",
+    "Double Image draw upgrade only, block 5, Prism draw 2",
+    "Double Image cost 1 block 6, Prism damage 24"
+  ]
+}
