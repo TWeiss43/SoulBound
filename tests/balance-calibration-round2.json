@@ -1,0 +1,115 @@
+{
+  "engineBlob": "b59b429688f846de1d845642d56da0cae9f9029b",
+  "seeds": [
+    201,
+    204
+  ],
+  "results": [
+    {
+      "name": "act curve",
+      "scale": "scale=1.85+[0,.65,.85][s.act-1]+s.difficulty*.10",
+      "heal": 0.5,
+      "rest": 0.3,
+      "rows": [
+        {
+          "diff": 0,
+          "count": 72,
+          "totals": [
+            62,
+            32,
+            8
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 72,
+          "totals": [
+            48,
+            24,
+            7
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 72,
+          "totals": [
+            30,
+            9,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "healing",
+      "scale": "scale=1.85+[0,.65,.85][s.act-1]+s.difficulty*.10",
+      "heal": 0.35,
+      "rest": 0.25,
+      "rows": [
+        {
+          "diff": 0,
+          "count": 72,
+          "totals": [
+            63,
+            33,
+            12
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 72,
+          "totals": [
+            48,
+            20,
+            2
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 72,
+          "totals": [
+            26,
+            9,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ascension",
+      "scale": "scale=1.85+[0,.65,.85][s.act-1]+s.difficulty*.13",
+      "heal": 0.35,
+      "rest": 0.25,
+      "rows": [
+        {
+          "diff": 0,
+          "count": 72,
+          "totals": [
+            63,
+            33,
+            12
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 72,
+          "totals": [
+            53,
+            20,
+            2
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 72,
+          "totals": [
+            13,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "Four seeds per cell, heuristic policies, three sampled difficulties; experimental only."
+}
