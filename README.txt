@@ -1,0 +1,1 @@
+Soulbound artwork draft. Upload PNG files to repository root. These are cropped generated sheets, not individual high-resolution originals. Some sprites retain halos or background remnants; card illustrations reuse some motifs. Existing game code does not yet reference these files.
