@@ -1,0 +1,2933 @@
+{
+  "engineBlob": "4814924623aa2332396f660e86c92046f710fa26",
+  "seeds": [
+    1801,
+    1812
+  ],
+  "candidatePolicy": "\nrender=()=>{};\nfunction campaign(hero,diff,style,seed){\nlet state=seed>>>0; Math.random=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296};\ndifficulty=diff;start(hero);let cleared=0,steps=0;const focus=[[[\"Temporal Striker\",\"repeat\",\"clock\",\"pierce\",\"storm\"],[\"Timekeeper\",\"delay\",\"freeze\",\"ward\",\"riposte\"],[\"Endless Cycle\",\"rewind\",\"mirror\",\"spark\",\"omen\"]],[[\"Crimson Weaver\",\"thread\",\"sew\",\"curse\"],[\"Blood Reaper\",\"harvest\",\"drain\",\"pierce\"],[\"Blood Guardian\",\"knot\",\"mend\",\"ward\",\"riposte\"]],[[\"Iron Juggernaut\",\"rage\",\"repeat\",\"storm\"],[\"Armor Breaker\",\"quake\",\"crush\",\"pierce\"],[\"Eternal Bastion\",\"stance\",\"rush\",\"ward\",\"riposte\"]],[[\"Mirror Sentinel\",\"reflect\",\"ward\",\"riposte\"],[\"Prismblade\",\"prism\",\"pierce\",\"storm\"],[\"Infinite Reflection\",\"double\",\"spark\",\"omen\",\"reflect\"]],[[\"Eternal Bloom\",\"seed\",\"mend\",\"riposte\"],[\"Thornwarden\",\"thorn\",\"curse\",\"pierce\"],[\"Nature's Bulwark\",\"bark\",\"ward\",\"riposte\",\"aegis\"]],[[\"Gravity Master\",\"gravity\",\"ward\",\"riposte\"],[\"Astral Surge\",\"collapse\",\"storm\",\"pierce\"],[\"Orbital Engine\",\"orbit\",\"spark\",\"omen\",\"feint\"]]][hero][style].slice(1);let acquired=[];\nconst score=id=>{let c=card(id),k=id.replace('+','');return (c[3]*(k==='repeat'?2:k==='storm'?3:1)*(style===0?1.5:1)+c[4]*(style===1?(hero===0?1.1:1.5):.8)+(['rage','stance','seed','thread','sew','knot','orbit','spark','omen','mirror','gravity','freeze','delay'].includes(k)?(style===2?14:11):0)+(['mend','drain'].includes(k)?8:0))/(c[1]||.5)};\nconst best=a=>a.map((v,i)=>[v,i,score(v)+(focus.includes(v.replace('+',''))?4:0)-Math.max(0,s.deck.filter(k=>k.replace('+','')===v.replace('+','')).length-1)*3]).sort((a,b)=>b[2]-a[2])[0];\nwhile(!['dead','victory'].includes(s.screen)){\nif(++steps>20000)throw Error('step limit '+hero+'/'+diff+'/'+seed+' '+s.screen);\nswitch(s.screen){\ncase 'map':{let a=s.map[s.floor].map((t,i)=>({t,i,v:({fight:4,elite:s.hp>s.max*.85?5:1,shop:s.gold>=45?8:1,rest:s.hp<s.max*.75?10:3,event:5,boss:20})[t]+Math.random()*2})).filter(x=>reachable(x.i)).sort((a,b)=>b.v-a.v)[0];choose(a.t,a.i);break}\ncase 'battle':{if(s.charge>=7&&!(s.hero===0&&style===1&&!s.alternateUltimate&&(!['attack','bleed'].includes(intent()[0])||s.weak>=intent()[1]))&&(s.hero!==1||s.enemy.bleed<8||s.enemy.hp>20)){ultimate();break}let [a,n]=intent(),need=['attack','bleed'].includes(a)?Math.max(0,n-s.block-s.weak):0;let p=s.potions.findIndex(k=>k==='heal'?s.hp<=s.max-12:k==='guard'?need>=10:k==='fire'?s.enemy.hp+s.enemy.block<=15||s.kind==='boss':k==='energy'?s.energy===0&&s.hand.length>0:false);if(p>=0){usePotion(p);break}let options=s.hand.map((id,i)=>{let c=card(id),k=id.replace('+',''),d=(c[3]+(c[2]==='attack'?s.str:0))*(k==='repeat'?2:k==='storm'?3:1)+(k==='reflect'?8:0)+(k==='harvest'?2*s.enemy.bleed:0);return {i,v:score(id)+Math.min(need,c[4])*1.8+(k==='reflect'?8:0)+(k==='harvest'?Math.min(30,2*s.enemy.bleed):0)+(k==='thorn'||k==='curse'?4:0)-(c[4]>0&&need===0&&c[3]===0&&!['reflect','mirror','rewind','double','stance','knot'].includes(k)?12:0)-(need===0?c[4]*1.2:0)+(d>=s.enemy.hp+s.enemy.block?100:0)+(['delay','gravity','freeze'].includes(k)?Math.min(need,6)*1.8:0)+(['rage','stance','seed'].includes(k)&&s.enemy.hp>25?8:0),cost:c[1]}}).filter(x=>x.cost<=s.energy&&x.v>0).sort((a,b)=>b.v-a.v);if(options.length)play(options[0].i);else end();break}\ncase 'reward':{let boss=s.kind==='boss';let b=best(s.reward);if(b&&b[2]>=7)acquired.push(b[0]);reward(b&&b[2]>=7?b[0]:null);if(boss)cleared++;break}\ncase 'rest':{let b=best(s.deck.filter(k=>!up(k)));if(s.hp<s.max*.75||!b)heal();else upgrade(s.deck.indexOf(b[0]));break}\ncase 'shop':{let b=best(s.shopStock);if(s.gold>=45&&b&&b[2]>=9){acquired.push(b[0]);buy(b[0]);}else if(s.gold>=60&&s.deck.includes('jab')&&!s.removed&&s.deck.length>8)removeCard(s.deck.indexOf('jab'));else if(s.gold>=30&&s.potions.length<2)buyPotion();else advance();break}\ncase 'event':resolveMystery(s.eventId===2&&s.hp<s.max-15?0:1);break;\ncase 'convergence':declineConvergence();break;\ncase 'evolve':evolve(style===1?0:1);break;\ndefault:throw Error('unknown screen '+s.screen);\n}}\nreturn {cleared,deck:s.deck,acquired,focus};\n}\nreturn campaign;\n",
+  "results": [
+    {
+      "name": "control",
+      "wins": [
+        29,
+        2,
+        15,
+        4,
+        17,
+        11,
+        2,
+        12,
+        16,
+        17,
+        11,
+        25,
+        10,
+        1,
+        4,
+        12,
+        13,
+        30
+      ],
+      "summary": [
+        [
+          156,
+          114,
+          70
+        ],
+        [
+          151,
+          102,
+          56
+        ],
+        [
+          149,
+          89,
+          43
+        ],
+        [
+          119,
+          66,
+          26
+        ],
+        [
+          112,
+          57,
+          20
+        ],
+        [
+          104,
+          49,
+          16
+        ]
+      ],
+      "rows": [
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            11,
+            10,
+            9
+          ],
+          "retained": 11,
+          "retainedWins": 9
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            9,
+            8
+          ],
+          "retained": 11,
+          "retainedWins": 8
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            10,
+            7,
+            5
+          ],
+          "retained": 11,
+          "retainedWins": 5
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            3
+          ],
+          "retained": 10,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            4,
+            2,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            5,
+            4,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            2
+          ],
+          "retained": 10,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            2,
+            0,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            3,
+            2,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            2
+          ],
+          "retained": 11,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            1
+          ],
+          "retained": 8,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            2,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            3,
+            0,
+            0
+          ],
+          "retained": 9,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            4,
+            0,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            9,
+            7
+          ],
+          "retained": 10,
+          "retainedWins": 6
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            8,
+            4
+          ],
+          "retained": 10,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            2
+          ],
+          "retained": 8,
+          "retainedWins": 2
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            10,
+            8,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            4
+          ],
+          "retained": 9,
+          "retainedWins": 4
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            3,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            2
+          ],
+          "retained": 10,
+          "retainedWins": 2
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            7,
+            2,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            4,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            8,
+            2,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            9,
+            2,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            12,
+            11,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            11,
+            8,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            11,
+            8,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            11,
+            9,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            11,
+            7,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            11,
+            8,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            11,
+            7,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            11,
+            7,
+            6
+          ],
+          "retained": 11,
+          "retainedWins": 6
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            4,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            10,
+            5,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            5,
+            4,
+            3
+          ],
+          "retained": 10,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            11,
+            8,
+            7
+          ],
+          "retained": 11,
+          "retainedWins": 7
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            3
+          ],
+          "retained": 8,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            2,
+            1
+          ],
+          "retained": 8,
+          "retainedWins": 1
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            3,
+            0,
+            0
+          ],
+          "retained": 7,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            8,
+            4,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            2
+          ],
+          "retained": 11,
+          "retainedWins": 2
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            7
+          ],
+          "retained": 12,
+          "retainedWins": 7
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            7,
+            7
+          ],
+          "retained": 12,
+          "retainedWins": 7
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            12,
+            9,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            12,
+            10,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            4,
+            2,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            4,
+            2,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            8,
+            3,
+            0
+          ],
+          "retained": 9,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            2,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            2,
+            0,
+            0
+          ],
+          "retained": 6,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            4,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            2,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            4,
+            0,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            4
+          ],
+          "retained": 8,
+          "retainedWins": 4
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            3
+          ],
+          "retained": 8,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            1
+          ],
+          "retained": 8,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            2
+          ],
+          "retained": 8,
+          "retainedWins": 2
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            2
+          ],
+          "retained": 8,
+          "retainedWins": 2
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            1,
+            1,
+            0
+          ],
+          "retained": 6,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            7,
+            5,
+            5
+          ],
+          "retained": 10,
+          "retainedWins": 5
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            4
+          ],
+          "retained": 8,
+          "retainedWins": 4
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            4,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            5,
+            1,
+            1
+          ],
+          "retained": 8,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            9,
+            8
+          ],
+          "retained": 12,
+          "retainedWins": 8
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            7,
+            6
+          ],
+          "retained": 12,
+          "retainedWins": 6
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            8,
+            7,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        }
+      ]
+    },
+    {
+      "name": "combat",
+      "wins": [
+        32,
+        13,
+        15,
+        3,
+        11,
+        9,
+        3,
+        14,
+        10,
+        18,
+        8,
+        24,
+        5,
+        1,
+        4,
+        8,
+        12,
+        11
+      ],
+      "summary": [
+        [
+          156,
+          110,
+          67
+        ],
+        [
+          146,
+          88,
+          40
+        ],
+        [
+          130,
+          83,
+          38
+        ],
+        [
+          110,
+          63,
+          26
+        ],
+        [
+          118,
+          58,
+          18
+        ],
+        [
+          102,
+          49,
+          12
+        ]
+      ],
+      "rows": [
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            7
+          ],
+          "retained": 11,
+          "retainedWins": 7
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            5
+          ],
+          "retained": 11,
+          "retainedWins": 5
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            6,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            5,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            5
+          ],
+          "retained": 11,
+          "retainedWins": 5
+        },
+        {
+          "hero": 0,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            7
+          ],
+          "retained": 10,
+          "retainedWins": 7
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            8,
+            7,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            5,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            7,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 0,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            8,
+            7,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 0,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            8,
+            3,
+            2
+          ],
+          "retained": 11,
+          "retainedWins": 2
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            0
+          ],
+          "retained": 9,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            3,
+            0,
+            0
+          ],
+          "retained": 9,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            4,
+            0,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            8,
+            6,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            2
+          ],
+          "retained": 11,
+          "retainedWins": 2
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            7,
+            5,
+            0
+          ],
+          "retained": 9,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            0
+          ],
+          "retained": 7,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            8,
+            3,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            2,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            2
+          ],
+          "retained": 10,
+          "retainedWins": 2
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            9,
+            2,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 1,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            9,
+            4,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            8,
+            2,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            9,
+            2,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            10,
+            10,
+            7
+          ],
+          "retained": 12,
+          "retainedWins": 7
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            7,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            9,
+            7,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            11,
+            6,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 2,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            10,
+            4,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            10,
+            8,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            12,
+            9,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            9,
+            3,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            11,
+            3,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 2,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            8,
+            3,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            4
+          ],
+          "retained": 11,
+          "retainedWins": 4
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            3
+          ],
+          "retained": 10,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            10,
+            7,
+            5
+          ],
+          "retained": 10,
+          "retainedWins": 5
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            5,
+            2
+          ],
+          "retained": 11,
+          "retainedWins": 2
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            8,
+            5,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            1
+          ],
+          "retained": 9,
+          "retainedWins": 1
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            10,
+            4,
+            3
+          ],
+          "retained": 11,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            2
+          ],
+          "retained": 10,
+          "retainedWins": 2
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            8,
+            4,
+            3
+          ],
+          "retained": 10,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            6,
+            6
+          ],
+          "retained": 12,
+          "retainedWins": 6
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            6,
+            6,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            7,
+            6,
+            5
+          ],
+          "retained": 12,
+          "retainedWins": 5
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            4,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 3,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            7,
+            5,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            4,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            7,
+            4,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            1,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            4,
+            1,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            2,
+            0,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            11,
+            7,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            11,
+            4,
+            0
+          ],
+          "retained": 11,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            1,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            4,
+            0,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            10,
+            8,
+            2
+          ],
+          "retained": 12,
+          "retainedWins": 2
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            10,
+            6,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            5,
+            3,
+            1
+          ],
+          "retained": 11,
+          "retainedWins": 1
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            3,
+            2,
+            0
+          ],
+          "retained": 10,
+          "retainedWins": 0
+        },
+        {
+          "hero": 4,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            3,
+            0,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            5,
+            5,
+            3
+          ],
+          "retained": 8,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            1
+          ],
+          "retained": 5,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            2,
+            2,
+            1
+          ],
+          "retained": 6,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            2,
+            2,
+            2
+          ],
+          "retained": 5,
+          "retainedWins": 2
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            2,
+            2,
+            1
+          ],
+          "retained": 6,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 0,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            3,
+            2,
+            0
+          ],
+          "retained": 6,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            9,
+            5,
+            5
+          ],
+          "retained": 10,
+          "retainedWins": 5
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            7,
+            3,
+            3
+          ],
+          "retained": 9,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            6,
+            2,
+            1
+          ],
+          "retained": 10,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            6,
+            4,
+            2
+          ],
+          "retained": 7,
+          "retainedWins": 2
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            6,
+            3,
+            0
+          ],
+          "retained": 8,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 1,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            4,
+            3,
+            1
+          ],
+          "retained": 8,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 0,
+          "count": 12,
+          "totals": [
+            5,
+            4,
+            4
+          ],
+          "retained": 12,
+          "retainedWins": 4
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 1,
+          "count": 12,
+          "totals": [
+            4,
+            4,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 2,
+          "count": 12,
+          "totals": [
+            4,
+            4,
+            3
+          ],
+          "retained": 12,
+          "retainedWins": 3
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 3,
+          "count": 12,
+          "totals": [
+            3,
+            2,
+            1
+          ],
+          "retained": 12,
+          "retainedWins": 1
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 4,
+          "count": 12,
+          "totals": [
+            2,
+            0,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        },
+        {
+          "hero": 5,
+          "style": 2,
+          "diff": 5,
+          "count": 12,
+          "totals": [
+            2,
+            0,
+            0
+          ],
+          "retained": 12,
+          "retainedWins": 0
+        }
+      ]
+    }
+  ],
+  "limitations": "Retained focus includes starters; not sufficient proof of distinct decks."
+}
