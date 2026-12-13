@@ -1,0 +1,65 @@
+{
+  "old": "scale=1+(s.act-1)*.25+s.difficulty*.045",
+  "next": "scale=1.55+(s.act-1)*.25+s.difficulty*.10",
+  "seedRange": [
+    101,
+    105
+  ],
+  "rows": [
+    {
+      "diff": 0,
+      "count": 90,
+      "totals": [
+        88,
+        87,
+        60
+      ]
+    },
+    {
+      "diff": 1,
+      "count": 90,
+      "totals": [
+        89,
+        88,
+        53
+      ]
+    },
+    {
+      "diff": 2,
+      "count": 90,
+      "totals": [
+        83,
+        78,
+        38
+      ]
+    },
+    {
+      "diff": 3,
+      "count": 90,
+      "totals": [
+        75,
+        70,
+        28
+      ]
+    },
+    {
+      "diff": 4,
+      "count": 90,
+      "totals": [
+        70,
+        65,
+        24
+      ]
+    },
+    {
+      "diff": 5,
+      "count": 90,
+      "totals": [
+        71,
+        56,
+        22
+      ]
+    }
+  ],
+  "limitations": "Provisional adjustment authorized by user; heuristic policies, not validated archetypes; targets not yet met."
+}
