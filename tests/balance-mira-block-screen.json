@@ -1,0 +1,629 @@
+{
+  "engineBlob": "fab3e4b5c05bb1e3c64f041ff07bd9d4fbaa13b7",
+  "seeds": [
+    2901,
+    2920
+  ],
+  "rows": [
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        13,
+        10,
+        7
+      ]
+    },
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        12,
+        10,
+        7
+      ]
+    },
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        6,
+        4
+      ]
+    },
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        14,
+        10,
+        5
+      ]
+    },
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        9,
+        5,
+        1
+      ]
+    },
+    {
+      "block": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        1
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        17,
+        10,
+        6
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        13,
+        7,
+        3
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        13,
+        8,
+        2
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        14,
+        8,
+        1
+      ]
+    },
+    {
+      "block": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        12,
+        4,
+        1
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        17,
+        16,
+        16
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        14,
+        13,
+        12
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        13,
+        12,
+        12
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        14,
+        12,
+        8
+      ]
+    },
+    {
+      "block": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        15,
+        11,
+        7
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        14,
+        11,
+        8
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        11,
+        11,
+        8
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        14,
+        7,
+        5
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        12,
+        9,
+        3
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        11,
+        6,
+        3
+      ]
+    },
+    {
+      "block": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        1
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        17,
+        11,
+        4
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        18,
+        10,
+        3
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        15,
+        12,
+        5
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        17,
+        10,
+        1
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        17,
+        8,
+        0
+      ]
+    },
+    {
+      "block": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        14,
+        7,
+        1
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        16,
+        14,
+        14
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        14,
+        10,
+        9
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        13,
+        10,
+        10
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        16,
+        14,
+        10
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        16,
+        12,
+        8
+      ]
+    },
+    {
+      "block": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        17,
+        14,
+        7
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        15,
+        12,
+        11
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        11,
+        10,
+        6
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        16,
+        6,
+        4
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        12,
+        8,
+        4
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        4
+      ]
+    },
+    {
+      "block": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        10,
+        5,
+        1
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        17,
+        12,
+        6
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        14,
+        7,
+        3
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        17,
+        7,
+        1
+      ]
+    },
+    {
+      "block": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        13,
+        6,
+        1
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 20,
+      "totals": [
+        16,
+        14,
+        14
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 20,
+      "totals": [
+        14,
+        11,
+        11
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 20,
+      "totals": [
+        13,
+        10,
+        10
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 20,
+      "totals": [
+        16,
+        15,
+        11
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 20,
+      "totals": [
+        16,
+        10,
+        7
+      ]
+    },
+    {
+      "block": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 20,
+      "totals": [
+        17,
+        13,
+        7
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "block": 3,
+      "wins": [
+        25,
+        15,
+        71
+      ]
+    },
+    {
+      "block": 1,
+      "wins": [
+        28,
+        14,
+        58
+      ]
+    },
+    {
+      "block": 2,
+      "wins": [
+        30,
+        15,
+        60
+      ]
+    }
+  ]
+}
