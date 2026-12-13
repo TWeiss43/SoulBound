@@ -1,0 +1,1173 @@
+{
+  "engineBlob": "01bc95bc3c23e652f47c38fec1e6688d1f8ad653",
+  "seeds": [
+    2401,
+    2420
+  ],
+  "edits": [
+    [
+      4,
+      "if(k==='thorn')s.enemy.bleed+=2+u*2",
+      "if(k==='thorn')s.enemy.bleed+=4+u*2"
+    ],
+    [
+      2,
+      "if(k==='rage')s.str+=3+u",
+      "if(k==='rage')s.str+=4+u"
+    ],
+    [
+      3,
+      "if(k==='prism'||k==='double')draw(1+u)",
+      "if(k==='prism')draw(2+u);if(k==='double')draw(u)"
+    ]
+  ],
+  "irisAdditionalEdit": "seed regeneration 2 to 1",
+  "results": [
+    {
+      "hero": 4,
+      "name": "control",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            16,
+            14,
+            7
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            15,
+            9,
+            5
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            17,
+            15,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            14,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            14,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            12,
+            6,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            16,
+            11,
+            2
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            17,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            16,
+            11,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            15,
+            10,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            11,
+            7,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            8,
+            4,
+            0
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            16,
+            16,
+            12
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            19,
+            17,
+            9
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            15,
+            13,
+            3
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            16,
+            12,
+            2
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            14,
+            10,
+            1
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            14,
+            11,
+            0
+          ]
+        }
+      ],
+      "wins": [
+        19,
+        4,
+        27
+      ]
+    },
+    {
+      "hero": 4,
+      "name": "candidate",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            19,
+            14,
+            9
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            19,
+            14,
+            8
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            19,
+            14,
+            3
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            18,
+            15,
+            6
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            19,
+            16,
+            0
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            17,
+            10,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            18,
+            11,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            18,
+            13,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            16,
+            10,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            15,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            17,
+            14,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            8,
+            5,
+            0
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            17,
+            15,
+            6
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            18,
+            16,
+            2
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            17,
+            14,
+            3
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            15,
+            11,
+            1
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            15,
+            9,
+            2
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            17,
+            10,
+            0
+          ]
+        }
+      ],
+      "wins": [
+        26,
+        3,
+        14
+      ]
+    },
+    {
+      "hero": 2,
+      "name": "control",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            17,
+            10,
+            8
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            17,
+            9,
+            6
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            14,
+            8,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            12,
+            3,
+            0
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            10,
+            4,
+            0
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            8,
+            2,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            18,
+            16,
+            5
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            18,
+            15,
+            7
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            16,
+            13,
+            4
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            16,
+            11,
+            2
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            17,
+            9,
+            2
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            16,
+            11,
+            0
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            19,
+            9,
+            7
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            19,
+            9,
+            5
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            17,
+            10,
+            5
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            16,
+            7,
+            3
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            17,
+            8,
+            1
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            19,
+            11,
+            4
+          ]
+        }
+      ],
+      "wins": [
+        18,
+        20,
+        25
+      ]
+    },
+    {
+      "hero": 2,
+      "name": "candidate",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            18,
+            10,
+            7
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            16,
+            7,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            13,
+            8,
+            5
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            12,
+            5,
+            0
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            13,
+            5,
+            1
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            11,
+            6,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            17,
+            13,
+            8
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            17,
+            15,
+            9
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            17,
+            14,
+            5
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            16,
+            11,
+            2
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            16,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            13,
+            8,
+            1
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            19,
+            13,
+            10
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            19,
+            15,
+            8
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            18,
+            11,
+            7
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            18,
+            8,
+            3
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            17,
+            10,
+            2
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            18,
+            11,
+            4
+          ]
+        }
+      ],
+      "wins": [
+        17,
+        26,
+        34
+      ]
+    },
+    {
+      "hero": 3,
+      "name": "control",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            14,
+            12,
+            11
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            11,
+            8,
+            7
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            12,
+            8,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            12,
+            6,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            10,
+            8,
+            4
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            8,
+            5,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            19,
+            12,
+            2
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            19,
+            12,
+            4
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            18,
+            11,
+            5
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            16,
+            9,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            15,
+            6,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            11,
+            4,
+            0
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            16,
+            16,
+            15
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            16,
+            13,
+            12
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            14,
+            12,
+            10
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            14,
+            12,
+            9
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            12,
+            9,
+            7
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            11,
+            8,
+            4
+          ]
+        }
+      ],
+      "wins": [
+        31,
+        12,
+        57
+      ]
+    },
+    {
+      "hero": 3,
+      "name": "candidate",
+      "rows": [
+        {
+          "style": 0,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            13,
+            8,
+            7
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            12,
+            3,
+            2
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            12,
+            8,
+            6
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            11,
+            5,
+            3
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            10,
+            3,
+            3
+          ]
+        },
+        {
+          "style": 0,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            9,
+            5,
+            3
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            13,
+            9,
+            6
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            12,
+            8,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            16,
+            10,
+            3
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            17,
+            6,
+            0
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            14,
+            6,
+            1
+          ]
+        },
+        {
+          "style": 1,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            12,
+            2,
+            0
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 0,
+          "count": 20,
+          "totals": [
+            15,
+            13,
+            12
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 1,
+          "count": 20,
+          "totals": [
+            16,
+            13,
+            12
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 2,
+          "count": 20,
+          "totals": [
+            15,
+            12,
+            11
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 3,
+          "count": 20,
+          "totals": [
+            12,
+            6,
+            5
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 4,
+          "count": 20,
+          "totals": [
+            13,
+            9,
+            6
+          ]
+        },
+        {
+          "style": 2,
+          "diff": 5,
+          "count": 20,
+          "totals": [
+            9,
+            5,
+            4
+          ]
+        }
+      ],
+      "wins": [
+        24,
+        10,
+        50
+      ]
+    }
+  ]
+}
