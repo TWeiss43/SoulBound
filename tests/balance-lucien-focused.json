@@ -1,0 +1,629 @@
+{
+  "engineBlob": "fab3e4b5c05bb1e3c64f041ff07bd9d4fbaa13b7",
+  "seeds": [
+    3301,
+    3324
+  ],
+  "rows": [
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        14,
+        7,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        12,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        12,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        12,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        11,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 0,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        11,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        21,
+        19,
+        16
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        19,
+        14,
+        9
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        19,
+        14,
+        7
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        14,
+        11,
+        5
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        11,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 1,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        14,
+        7,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        19,
+        8,
+        5
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        17,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        19,
+        10,
+        7
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        18,
+        7,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        14,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "style": 2,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        14,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        14,
+        7,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        12,
+        6,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        12,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        11,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        11,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 0,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        11,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        21,
+        17,
+        15
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        21,
+        15,
+        8
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        19,
+        15,
+        9
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        13,
+        12,
+        5
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        11,
+        7,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 1,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        13,
+        6,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        18,
+        9,
+        7
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        18,
+        8,
+        5
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        19,
+        9,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        18,
+        6,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        15,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "style": 2,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        15,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        17,
+        9,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        17,
+        9,
+        2
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        13,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        12,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        11,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 0,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        12,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        21,
+        19,
+        16
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        21,
+        19,
+        11
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        21,
+        19,
+        12
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        15,
+        14,
+        5
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        13,
+        10,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 1,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        12,
+        6,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 0,
+      "count": 24,
+      "totals": [
+        18,
+        10,
+        7
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 1,
+      "count": 24,
+      "totals": [
+        18,
+        10,
+        5
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 2,
+      "count": 24,
+      "totals": [
+        19,
+        13,
+        8
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 3,
+      "count": 24,
+      "totals": [
+        17,
+        6,
+        3
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 4,
+      "count": 24,
+      "totals": [
+        14,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "style": 2,
+      "diff": 5,
+      "count": 24,
+      "totals": [
+        15,
+        4,
+        1
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "name": "control",
+      "wins": [
+        6,
+        37,
+        16
+      ]
+    },
+    {
+      "name": "stitch damage 8",
+      "wins": [
+        11,
+        39,
+        19
+      ]
+    },
+    {
+      "name": "stitch damage 8 bleed 7",
+      "wins": [
+        10,
+        48,
+        25
+      ]
+    }
+  ]
+}
