@@ -1,0 +1,246 @@
+{
+  "engineBlob": "8be2b0447051173de34c36426c84aaa98020d00e",
+  "seeds": [
+    301,
+    303
+  ],
+  "results": [
+    {
+      "scale": "scale=1.85+[0,.65,.85][s.act-1]+s.difficulty*.10",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 54,
+          "totals": [
+            50,
+            29,
+            7
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 54,
+          "totals": [
+            50,
+            30,
+            5
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 54,
+          "totals": [
+            40,
+            18,
+            3
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 54,
+          "totals": [
+            35,
+            15,
+            1
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 54,
+          "totals": [
+            30,
+            9,
+            1
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 54,
+          "totals": [
+            23,
+            6,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "scale": "scale=1.85+[.12*(1-s.difficulty/5),.65,.85][s.act-1]+s.difficulty*.10",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 54,
+          "totals": [
+            45,
+            25,
+            8
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 54,
+          "totals": [
+            40,
+            24,
+            4
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 54,
+          "totals": [
+            38,
+            20,
+            3
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 54,
+          "totals": [
+            32,
+            10,
+            2
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 54,
+          "totals": [
+            28,
+            10,
+            1
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 54,
+          "totals": [
+            23,
+            6,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "scale": "scale=1.85+[.12*(1-s.difficulty/5),.65-.05*s.difficulty,.85][s.act-1]+s.difficulty*.10",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 54,
+          "totals": [
+            45,
+            25,
+            8
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 54,
+          "totals": [
+            40,
+            26,
+            6
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 54,
+          "totals": [
+            38,
+            19,
+            1
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 54,
+          "totals": [
+            32,
+            11,
+            1
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 54,
+          "totals": [
+            28,
+            12,
+            3
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 54,
+          "totals": [
+            23,
+            9,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "scale": "scale=1.85+[.12*(1-s.difficulty/5),.65-.05*s.difficulty,.45][s.act-1]+s.difficulty*.10",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 54,
+          "totals": [
+            45,
+            25,
+            14
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 54,
+          "totals": [
+            40,
+            26,
+            9
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 54,
+          "totals": [
+            38,
+            19,
+            8
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 54,
+          "totals": [
+            32,
+            11,
+            3
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 54,
+          "totals": [
+            28,
+            12,
+            5
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 54,
+          "totals": [
+            23,
+            9,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "Three matched seeds per cell; heuristic policies not verified archetypes."
+}
