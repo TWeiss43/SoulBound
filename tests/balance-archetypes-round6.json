@@ -1,0 +1,265 @@
+{
+  "engineBlob": "4814924623aa2332396f660e86c92046f710fa26",
+  "seeds": [
+    2101,
+    2120
+  ],
+  "edits": [
+    [
+      4,
+      "if(k==='seed')s.regen+=1+u",
+      "if(k==='seed')s.regen+=2+u"
+    ],
+    [
+      1,
+      "thread:['Crimson Thread',1,'attack',4,0,'Deal 4 damage;",
+      "thread:['Crimson Thread',1,'attack',6,0,'Deal 6 damage;"
+    ]
+  ],
+  "results": [
+    {
+      "hero": 4,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 60,
+          "totals": [
+            39,
+            30,
+            10
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 60,
+          "totals": [
+            41,
+            24,
+            7
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 60,
+          "totals": [
+            36,
+            20,
+            2
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 60,
+          "totals": [
+            27,
+            10,
+            1
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 60,
+          "totals": [
+            23,
+            7,
+            0
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 60,
+          "totals": [
+            24,
+            8,
+            0
+          ]
+        }
+      ],
+      "wins": 20
+    },
+    {
+      "hero": 4,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 60,
+          "totals": [
+            47,
+            38,
+            18
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 60,
+          "totals": [
+            50,
+            37,
+            9
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 60,
+          "totals": [
+            44,
+            33,
+            10
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 60,
+          "totals": [
+            38,
+            28,
+            3
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 60,
+          "totals": [
+            37,
+            23,
+            3
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 60,
+          "totals": [
+            31,
+            22,
+            1
+          ]
+        }
+      ],
+      "wins": 44
+    },
+    {
+      "hero": 1,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 60,
+          "totals": [
+            44,
+            24,
+            12
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 60,
+          "totals": [
+            42,
+            20,
+            11
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 60,
+          "totals": [
+            37,
+            15,
+            8
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 60,
+          "totals": [
+            30,
+            15,
+            4
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 60,
+          "totals": [
+            29,
+            12,
+            3
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 60,
+          "totals": [
+            25,
+            7,
+            1
+          ]
+        }
+      ],
+      "wins": 39
+    },
+    {
+      "hero": 1,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 60,
+          "totals": [
+            46,
+            24,
+            20
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 60,
+          "totals": [
+            46,
+            23,
+            16
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 60,
+          "totals": [
+            38,
+            18,
+            12
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 60,
+          "totals": [
+            32,
+            17,
+            8
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 60,
+          "totals": [
+            27,
+            10,
+            6
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 60,
+          "totals": [
+            24,
+            6,
+            0
+          ]
+        }
+      ],
+      "wins": 62
+    }
+  ]
+}
