@@ -1,0 +1,4004 @@
+{
+  "engineBlob": "fab3e4b5c05bb1e3c64f041ff07bd9d4fbaa13b7",
+  "seeds": [
+    3101,
+    3106
+  ],
+  "rows": [
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 0,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 4,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "control",
+      "hero": 5,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 0,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 1,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 2,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 3,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        6,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        6,
+        4,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        6,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 4,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 0,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 1,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 0,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 1,
+      "count": 6,
+      "totals": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 2,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 3,
+      "count": 6,
+      "totals": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 4,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "hero": 5,
+      "style": 2,
+      "diff": 5,
+      "count": 6,
+      "totals": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "name": "control",
+      "heroes": [
+        [
+          11,
+          6,
+          7
+        ],
+        [
+          2,
+          8,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ],
+        [
+          9,
+          2,
+          18
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          6,
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "spark upgrade cap",
+      "heroes": [
+        [
+          10,
+          7,
+          10
+        ],
+        [
+          3,
+          3,
+          6
+        ],
+        [
+          6,
+          5,
+          8
+        ],
+        [
+          9,
+          2,
+          17
+        ],
+        [
+          4,
+          2,
+          8
+        ],
+        [
+          5,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "omen draw cap",
+      "heroes": [
+        [
+          6,
+          7,
+          11
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          8
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ]
+    }
+  ]
+}
