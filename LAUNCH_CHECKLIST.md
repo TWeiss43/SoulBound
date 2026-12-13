@@ -8,6 +8,9 @@
 - [x] Code-based graphics enhancements, no replacement assets.
 - [x] Audio controls and synthesized audio implementation, gameplay guide; commit f884dbb, script compilation only.
 
+- [x] Mystery progression and duplicate-action guards, all four events and six heroes; 48 cases plus six startup save preservation cases persisted in tests/launch-smoke.cjs (54 passed in simulated DOM, commit 0ccf792).
+- [x] Mobile audio unlock/recovery and encounter compositions implemented in V1.10; browser playback and visuals remain unverified.
+
 ## Remaining verification
 - [ ] Browser visual regression, all ultimate and rare card effects.
 - [ ] iPhone portrait/landscape controls and performance.
