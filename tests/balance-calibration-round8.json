@@ -1,0 +1,276 @@
+{
+  "engineBlob": "e58eb1828d3e0eb1bf80f3bec0a85d52ffa2afb0",
+  "seeds": [
+    801,
+    812
+  ],
+  "edits": [
+    [
+      [
+        "if(k==='seed')s.regen+=2+u",
+        "if(k==='seed')s.regen+=1+u"
+      ],
+      [
+        "Gain 2 regeneration per turn. Exhaust.",
+        "Gain 1 regeneration per turn. Exhaust."
+      ]
+    ],
+    [
+      [
+        "collapse:['Collapse',2,'attack',21,0,'Deal 21 damage.']",
+        "collapse:['Collapse',2,'attack',18,0,'Deal 18 damage.']"
+      ],
+      [
+        "case 5:damage(28);break",
+        "case 5:damage(24);break"
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "hero": 4,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            33,
+            22,
+            19
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            30,
+            22,
+            15
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            29,
+            19,
+            12
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            29,
+            16,
+            11
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            28,
+            20,
+            7
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            22,
+            15,
+            7
+          ]
+        }
+      ],
+      "wins": 71
+    },
+    {
+      "hero": 4,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            31,
+            18,
+            17
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            28,
+            20,
+            14
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            27,
+            17,
+            8
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            26,
+            16,
+            6
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            26,
+            19,
+            4
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            18,
+            13,
+            2
+          ]
+        }
+      ],
+      "wins": 51
+    },
+    {
+      "hero": 5,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            28,
+            18,
+            14
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            25,
+            20,
+            13
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            26,
+            18,
+            14
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            20,
+            16,
+            9
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            19,
+            12,
+            6
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            19,
+            11,
+            4
+          ]
+        }
+      ],
+      "wins": 60
+    },
+    {
+      "hero": 5,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            27,
+            18,
+            12
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            25,
+            18,
+            10
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            24,
+            13,
+            7
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            18,
+            10,
+            4
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            17,
+            11,
+            6
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            15,
+            8,
+            5
+          ]
+        }
+      ],
+      "wins": 44
+    }
+  ],
+  "limitations": "Targeted heroes only; shared cards and other heroes require regression; heuristic policies."
+}
