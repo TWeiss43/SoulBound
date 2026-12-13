@@ -1,0 +1,264 @@
+{
+  "engineBlob": "9890ca800173028c62187fb8a917550e49b992ac",
+  "seeds": [
+    901,
+    912
+  ],
+  "edits": [
+    [
+      "case 1:e.bleed+=12;break",
+      "case 1:e.bleed+=10;break"
+    ],
+    [
+      "case 2:s.str+=4;damage(12);break",
+      "case 2:s.str+=4;damage(15);break"
+    ]
+  ],
+  "results": [
+    {
+      "hero": 1,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            32,
+            22,
+            16
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            29,
+            22,
+            16
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            27,
+            22,
+            13
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            30,
+            20,
+            9
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            28,
+            15,
+            4
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            27,
+            16,
+            2
+          ]
+        }
+      ],
+      "wins": 60
+    },
+    {
+      "hero": 1,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            34,
+            25,
+            14
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            30,
+            24,
+            14
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            27,
+            21,
+            8
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            28,
+            18,
+            6
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            27,
+            15,
+            2
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            28,
+            18,
+            2
+          ]
+        }
+      ],
+      "wins": 46
+    },
+    {
+      "hero": 2,
+      "name": "control",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            31,
+            20,
+            13
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            28,
+            21,
+            7
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            28,
+            20,
+            6
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            26,
+            17,
+            5
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            23,
+            17,
+            3
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            22,
+            13,
+            0
+          ]
+        }
+      ],
+      "wins": 34
+    },
+    {
+      "hero": 2,
+      "name": "candidate",
+      "rows": [
+        {
+          "diff": 0,
+          "count": 36,
+          "totals": [
+            31,
+            21,
+            13
+          ]
+        },
+        {
+          "diff": 1,
+          "count": 36,
+          "totals": [
+            28,
+            21,
+            9
+          ]
+        },
+        {
+          "diff": 2,
+          "count": 36,
+          "totals": [
+            29,
+            19,
+            6
+          ]
+        },
+        {
+          "diff": 3,
+          "count": 36,
+          "totals": [
+            25,
+            16,
+            5
+          ]
+        },
+        {
+          "diff": 4,
+          "count": 36,
+          "totals": [
+            25,
+            16,
+            0
+          ]
+        },
+        {
+          "diff": 5,
+          "count": 36,
+          "totals": [
+            22,
+            15,
+            0
+          ]
+        }
+      ],
+      "wins": 33
+    }
+  ],
+  "limitations": "Targeted heroes only; heuristic policies."
+}
