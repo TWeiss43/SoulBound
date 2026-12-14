@@ -16,3 +16,11 @@ Run `node tests/launch-smoke.cjs` and `node tests/progression-save-regression.cj
 Extract the full folder before opening index.html. Keep all CSS, JS and PNG files alongside the main file. For local browser tests run `python -m http.server 8877 --bind 127.0.0.1` in this folder and then `node tests/combat-browser.cjs` in a separate terminal with Playwright and Chromium installed. Set CHROMIUM to use a system browser.
 
 Cassian uses a six-pose sequence. Five heroes and fifteen foes have four attack poses each, with timed movement, particle effects and transitions to and from their idle art. The Gilded Fox, Moonrise Camp, four mysteries, Convergence, rewards, evolution and both endings have illustrated scenes. The operating system’s reduced motion preference skips attack animations. Use the audio controls to enable impact sounds.
+
+## Soundtrack (1.14)
+
+Use **Enable audio** on the title screen or in **How to play & audio**. The menu displays the current theme and has separate music and effects sliders. Serve the folder over HTTP or use GitHub Pages for soundtrack streaming. Browsers normally block fetching MP3s from a file URL.
+
+The 24 original loops cover the title, map, three act battles, elites, Convergence warning and alliance, shop, rest, four mysteries, rewards, evolution, victory, defeat and two arrangements for each boss. Music loads on demand. The three boss scores are Roots of Wrath, Crown of Dawn and Devourer of Stars.
+
+The arrangement and renderer are in `tests/score.py`. Rendered with FluidSynth and the TimGM6mb soundfont (Tim Brechbill and David Bolton). Run `node tests/music-browser.cjs http://127.0.0.1:8877/` with the server and Playwright setup above.
