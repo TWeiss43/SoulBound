@@ -1,0 +1,87 @@
+/* Keep a common floor and a fixed HUD during long card names and effects. */
+#app .arena {
+  --size:clamp(134px,min(37vw,29vh),264px);
+  min-height:calc(var(--size) + 162px)!important;
+  height:auto!important; padding:0!important; align-items:stretch;
+  background-position: center 48%; isolation:isolate;
+}
+#app .arena.act-1{background-size:100% 100%;background-image:linear-gradient(transparent 33%,#071b2a33 61%,#091321e8 84%),url(./background_act1.png)}
+#app .arena .fighter{height:auto;width:45%;align-self:stretch;justify-content:flex-start;padding:calc(var(--size) + 49px) 0 8px;gap:3px}
+#app .arena .fighter .sprite{position:absolute;top:42px;left:50%;margin-left:calc(var(--size)*-.5);width:var(--size);height:var(--size);animation:none!important;transform-origin:center bottom}
+#app .arena .fighter .combatant{width:100%;left:0;object-position:bottom;filter:drop-shadow(0 3px 2px #02121be6)}
+#app .arena .hero-sprite .echo-art{left:-10%;bottom:24%;height:70%;opacity:.65}
+#app .arena .fighter>.gold{position:absolute;top:9px;background:#201828de;border:1px solid #faac65aa;padding:4px 9px;border-radius:8px;font-size:13px}
+#app .arena .fighter>small{position:absolute;right:0;top:40px}
+#app .arena .fighter>b:not(.gold){background:none;font-size:15px;color:#fff9ec;text-shadow:0 1px 4px #000,0 0 5px #000}
+#app .arena .fighter .bar{height:8px;margin:1px 0}
+#app .arena .combat-stats{font-size:13px;line-height:1.2;display:flex;align-items:center;flex-direction:column;gap:3px;margin:0}
+#app .combat-stats strong{font-size:13px;margin:0}
+#app .arena .combat-effects{margin:0;display:flex;gap:2px;flex-wrap:wrap;justify-content:center}
+#app .arena .combat-effects button{min-height:26px;margin:0;padding:2px 5px}
+#app .arena .sprite:before{width:78%;left:11%;bottom:-4%;opacity:.93}
+.arena canvas.action{position:absolute;inset:0;pointer-events:none;z-index:6;width:100%;height:100%}
+.arena .posing{position:absolute;width:126%;height:126%;bottom:-6%;left:-13%;background:url(./cassian-motion.png) no-repeat;background-size:300% 200%;clip-path:inset(1.1%);filter:url(#paper-key) drop-shadow(0 3px 2px #02121bbf)}
+.arena .strike-name{position:absolute;top:9px;left:3%;max-width:48%;font:700 14px/1.1 Georgia,serif;letter-spacing:.04em;padding:6px 12px;color:#fff2bf;background:#100e20ca;border-bottom:1px solid currentColor;z-index:5}
+#app .arena .fighter.acting{z-index:3}
+#app .arena .fighter .sbFloat{left:50%;top:32%;z-index:7;text-shadow:0 2px 3px black,-1px -1px 1px black;pointer-events:none}
+@media(max-width:600px){
+ #app .arena.act-1{background-size:cover,auto 100%}
+ #app .arena .fighter>b:not(.gold){font-size:13px}
+ body:has(.arena) #sb-help:not([open]){top:0;right:0;margin:0;padding:1px 5px}
+ body:has(.arena) #sb-help:not([open]) summary{font-size:10px}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #app .arena{--size:clamp(96px,31vh,165px);min-height:calc(var(--size) + 120px)!important}
+ #app .arena .combat-stats{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:8px}
+}
+#app:has(.arena)>h1,#app:has(.arena)>.bar{display:none}
+#app:has(.arena)>.row{font-size:14px;padding:4px 0}
+#app:has(.arena)>.artifact-bar{margin-top:-23px;display:flex;justify-content:flex-end}
+#app:has(.arena)>.artifact-bar button{min-height:28px}
+@media(min-width:700px){
+ #app:has(.arena)>.row{padding-right:155px}
+ #app:has(.arena)>.artifact-bar{margin-right:154px}
+}
+@media(max-width:699px){
+ main:has(.arena){padding-top:22px}
+ #app:has(.arena)>.row{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:600px) and (min-width:600px){
+ #app:has(.arena){display:grid;grid-template-columns:minmax(0,1fr) 162px;gap:3px 8px;align-content:start}
+ #app:has(.arena)>*{grid-column:1/-1}
+ #app:has(.arena)>.row{grid-area:1/1;font-size:11px;padding:0}
+ #app:has(.arena)>small{grid-area:1/1;text-align:right;margin-right:94px;font-size:10px}
+ #app:has(.arena)>.artifact-bar{grid-area:1/1;margin:0;justify-self:end}
+ #app:has(.arena)>.arena{grid-area:2/1;--size:clamp(90px,27vh,160px);min-height:calc(var(--size) + 100px)!important}
+ #app:has(.arena) .fighter .sprite{top:29px}
+ #app:has(.arena) .fighter{padding-top:calc(var(--size) + 31px);gap:1px}
+ #app:has(.arena) .fighter .gold{top:2px;padding:2px 5px}
+ #app .arena .fighter .combat-stats{gap:4px}
+ #app .arena .fighter .combat-stats strong{font-size:11px}
+ #app:has(.arena)>.potion-row{grid-area:2/2;align-self:end;display:flex;flex-direction:column;gap:1px}
+ #app:has(.arena)>.combat-controls{grid-area:2/2;align-self:start;display:grid;grid-template-columns:44px 1fr;gap:2px}
+ #app .combat-controls .energy-orb{width:42px;height:42px;font-size:18px}
+ #app .combat-controls .end-button{grid-column:1/-1}
+ #app:has(.arena) .combat-controls button,#app:has(.arena) .potion-row button{padding:3px;min-height:35px;font-size:12px;margin:0}
+ #app:has(.arena) .potion-row{max-height:calc(var(--size) - 2px);overflow:auto}
+ #app:has(.arena)>.hand{grid-row:3;height:auto;min-height:125px}
+ #app:has(.arena) .hand .card{height:auto;min-height:120px}
+ #app:has(.arena)>.combat-summary{grid-row:4}
+ body:has(.arena) #sb-help:not([open]){margin:0;top:0;right:4px;padding:3px}
+}
+#app:has(.arena) .artifact-bar button:not(:first-child){display:none}
+#app:has(.arena) .arena .combatant{animation-duration:4.6s}
+@media(orientation:landscape) and (max-height:600px) and (min-width:600px){
+ #app:has(.arena)>.row{padding-right:162px}
+ #app:has(.arena)>.potion-row button{white-space:normal;width:100%;line-height:1.15}
+}
+#app .arena:is(.act-2,.act-3,.act-1.boss){
+ background-image:linear-gradient(transparent 30%,#071b2a30 58%,#091321ef 82%),var(--scene,url(./realms.png));
+ background-size:100% 100%,max(100%,680px) 315%;background-position:center,center var(--height,1%)
+}
+#app .arena.act-3{--height:50%}
+#app .arena.act-1.boss{--scene:url(./alliance.png);--height:50%}
+#app .arena.act-2.boss{--scene:url(./alliance.png);--height:99%}
+#app .arena.elite{box-shadow:inset 0 0 40px #7614379c,0 0 0 1px #b1575b}
+#app .arena.boss{box-shadow:inset 0 0 60px #190e338c,0 0 0 1px #f3c76b}
+.arena .posing.pose-sheet{filter:drop-shadow(0 3px 2px #02121bbf);clip-path:inset(0);z-index:2}

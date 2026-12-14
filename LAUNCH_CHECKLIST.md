@@ -17,7 +17,7 @@
 - [ ] Actual browser save/reload and legacy saves, real encounter transitions.
 - [ ] Audio playback, mute, volume, guide usability.
 - [ ] Full regression after remaining fixes.
-- [ ] Numerical balance calibration per BALANCE_TARGETS.md, deferred until other launch work verified.
+- [x] Numerical launch-build calibration per BALANCE_TARGETS.md. See BALANCE_VALIDATION.md for simulated results and limitations.
 - [ ] Human playtest and launch approval.
 
 Do not count implementation-only checks as device verification.
