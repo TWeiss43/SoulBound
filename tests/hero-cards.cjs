@@ -7,14 +7,14 @@ const engine=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)]
 const storage={soulboundMastery1:'[5,5,5,5,5,5]'};
 new Function('document','localStorage','assert','exists',engine+'\n'+`
 render=()=>{};
-assert.equal(Object.keys(C).length,138);
-assert.equal(new Set(Object.values(C).map(c=>c[0])).size,138);
+assert.equal(Object.keys(C).length,204);
+assert.equal(new Set(Object.values(C).map(c=>c[0])).size,204);
 const owned=new Set();
 for(let h=0;h<6;h++){
   start(h);
   const ids=Object.keys(C).filter(heroCard);
-  assert.equal(ids.length,20);
-  assert.equal(exclusive[h].length,12);
+  assert.equal(ids.length,31);
+  assert.equal(exclusive[h].length,23);
   assert.equal(ids.filter(k=>rarity(k)==='legendary').length,5);
   assert.equal(ids.filter(k=>rarity(k)==='mythical').length,3);
   assert(H[h][4].every(heroCard));
@@ -24,14 +24,14 @@ for(let h=0;h<6;h++){
   for(let i=0;i<400;i++){
     s.kind=['fight','elite','boss'][i%3];
     const shop=shopCards(),reward=rewardCards();
-    assert.equal(new Set(shop).size,6);
-    assert.equal(new Set(reward).size,4);
+    assert.equal(new Set(shop).size,7);
+    assert.equal(new Set(reward).size,5);
     for(const k of shop.concat(reward)){
       assert(heroCard(k)||(!exclusive.flat().includes(k)&&(expansionCards[k]?.hero??-1)===-1));
       seen.add(k);
     }
   }
-  assert(ids.every(k=>seen.has(k)),ids.filter(k=>!seen.has(k)).join(','));
+  assert(ids.every(k=>seen.has(k)||taleIDs(h).includes(k)),ids.filter(k=>!seen.has(k)).join(','));
   for(const k of ids)for(const plus of ['','+']){
     start(h);
     s.relic=artifacts.slice();
@@ -45,7 +45,7 @@ for(let h=0;h<6;h++){
     const hp=s.enemy.hp,block=s.block;
     play(0);
     assert.equal(s.screen,'battle');
-    assert(s.charge>0&&s.charge<=7);
+    assert(s.charge>0&&s.charge<=10);
     assert(s.hp<=s.max);
     assert([s.str,s.energy,s.block,s.hp,s.weak,s.enemy.bleed,s.enemy.hp].every(Number.isFinite),id);
     if(signatureCards[k]){
@@ -58,7 +58,7 @@ for(let h=0;h<6;h++){
     }
   }
 }
-assert.equal(owned.size,120);
+assert.equal(owned.size,186);
 `)({getElementById:()=>({}),querySelector:()=>null},
  {getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v},assert,fs.existsSync);
-console.log('120 hero cards, 18 shared, ownership, offers, assets and 240 plays with all artifacts passed.');
+console.log('186 hero cards, 18 shared, ownership, offers, assets and 372 plays with all artifacts passed.');

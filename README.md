@@ -1,8 +1,21 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.20](https://tweiss43.github.io/SoulBound/) · [Latest balance report](CAMPAIGN_BALANCE.md)
+[Play version 1.22](https://tweiss43.github.io/SoulBound/) · [Latest balance report](TRIAL_BALANCE.md)
 
-Browser-based roguelike deckbuilding game. Six heroes, three acts, Standard plus five character-specific Ascensions.
+Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.22
+
+Each hero has three possible opening paragraphs and a personal ending. Reopen My story or Boss story on the map. The three Trials end at the Grove Guardian, Radiant Champion and Celestial Dragon.
+
+- All six heroes have 31 exclusive cards. The 18 shared cards bring the collection to 204. A separate offer in shops and post-battle rewards features one of each hero’s eight new techniques.
+- Open the Story Duel at a Mystery to challenge the Cinder Caller or Amethyst Bastion for an artifact and a choice of three personal cards. The third card transforms after five plays. A win unlocks secret bosses at Mysteries in later Trials.
+- Standard elites can take a random extra power for 25 more gold. Decide before playing a card, potion or ultimate.
+- Original and alternate ultimates require ten charges. Tap Echo to preview the current effect. Enable audio to hear the card effects and two new secret boss themes. Battle speed and sound volumes are adjustable.
+- Daily challenges have a UTC date, fixed hero and seed, and their own single local save. Starting another daily replaces that slot. Daily runs do not increase mastery. Continue Endless after a regular campaign victory to repeat Trial III with your deck and 9% more enemy scaling per loop.
+- Current saves retain their original HP, map and existing offers. Start a new run for the full changes.
+
+Run `node tests/stories.cjs`, `node tests/hero-cards.cjs` and `node tests/forecast.cjs` to check the expanded game. The Playwright test `node tests/resonance-browser.cjs http://127.0.0.1:8922/` checks all card signatures, audio output and impact timing against a local HTTP server.
 
 ## Version 1.20
 

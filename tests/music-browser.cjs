@@ -45,16 +45,20 @@ const assert=require('node:assert/strict');
   }
   await page.evaluate(()=>beginBattle('elite'));
   await wait('elite');
+  for(const [i,cue] of ['rook','current'].entries()){
+   await page.evaluate(i=>beginBattle('elite',null,i),i);
+   await wait(cue);
+  }
   await page.evaluate(()=>beginBattle('elite',[4,9]));
   await wait('duo');
   await page.evaluate(()=>{render();render()});
   await page.waitForTimeout(200);
   const tracks=await page.evaluate(()=>played);
-  assert.equal(tracks.length,24);
+  assert.equal(tracks.length,26);
   assert(tracks.every(t=>t.duration>19&&t.rms>.05&&t.rms<.25));
   await page.evaluate(()=>document.querySelector('#sb-audio').click());
   await page.waitForFunction(()=>document.querySelector('#sb-audio').textContent==='Enable audio');
   assert.deepEqual(errors,[]);
-  console.log('Passed 24 looping cues, decoded levels, phase changes, rerenders and mute.');
+  console.log('Passed 26 looping cues, decoded levels, phase changes, rerenders and mute.');
  }finally{await browser.close()}
 })()

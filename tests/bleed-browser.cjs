@@ -16,7 +16,7 @@ const assert=require('node:assert/strict');
     const setup=()=>{
       start(1);beginBattle('fight');
       s.enemy.name='Test foe';s.enemy.pattern=[['bleed',5]];s.enemy.next=0;
-      s.hand=['thread'];s.charge=7;render();
+      s.hand=['thread'];s.charge=10;render();
     };
     const drops=new Set();
     const proto=CanvasRenderingContext2D.prototype,curve=proto.bezierCurveTo;
@@ -46,7 +46,7 @@ const assert=require('node:assert/strict');
     end();step(305);step(900);
     return {thread,binding,both,lethal,blocked:[s.bleed,...drops]};
   });
-  assert.deepEqual(results,{thread:[true,4,'foe'],binding:14,both:[1,13,'hero','foe'],
+  assert.deepEqual(results,{thread:[true,4,'foe'],binding:19,both:[1,18,'hero','foe'],
     lethal:['reward',true,'foe'],blocked:[0]});
   assert.deepEqual(errors,[]);
   console.log('Passed ribbons, bleed application, ultimate, simultaneous ticks, knockout and block.');

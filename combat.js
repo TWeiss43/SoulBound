@@ -76,6 +76,7 @@ const defs=document.createElementNS('http://www.w3.org/2000/svg','svg');
 defs.style.cssText='position:absolute;pointer-events:none;width:0;height:0';
 // Key the near-white registration paper in the frame atlas.
 defs.innerHTML='<filter id="paper-key" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -5 -5 -5 1 13.4"/></filter>';
+defs.innerHTML+='<filter id="ink-key" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 7 7 7 0 -0.26"/></filter>';
 document.body.append(defs);
 const tau=2*Math.PI, clamp=x=>Math.max(0,Math.min(1,x));
 const smooth=x=>clamp(x)**2*(3-2*clamp(x));
@@ -99,12 +100,23 @@ let busy=false;
 function animate(kind,args){
   if(busy || s.screen!=='battle')return;
   const enemy=kind==='end',ult=kind==='ultimate',id=kind==='play'?s.hand[args[0]]:null;
-  if(kind==='play'&&(!id||card(id)[1]>s.energy)||ult&&s.charge<7)return;
+  if(kind==='play'&&(!id||card(id)[1]>s.energy)||ult&&s.charge<10)return;
   const arena=document.querySelector('.arena');
   const speed=battleSpeed();
-  if(!arena||!speed)return actions[kind](...args);
-  arena.querySelector('.arrival')?.remove();
-  const key=id?.replace('+',''),extra=expansionCards[key];
+  const key=id?.replace('+',''),extra=expansionCards[key],score=resonance.scores.get(key);
+  const prediction=id?forecast(args[0]):null;
+  const count=hitCount(key);
+  const armor=s.enemy.block;
+  function contact(n){
+    if(enemy){
+      if(!bleedKill)document.dispatchEvent(new CustomEvent('card-impact',{detail:{score:resonance.opponent(s.enemy,move),n,blocked:attack&&power<=s.block+s.weak,speed}}));
+      return;
+    }
+    if(!score)return;
+    const blocked=attack&&!!prediction.armor&&(!prediction.hit||armor>=n*(card(id)[3]+s.str+up(id)));
+    document.dispatchEvent(new CustomEvent('card-impact',{detail:{score,n,blocked,speed}}));
+  }
+  if(speed)arena?.querySelector('.arrival')?.remove();
   const [move,power]=intent();
   const bleedKill=enemy && s.enemy.hp<=s.enemy.bleed;
   const attack=enemy?!bleedKill&&['attack','bleed'].includes(move):ult?
@@ -112,6 +124,10 @@ function animate(kind,args){
     card(id)[3]>0||['reflect','harvest'].includes(key)||card(id)[2]==='attack';
   const debuff=ult?s.hero<2:['thread','curse','freeze','delay','gravity','knot'].includes(key);
   const guard=!attack&&!debuff;
+  if(!arena||!speed){
+    for(let n=1;n<=count;n++)contact(n);
+    return actions[kind](...args);
+  }
   const foeType=enemy&&!s.enemy.pair?E.find(e=>e[0]===s.enemy.name)?.[3]:'';
   const ranged=['windmage','void_mage','ranger','sky_drake','boss_celestial_dragon'].includes(foeType);
   const leap=['griffin','wolf','astral_stalker','boss_radiant_champion'].includes(foeType);
@@ -120,9 +136,12 @@ function animate(kind,args){
     crystal_golem:'mirror',stone_golem:'storm',shieldbreaker:'iron',griffin:'time',knight:'storm'};
   const spell=ranged||(!enemy&&s.hero>=3&&attack)||ult||!!extra||['collapse','prism','storm','gravity','drain','thread','sew','curse','reflect','freeze','delay','harvest'].includes(key);
   const heavy=ult||!!extra||['quake','crush','collapse'].includes(key)||enemy&&['elite','boss'].includes(s.kind);
-  const count=hitCount(key);
-  const element=bleedKill?'blood':enemy?(attack?magic[foeType]||'enemy':'mirror'):ult?schools[s.hero]:elements[key]||schools[signatureCards[key]?.hero]||schools[extra?.hero]||(guard?'mirror':schools[s.hero]);
-  const color=hues[element],dir=enemy?-1:1;
+  const element=enemy&&s.enemy.rival!=null&&!bleedKill?['time','gravity','blood','mirror'][s.enemy.rival]:bleedKill?'blood':enemy?(attack?magic[foeType]||'enemy':'mirror'):ult?schools[s.hero]:score?.element||elements[key]||schools[signatureCards[key]?.hero]||schools[extra?.hero]||(guard?'mirror':schools[s.hero]);
+  const color=score?.color||hues[element],dir=enemy?-1:1;
+  if(score){
+    arena.style.setProperty('--impact',color);
+    if(score.tier>=3)arena.classList.add(score.tier===4?'mythic-cast':'legend-cast');
+  }
   const [hero,foe]=arena.querySelectorAll('.fighter'),actor=enemy?foe:hero,target=enemy?hero:foe;
   const body=actor.querySelector('.sprite'),victim=target.querySelector('.sprite');
   const echo=body.querySelector('.echo-art');
@@ -134,7 +153,7 @@ function animate(kind,args){
     attack && id && card(id)[3]>0 && key!=='quake' && !signatureCards[key]?.effect.breakGuard &&
     (card(id)[3]+s.str+up(id)*(count>1?1:3))*count<=s.enemy.block;
   const wind=ult?840:heavy?295:spell?235:guard?145:leap?270:215;
-  const gap=count===2?166:116,final=wind+(count-1)*gap,duration=final+(heavy?400:guard?235:315);
+  const gap=count===2?166:116,final=wind+(count-1)*gap,duration=final+(heavy?400:guard?235:315)+(prediction?.lethal?135:0);
   const canvas=document.createElement('canvas'),g=canvas.getContext('2d');
   if(!g)return actions[kind](...args);
   const ratio=Math.min(2,devicePixelRatio||1);
@@ -162,10 +181,16 @@ function animate(kind,args){
     const drawUI=render;
     try{render=()=>{};actions[kind](...args)}finally{render=drawUI}
     save();
+    const loss=Math.max(old[0]-s.hp,old[1]-s.enemy.hp);
+    if(loss>0){
+      const shake=Math.min(7,.35+loss*.18);
+      arena.animate([0,-1,.72,-.42,.2,0].map(n=>({translate:n*shake+'px '+Math.abs(n)*shake*.42+'px'})),{duration:190/speed});
+      if(s.kind==='boss'||s.enemy.rival<2&&s.enemy.rival!=null)arena.classList.add('rupture');
+    }
     if(s.enemy.hp<=0||s.hp<=0){
       const fallen=s.enemy.hp<=0?foe:hero;
       fallen.style.setProperty('--fade-time',(duration-final)/speed+'ms');
-      fallen.classList.add('fallen');
+      fallen.classList.add('fallen', ['scatter','sink','recede'][(s.hero+s.act)%3]);
       document.dispatchEvent(new CustomEvent('soul-fall',{detail:{boss:s.kind==='boss'}}));
     }
     // End resolves enemy bleed before the enemy can act. Newly inflicted
@@ -181,7 +206,7 @@ function animate(kind,args){
   }
   function contacts(t){
     while(hit<count&&t>=wind+hit*gap){
-      hit++;
+      hit++;contact(hit);
       document.dispatchEvent(new CustomEvent('soul-hit',{detail:{heavy,spell,guard:guard||blocked}}));
       if(hit===count)resolve();
     }
@@ -206,13 +231,14 @@ function animate(kind,args){
   function paint(now){
     if(done)return;
     if(state!==s||!arena.isConnected||(now-start)*speed>=duration)return finish();
-    const t=Math.max(0,(now-start)*speed),p=clamp(ult?(t-345)/(wind-345):t/wind),after=t-final;
+    const elapsed=Math.max(0,(now-start)*speed);
+    const t=prediction?.lethal&&elapsed>final?final+(elapsed-final)*.66:elapsed,p=clamp(ult?(t-345)/(wind-345):t/wind),after=t-final;
     const retreat=smooth((after-78)/(duration-final-78)),load=Math.sin(Math.PI*smooth(p/.7));
     const dash=smooth((p-.5)*2),hitIndex=Math.max(0,Math.min(count-1,Math.floor((t-wind)/gap)));
     const age=t-wind-hitIndex*gap;
     const recoil=age<0?0:Math.sin(Math.PI*clamp(age/218)**.55)*(blocked?.35:1);
     const combo=t>=wind&&after<0?Math.sin(Math.PI*age/gap):0;
-    const dx=dir*((reach*dash-size*.065*load)*(1-retreat)-size*.11*combo);
+    const dx=dir*((reach*(score?.reach||1)*dash-size*.065*load)*(1-retreat)-size*.11*combo);
     const lift=attack&&!spell?-size*((leap?.23:.075)*Math.sin(Math.PI*dash)+.055*Math.sin(Math.PI*retreat)):-size*.05*load;
     if(!bleedKill)body.style.transform='translate3d('+dx+'px,'+lift+'px,0)';
     if(echo){
@@ -230,6 +256,7 @@ function animate(kind,args){
     g.clearRect(0,0,area.width,area.height);
     g.save();g.translate(dest,guard?y:ty);g.scale(size*dir,size);
     if(!bleedKill)drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,ult,hitIndex,count,origin:(x-dest)*dir/size,blade:(x+dx-dest)*dir/size+.64});
+    if(score)resonance.draw(g,score,p,age,(x-dest)*dir/size,hitIndex);
     g.restore();
     if(after>=0)drops.forEach((amount,i)=>{
       if(amount<=0)return;

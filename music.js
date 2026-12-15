@@ -8,11 +8,13 @@ const soundtrack = (() => {
     convergence:'The Rift Opens', duo:'Bound in Battle',
     fight1:'Briar Run', fight2:'Above the Clouds', fight3:'Starfall',
     elite:'Iron Pursuit', grove:'Roots of Wrath', radiant:'Crown of Dawn',
-    dragon:'Devourer of Stars'
+    dragon:'Devourer of Stars',rook:'The Gilded Flock',current:'Beneath the Pale Tide'
   };
   function cue(state) {
     if(state.screen==='event')return ['mirror','caravan','fountain','shrine','shrine','caravan'][state.eventId||0];
     if(state.screen!=='battle')return state.screen;
+    if(state.enemy.rival===0)return 'rook';
+    if(state.enemy.rival===1)return 'current';
     if(state.enemy.pair)return 'duo';
     if(state.kind==='boss')return ['grove','radiant','dragon'][state.act-1]+(state.enemy.phase===2?'2':'');
     return state.kind==='elite'?'elite':'fight'+state.act;

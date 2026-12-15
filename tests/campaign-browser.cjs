@@ -20,6 +20,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
     }
     for(let act=1;act<=3;act++){
       await page.evaluate(()=>{s.floor=12;s.hp=3;choose('boss',0);s.enemy.hp=1;s.enemy.block=0;s.hand=['jab'];render()});
+      await page.locator('.story-page[open] [data-close]').click();
       await page.locator('.hand .card').first().click();
       assert.match(await page.locator('.boss-win').innerText(),/Full heal/);
       await page.evaluate(()=>reward(null));
@@ -34,6 +35,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
   await page.locator('#app .choice').first().click();
   await page.locator('.hard-road input').check();
   await page.locator('.hero-confirm').click();
+  await page.locator('.story-page[open] [data-close]').click();
   assert.equal(await page.getByRole('button',{name:'Rest',exact:true}).count(),1);
   assert.deepEqual(await page.evaluate(()=>{resume();return [s.hardRoad,s.map[4],s.omen!=null]}),[true,['fight','elite','fight'],true]);
   assert.deepEqual(errors,[]);

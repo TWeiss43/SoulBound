@@ -18,16 +18,16 @@ for(let hero=0;hero<6;hero++){
       s.enemy.hp=500;
       assert.equal(s.charge,path===1?(bonus.charge||0):0);
       const opening=[s.block,s.str,s.energy,s.regen,s.enemy.bleed];
-      s.charge=7;
+      s.charge=10;
       ultimate();
       return {opening,block:s.block-opening[0],damage:500-s.enemy.hp};
     }
     const base=fight(null), defensive=fight(0), offensive=fight(1);
     assert.deepEqual(base.opening,[0,0,3,0,0]);
-    assert.deepEqual(defensive.opening,[bonus.guard,act===3?bonus.finalStrength[0]:0,3,bonus.regen||0,0]);
+    assert.deepEqual(defensive.opening,[bonus.guard,(bonus.guardPower||0)+(act===3?bonus.finalStrength[0]:0),3,bonus.regen||0,0]);
     assert.deepEqual(offensive.opening,[bonus.openingBlock||0,bonus.strength+(act===3?bonus.finalStrength[1]:0),3+(bonus.energy||0),0,bonus.bleed||0]);
     assert.equal(defensive.block-base.block,bonus.block);
-    const scaling=alternate ? (hero===1 ? 2*bonus.bleed : hero===3 ? bonus.openingBlock : 0) : 0;
+    const scaling=alternate ? (hero===1 ? 3*bonus.bleed : hero===3 ? Math.ceil(1.5*bonus.openingBlock) : 0) : 0;
     assert.equal(offensive.damage-base.damage,bonus.damage+scaling);
   }
 }

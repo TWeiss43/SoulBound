@@ -5,7 +5,7 @@ const engine=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)]
 const storage={};
 new Function('document','localStorage','assert','Math',engine+'\n'+`
 render=()=>{};
-assert.equal(new Set(Object.keys(C).map(illustration)).size,138);
+assert.equal(new Set(Object.keys(C).map(illustration)).size,204);
 for(const key of Object.keys(C))for(const suffix of ['','+']){
   const id=key+suffix;
   start(expansionCards[key]?.hero??Math.max(0,exclusive.findIndex(a=>a.includes(key))));
@@ -27,4 +27,4 @@ for(const key of Object.keys(C))for(const suffix of ['','+']){
 `)({getElementById:()=>({}),querySelector:()=>null},Object.assign(storage,{
   getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v
 }),assert,Object.create(Math));
-console.log('138 distinct illustrations and 276 forecasts verified.');
+console.log('204 distinct illustrations and 408 forecasts verified.');

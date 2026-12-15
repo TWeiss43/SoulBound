@@ -36,7 +36,7 @@ function showJournal(){
   const root=document.getElementById('journal');
   if(!runs.length)root.textContent='Your first result will appear here when your journey ends.';
   for(let i=0;i<H.length;i++){
-    const heroRuns=runs.filter(r=>r.hero===i);
+    const heroRuns=runs.filter(r=>r.hero===i&&!r.loop&&!r.daily);
     if(!heroRuns.length)continue;
     const count=heroRuns.filter(r=>r.won).length;
     const stat=document.createElement('p');
@@ -46,8 +46,8 @@ function showJournal(){
   for(const r of runs){
     const section=document.createElement('section'),title=document.createElement('h3'),line=document.createElement('p');
     title.textContent=H[r.hero][0]+' · '+(r.won?'Victory':'Fell to '+r.cause)+' · '+new Date(r.id).toLocaleDateString();
-    line.textContent='Act '+r.act+' · Floor '+r.floor+' · A'+r.difficulty+' · '+r.wins+' wins · '+r.damage+' damage · '+r.casts+' ultimates · '+r.perfect+' flawless fights';
-    const powers=[r.hardRoad?'Hard Road':'',omens[r.omen]?.[0],paths[r.hero]?.[r.evolution],['Crown of Shelter','Crown of Thorns'][r.crown]].filter(Boolean);
+    line.textContent='Trial '+r.act+' · Floor '+r.floor+' · A'+r.difficulty+' · '+r.wins+' wins · '+r.damage+' damage · '+r.casts+' ultimates · '+r.perfect+' flawless fights';
+    const powers=[r.loop?'Endless '+r.loop:'',r.daily?'Daily '+r.daily:'',r.hardRoad?'Hard Road':'',omens[r.omen]?.[0],paths[r.hero]?.[r.evolution],['Crown of Shelter','Crown of Thorns'][r.crown]].filter(Boolean);
     if(powers.length)line.textContent+=' · '+powers.join(' · ');
     const deck=document.createElement('button');deck.textContent='Review '+r.deck.length+' cards';
     deck.onclick=()=>showDeck(r.deck);
@@ -60,7 +60,7 @@ function finishJourney(){
   const runs=recentRuns(),won=s.screen==='victory';
   if(!runs.some(r=>r.id===j.id)){
     const cause=(j.fatal==='bleed'?'bleed against ':'')+(s.enemy?.name||'Unknown foe');
-    remember('runs',[{...j,hardRoad:s.hardRoad,omen:s.omen,evolution:s.evolution,crown:s.crown,hero:s.hero,act:s.act,floor:Math.min(13,s.floor+1),difficulty:s.difficulty,deck:s.deck,won,cause},...runs].slice(0,30));
+    remember('runs',[{...j,daily:s.daily,loop:s.loop,hardRoad:s.hardRoad,omen:s.omen,evolution:s.evolution,crown:s.crown,hero:s.hero,act:s.act,floor:Math.min(13,s.floor+1),difficulty:s.difficulty,deck:s.deck,won,cause},...runs].slice(0,30));
   }
   const summary=document.createElement('p');
   const medals=[j.perfect?'Untouched · '+j.perfect+' flawless fights':'',j.elites>=3?'Elite hunter':'',
@@ -91,7 +91,7 @@ function quickGuide(){
   const hints=[
     s.turn?'Block resets every turn. Spend your energy, then end your turn.':s.energy<3?'The damage forecast updates as you play. End your turn to refill energy.':'Tap a card to play it. Red numbers show damage after armor. Blue shows block.',
     'Read the enemy intent. Use block against attacks and attack when they guard.',
-    'Cards charge your Echo. Tap Echo to see its power or unleash it at 7/7.'
+    'Cards charge your Echo. Tap Echo to see its power or unleash it at 10/10.'
   ];
   tip.innerHTML='<b>'+j.fights+'/3</b><span>'+hints[j.fights-1]+'</span><button>Skip guide</button>';
   tip.querySelector('button').onclick=()=>{
@@ -112,8 +112,9 @@ function battleView(){
   $.querySelectorAll('.hand .card').forEach((button,i)=>{
     const view=forecast(i);
     const tags=[];
-    if(view.hit||view.armor)tags.push('<b class="loss">'+(view.lethal?'Finish':view.hit+' dmg')+'</b>');
-    if(view.armor)tags.push('<b>−'+view.armor+' armor</b>');
+    if(view.hit||view.armor>0)tags.push('<b class="loss">'+(view.lethal?'Finish':view.hit+' dmg')+'</b>');
+    if(view.armor<0)tags.push('<b>Foe +'+(-view.armor)+' block</b>');
+    if(view.armor>0)tags.push('<b>−'+view.armor+' armor</b>');
     if(view.guard)tags.push('<b>+'+view.guard+' block</b>');
     if(view.heal)tags.push('<b class="gain">+'+view.heal+' HP</b>');
     if(view.bleed)tags.push('<b class="loss">+'+view.bleed+' bleed</b>');
@@ -123,18 +124,36 @@ function battleView(){
     if(tags.length)button.querySelector('.type').insertAdjacentHTML('afterend','<span class="projection">'+tags.join(' ')+'</span>');
     if(view.lethal&&!button.disabled)button.classList.add('finisher');
   });
-  if(s.charge===7){
+  if(s.charge===10){
     const charge=$.querySelector('.echo-button');
     charge.classList.add('primed');charge.textContent='Echo ready';
   }
+  if(s.kind==='elite'&&!s.enemy.pair){
+    const e=s.enemy,info=document.createElement('div');
+    info.className='trial-info';
+    if(e.rival!=null){
+      info.textContent=rivals[e.rival][3]+(e.minions?' · '+e.minions+' active':'');
+      if(e.minions){
+        const sprite=$.querySelector('.rival').parentElement;
+        for(let n=0;n<Math.min(3,e.minions);n++){
+          const pet=document.createElement('span');
+          pet.className='summon'+(e.rival===0?' flock':'');
+          pet.style.left=(-10+20*n)+'%';
+          sprite.append(pet);
+        }
+      }
+    }else if(e.trait!=null)info.textContent=traits[e.trait]+' · +25 gold on victory';
+    else if(!s.turn&&!s.acted)info.innerHTML=btn('Give elite a random power for +25 gold','challengeElite()');
+    summary.append(info);
+  }
   quickGuide();
-  if((s.kind==='boss'||s.enemy.pair)&&(lastOpponent!==s.enemy||phase!==s.enemy.phase)&&battleSpeed()){
+  if((s.kind==='boss'||s.enemy.pair||s.enemy.rival!=null)&&(lastOpponent!==s.enemy||phase!==s.enemy.phase)&&battleSpeed()){
     const phaseTwo=s.enemy.phase===2;
     const intro=document.createElement('button');
     intro.className='arrival';
     intro.style.setProperty('--speed',battleSpeed());
     intro.innerHTML='<small></small><strong></strong><span>Tap to skip</span>';
-    intro.querySelector('small').textContent=s.enemy.pair?'CONVERGENCE':phaseTwo?'PHASE II · +3 STRENGTH':'ACT '+s.act+' · BOSS';
+    intro.querySelector('small').textContent=s.enemy.pair?'CONVERGENCE':s.enemy.rival!=null?(s.enemy.rival<2?'SECRET BOSS':'STORY DUEL'):phaseTwo?'PHASE II · +3 STRENGTH':'TRIAL '+s.act+' · BOSS';
     intro.querySelector('strong').textContent=s.enemy.name;
     intro.onclick=()=>intro.remove();
     $.querySelector('.arena').append(intro);
@@ -142,7 +161,18 @@ function battleView(){
   }
   lastOpponent=s.enemy;phase=s.enemy.phase;
 }
+let lastPrize;
 function enrich(){
+  const notice=$.querySelector('.awakening-notice');
+  const token=s.screen==='reward'?s.reward:s.discoveryNotice;
+  if(token&&token!==lastPrize&&battleSpeed()){
+    const hand=$.querySelector('.reward .hand');
+    hand?.classList.add('reveal');
+    notice?.classList.add('prize-flash');
+    const tier=hand?.querySelector('.rarity-mythical')?'mythical':hand?.querySelector('.rarity-legendary')?'legendary':notice?'artifact':null;
+    if(tier)document.dispatchEvent(new CustomEvent('treasure',{detail:{tier}}));
+  }
+  lastPrize=token;
   const deck=document.getElementById('browse-deck');
   if(deck)deck.hidden=!s.deck;
   if(s.screen==='battle')battleView();

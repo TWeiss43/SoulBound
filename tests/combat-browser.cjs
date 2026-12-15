@@ -14,7 +14,7 @@ const assert=require('node:assert/strict');
       window.prepare=(hero,key)=>{
         start(hero);beginBattle('fight');
         s.enemy.hp=500;s.enemy.max=500;s.enemy.pattern=[['attack',12]];s.enemy.next=0;
-        s.energy=4;s.hand=[key,'jab'];s.charge=7;window.hits=0;render();
+        s.energy=4;s.hand=[key,'jab'];s.charge=10;window.hits=0;render();
       };
     });
     const settled=()=>page.waitForFunction(()=>!document.querySelector('canvas.action'));

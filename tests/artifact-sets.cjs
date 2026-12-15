@@ -49,7 +49,7 @@ for(let hero=0;hero<6;hero++){
     assert.equal(s.discoveryQueue.length,0);
     beginBattle('elite',[0,1]);
     assert.equal(s.hp,s.max);
-    assert.equal(s.charge,7);
+    assert.equal(s.charge,9);
     assert.equal(s.block,7+2+20+8+5);
     start(hero);
     assert(codexHTML().includes(fullSets[i].text));
