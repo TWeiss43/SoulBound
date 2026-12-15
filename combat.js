@@ -131,7 +131,9 @@ function animate(kind,args){
   if(label){
     const el=document.createElement('div');el.className='strike-name';el.textContent=label;el.style.color=color;arena.append(el);
   }
-  const frames=attack||spell||debuff?poses(body):[];
+  const frames=!bleedKill&&(attack||spell||debuff)?poses(body):[];
+  const beforeBleed=[s.bleed,s.enemy.bleed];
+  const drops=[0,0];
   const state=s,old=[s.hp,s.enemy.hp],start=performance.now();
   let hit=0,done=false,committed=false;
   busy=true;
@@ -145,6 +147,10 @@ function animate(kind,args){
     const drawUI=render;
     try{render=()=>{};actions[kind](...args)}finally{render=drawUI}
     save();
+    // End resolves enemy bleed before the enemy can act. Newly inflicted
+    // hero bleed also ticks immediately, so include the consumed stack.
+    drops[1]=enemy?beforeBleed[1]:s.enemy.bleed-beforeBleed[1];
+    if(enemy&&!bleedKill&&beforeBleed[0]+s.bleed>0)drops[0]=s.bleed+1;
     [old[0]-s.hp,old[1]-s.enemy.hp].forEach((loss,i)=>{
       if(!loss)return;
       const el=document.createElement('span');el.className='sbFloat';
@@ -182,7 +188,7 @@ function animate(kind,args){
     const combo=t>=wind&&after<0?Math.sin(Math.PI*age/gap):0;
     const dx=dir*((reach*dash-size*.065*load)*(1-retreat)-size*.11*combo);
     const lift=attack&&!spell?-size*((leap?.23:.075)*Math.sin(Math.PI*dash)+.055*Math.sin(Math.PI*retreat)):-size*.05*load;
-    body.style.transform='translate3d('+dx+'px,'+lift+'px,0)';
+    if(!bleedKill)body.style.transform='translate3d('+dx+'px,'+lift+'px,0)';
     if(echo){
       const amount=Math.sin(Math.PI*clamp(t/duration));
       echo.style.opacity=String(ult?.65+.35*amount:.65-.5*dash*(1-retreat));
@@ -197,14 +203,81 @@ function animate(kind,args){
     contacts(t);
     g.clearRect(0,0,area.width,area.height);
     g.save();g.translate(dest,guard?y:ty);g.scale(size*dir,size);
-    drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,ult,hitIndex,count,origin:(x-dest)*dir/size,blade:(x+dx-dest)*dir/size+.64});
+    if(!bleedKill)drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,ult,hitIndex,count,origin:(x-dest)*dir/size,blade:(x+dx-dest)*dir/size+.64});
     g.restore();
+    if(after>=0)drops.forEach((amount,i)=>{
+      if(amount<=0)return;
+      const [cx,cy]=center(i===Number(enemy)?body:victim);
+      bleedDrops(g,cx,cy,size,after,amount);
+    });
     requestAnimationFrame(tick);
   }
   function tick(time){try{paint(time)}catch(err){console.error(err);finish()}}
   requestAnimationFrame(tick);
 }
+// Parallel silk strands travel together, then loosen into flowing bands at contact.
+function crimsonSilk(g,{p,t,after,origin,guard,ult,spell,blade,hitIndex}){
+  const reach=smooth(p/.96);
+  const release=clamp(after/(ult?360:260));
+  const alpha=smooth(p*5)*(1-smooth(release));
+  const from=guard?-.38:spell?origin+.22:Math.min(-.53,blade-.82);
+  const head=from+(.43-from)*reach;
+  const tail=from+(-.42-from)*smooth((p-.55)/.45)+release*.64;
+  if(head<=tail||!alpha)return;
+  g.save();
+  g.lineCap='round';
+  const bands=ult?4:3;
+  for(let i=0;i<bands;i++){
+    const lane=i-(bands-1)/2;
+    const lift=lane*(.14+.06*(1-reach)+.14*release);
+    const curve=(u,offset)=>{
+      const x=tail+u*(head-tail);
+      const y=lift+.115*Math.sin(5*x-t/116+hitIndex)+.06*Math.sin(8*x-t/76)
+        -.17*release-.07*(1-reach)+offset;
+      return [x,y];
+    };
+    // A tapered fabric edge and a thin highlight move along each ribbon.
+    const width=u=>(ult?.039:.026)*Math.sin(Math.PI*u)**.65;
+    g.beginPath();
+    for(let j=0;j<=40;j++)g.lineTo(...curve(j/40,width(j/40)));
+    for(let j=40;j>=0;j--)g.lineTo(...curve(j/40,-width(j/40)));
+    g.closePath();
+    g.globalAlpha=alpha;
+    g.fillStyle=i%2?'#f23b62':'#be0b39';
+    g.shadowBlur=9;g.shadowColor='#ff134d';g.fill();
+    g.shadowBlur=0;
+    g.beginPath();
+    for(let j=0;j<=40;j++)g.lineTo(...curve(j/40,-width(j/40)*.76));
+    g.lineWidth=.007;g.strokeStyle='#ffb0a9';g.stroke();
+  }
+  g.restore();
+}
+
+// Droplets follow the affected body, including a moving enemy on its own turn.
+function bleedDrops(g,x,y,size,age,amount){
+  g.save();g.translate(x,y);g.scale(size,size);
+  const count=Math.min(7,3+Math.ceil(amount/3));
+  for(let i=0;i<count;i++){
+    const u=clamp((age-i*13)/205);
+    if(!u||u===1)continue;
+    const r=(.024+.007*(i%3))*Math.sin(Math.PI*u)**.45;
+    g.save();
+    g.translate((i%2?1:-1)*(.10+.05*i+.03*u),-.21+.13*(i%3)+.46*u*u);
+    g.scale(r,r);
+    g.globalAlpha=1-smooth((u-.62)/.38);
+    g.fillStyle='#c50e3b';g.strokeStyle='#670826';g.lineWidth=.16;
+    g.beginPath();g.moveTo(0,-1.95);
+    g.bezierCurveTo(-.16,-1.15,-1,-.58,-1,0);
+    g.arc(0,0,1,Math.PI,0,true);
+    g.bezierCurveTo(1,-.58,.16,-1.15,0,-1.95);
+    g.fill();g.stroke();
+    g.fillStyle='#ffb7bc';g.beginPath();g.ellipse(-.42,-.08,.19,.37,.35,0,tau);g.fill();
+    g.restore();
+  }
+  g.restore();
+}
 function drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,ult,hitIndex,count,origin,blade}){
+  if(element==='blood')return crimsonSilk(g,{p,t,after,origin,guard,ult,spell,blade,hitIndex});
   const fade=1-clamp(after/(heavy?390:295)),burst=age<0?0:1-clamp(age/250);
   g.lineCap='round';g.lineJoin='round';
   function line(points,w,c,a){
@@ -246,19 +319,6 @@ function drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,
     }else if(element==='gravity'){
       for(let j=0;j<3;j++){g.rotate(tau/3+t/640);g.save();g.scale(1,.34);ring(r*1.24,.023,opacity,'#eeccff');g.restore()}
       g.globalAlpha=opacity*.82;g.fillStyle='#1a0736';g.beginPath();g.arc(0,0,r*.48,0,tau);g.fill();
-    }else if(element==='blood'){
-      // Threads tighten into a knot on contact.
-      for(let j=0;j<5;j++){
-        g.rotate(tau/5);
-        const span=r*(1.7-.66*p);
-        const strand=Array.from({length:21},(_,i)=>{
-          const u=i/20;
-          return [(2*u-1)*span,r*(.28+(.95-p)*Math.sin(Math.PI*u))];
-        });
-        line(strand,.024,'#9a1837',opacity);
-        line(strand,.007,'#ffe0d4',opacity);
-        flare(span,r*.28,.06,opacity);
-      }
     }else if(element==='iron'){
       for(let i=0;i<8;i++){
         g.rotate(tau/8);
