@@ -26,7 +26,7 @@ const assert=require('node:assert/strict');
       await settled();
       assert.deepEqual(await page.evaluate(()=>[s.enemy.hp,s.energy,s.hand.length,hits]),[484,3,1,2]);
     }
-    for(const [hero,key,count] of [[0,'guard',1],[1,'thread',1],[2,'storm',3],[3,'reflect',1],[4,'seed',1],[5,'collapse',1]]){
+    for(const [hero,key,count] of [[2,'twin',2],[5,'meteor',3],[0,'guard',1],[1,'thread',1],[2,'storm',3],[3,'reflect',1],[4,'seed',1],[5,'collapse',1]]){
       await page.evaluate(([hero,key])=>{prepare(hero,key);play(0)},[hero,key]);
       await settled();
       assert.equal(await page.evaluate(()=>hits),count);

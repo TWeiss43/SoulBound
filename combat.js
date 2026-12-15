@@ -106,8 +106,8 @@ function animate(kind,args){
     crystal_golem:'mirror',stone_golem:'storm',shieldbreaker:'iron',griffin:'time',knight:'storm'};
   const spell=ranged||(!enemy&&s.hero>=3&&attack)||ult||!!extra||['collapse','prism','storm','gravity','drain','thread','sew','curse','reflect','freeze','delay','harvest'].includes(key);
   const heavy=ult||!!extra||['quake','crush','collapse'].includes(key)||enemy&&['elite','boss'].includes(s.kind);
-  const count=key==='repeat'?2:key==='storm'?3:1;
-  const element=bleedKill?'blood':enemy?(attack?magic[foeType]||'enemy':'mirror'):ult?schools[s.hero]:elements[key]||schools[extra?.hero]||(guard?'mirror':schools[s.hero]);
+  const count=hitCount(key);
+  const element=bleedKill?'blood':enemy?(attack?magic[foeType]||'enemy':'mirror'):ult?schools[s.hero]:elements[key]||schools[signatureCards[key]?.hero]||schools[extra?.hero]||(guard?'mirror':schools[s.hero]);
   const color=hues[element],dir=enemy?-1:1;
   const [hero,foe]=arena.querySelectorAll('.fighter'),actor=enemy?foe:hero,target=enemy?hero:foe;
   const body=actor.querySelector('.sprite'),victim=target.querySelector('.sprite');
@@ -117,10 +117,10 @@ function animate(kind,args){
   const [x,y]=center(body),[tx,ty]=center(victim),size=body.offsetHeight;
   const dest=guard?x:tx,reach=attack&&!spell?Math.max(0,Math.abs(tx-x)-size*.64):size*.07;
   const blocked=enemy ? power<=s.block+s.weak :
-    attack && id && card(id)[3]>0 && key!=='quake' &&
+    attack && id && card(id)[3]>0 && key!=='quake' && !signatureCards[key]?.effect.breakGuard &&
     (card(id)[3]+s.str+up(id)*(count>1?1:3))*count<=s.enemy.block;
   const wind=ult?425:heavy?295:spell?235:guard?145:leap?270:215;
-  const gap=key==='repeat'?166:116,final=wind+(count-1)*gap,duration=final+(heavy?400:guard?235:315);
+  const gap=count===2?166:116,final=wind+(count-1)*gap,duration=final+(heavy?400:guard?235:315);
   const canvas=document.createElement('canvas'),g=canvas.getContext('2d');
   if(!g)return actions[kind](...args);
   const ratio=Math.min(2,devicePixelRatio||1);
@@ -152,9 +152,20 @@ function animate(kind,args){
       (i?foe:hero).append(el);
     });
   }
+  function contacts(t){
+    while(hit<count&&t>=wind+hit*gap){
+      hit++;
+      document.dispatchEvent(new CustomEvent('soul-hit',{detail:{heavy,spell,guard:guard||blocked}}));
+      if(hit===count)resolve();
+    }
+  }
   function finish(){
     if(done)return;done=true;clearTimeout(watchdog);
-    try{resolve()}finally{
+    // A slow frame can skip the final impact. Emit each missed contact once.
+    try{
+      if(state===s&&arena.isConnected)contacts(duration);
+      resolve();
+    }finally{
       busy=false;buttons.forEach(b=>b.disabled=false);
       if(state===s)render();
     }
@@ -183,11 +194,7 @@ function animate(kind,args){
       victim.style.transform='translate3d('+kick+'px,'+(-Math.abs(kick)*.35)+'px,0)';
       victim.style.filter=age>=0&&age<75?'brightness(1.7)':'';
     }
-    while(hit<count&&t>=wind+hit*gap){
-      hit++;
-      document.dispatchEvent(new CustomEvent('soul-hit',{detail:{heavy,spell,guard:guard||blocked}}));
-      if(hit===count)resolve();
-    }
+    contacts(t);
     g.clearRect(0,0,area.width,area.height);
     g.save();g.translate(dest,guard?y:ty);g.scale(size*dir,size);
     drawFX(g,{t,p,age,after,element,color,spell,guard,heavy,attack,blocked,ult,hitIndex,count,origin:(x-dest)*dir/size,blade:(x+dx-dest)*dir/size+.64});

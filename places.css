@@ -43,3 +43,10 @@
  .place .vista,.place .vista i{animation:none!important}
  .place .offers button{transition:none!important}
 }
+/* Show all reward choices, including the fourth hero card, on narrow screens. */
+#app .place.reward .hand,#app .place.shop .offers>.hand{
+  flex-wrap:wrap;height:auto;overflow:visible;justify-content:center
+}
+#app .place:is(.reward,.shop) .offers>.hand .card{
+  height:auto;min-height:170px;flex-basis:clamp(120px,39vw,140px)
+}
