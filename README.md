@@ -1,8 +1,16 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.19](https://tweiss43.github.io/SoulBound/) · [Latest balance report](ROSTER_BALANCE.md)
+[Play version 1.20](https://tweiss43.github.io/SoulBound/) · [Latest balance report](CAMPAIGN_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three acts, Standard plus five character-specific Ascensions.
+
+## Version 1.20
+
+New runs have two camp opportunities per act. Floor 5 is optional and every route meets at the camp on floor 12. Select Hard Road in the hero profile to replace the first camp with a battle. Each main boss fully restores HP before you choose a reward. Each run draws one of three omens that changes the opening turn of every boss fight. The Hollow Bell and Smuggler’s Crossing join the four existing mysteries. After Act II, keep your first evolution and add a crown for Act III.
+
+Earlier saves keep their existing map and hero HP limits. The next generated map uses the new camps. Start a fresh run for an omen and the revised starting HP.
+
+Run `node tests/campaign.cjs` for camp access, evolution, recovery, save and mystery checks. For the browser version, use `node tests/campaign-browser.cjs http://127.0.0.1:8920/` with the game served at that URL and Playwright installed.
 
 ## Version 1.19
 

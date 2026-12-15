@@ -47,6 +47,8 @@ function showJournal(){
     const section=document.createElement('section'),title=document.createElement('h3'),line=document.createElement('p');
     title.textContent=H[r.hero][0]+' · '+(r.won?'Victory':'Fell to '+r.cause)+' · '+new Date(r.id).toLocaleDateString();
     line.textContent='Act '+r.act+' · Floor '+r.floor+' · A'+r.difficulty+' · '+r.wins+' wins · '+r.damage+' damage · '+r.casts+' ultimates · '+r.perfect+' flawless fights';
+    const powers=[r.hardRoad?'Hard Road':'',omens[r.omen]?.[0],paths[r.hero]?.[r.evolution],['Crown of Shelter','Crown of Thorns'][r.crown]].filter(Boolean);
+    if(powers.length)line.textContent+=' · '+powers.join(' · ');
     const deck=document.createElement('button');deck.textContent='Review '+r.deck.length+' cards';
     deck.onclick=()=>showDeck(r.deck);
     section.append(title,line,deck);root.append(section);
@@ -58,7 +60,7 @@ function finishJourney(){
   const runs=recentRuns(),won=s.screen==='victory';
   if(!runs.some(r=>r.id===j.id)){
     const cause=(j.fatal==='bleed'?'bleed against ':'')+(s.enemy?.name||'Unknown foe');
-    remember('runs',[{...j,hero:s.hero,act:s.act,floor:Math.min(13,s.floor+1),difficulty:s.difficulty,deck:s.deck,won,cause},...runs].slice(0,30));
+    remember('runs',[{...j,hardRoad:s.hardRoad,omen:s.omen,evolution:s.evolution,crown:s.crown,hero:s.hero,act:s.act,floor:Math.min(13,s.floor+1),difficulty:s.difficulty,deck:s.deck,won,cause},...runs].slice(0,30));
   }
   const summary=document.createElement('p');
   const medals=[j.perfect?'Untouched · '+j.perfect+' flawless fights':'',j.elites>=3?'Elite hunter':'',
@@ -103,6 +105,7 @@ function battleView(){
   const stats=summary.textContent;
   summary.innerHTML='<strong class="risk"></strong><details><summary>Battle stats</summary><span></span></details>';
   summary.querySelector('span').textContent=stats;
+  if(s.kind==='boss')summary.querySelector('details').insertAdjacentHTML('beforeend',omenText());
   const risk=summary.querySelector('.risk');
   risk.textContent=incoming();
   if(risk.textContent.includes('Lethal'))risk.classList.add('lethal');
@@ -146,8 +149,9 @@ function enrich(){
   if(s.screen==='dead'||s.screen==='victory')finishJourney();
   if(s.screen==='reward'){
     const prize=document.createElement('p');
+    if(s.kind==='boss')prize.classList.add('boss-win');
     const gold=s.prizeGold?' · +'+s.prizeGold+' gold':'';
-    prize.textContent=(combatTotals().taken?'Victory':'Flawless victory')+gold+' · '+combatTotals().dealt+' damage';
+    prize.textContent=(combatTotals().taken?'Victory':'Flawless victory')+(s.kind==='boss'?' · Full heal to '+s.max+' HP':'')+gold+' · '+combatTotals().dealt+' damage';
     $.querySelector('.offers').prepend(prize);
   }
 }

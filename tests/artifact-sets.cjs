@@ -54,7 +54,7 @@ for(let hero=0;hero<6;hero++){
     start(hero);
     assert(codexHTML().includes(fullSets[i].text));
     beginBattle('boss');
-    assert.deepEqual(stats(),[3,5,0,0,0,0,0,s.max,0]);
+    assert.deepEqual(stats(),[3+Number(s.omen===0),5,0,0,s.omen===1?9:0,0,0,s.max,s.omen===2?3:0]);
   }
 }
 `)({getElementById:()=>({innerHTML:''}),querySelector:()=>null},

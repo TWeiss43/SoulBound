@@ -62,3 +62,9 @@
  #app:has(.arena)>.combat-summary .risk{grid-area:2/1;align-self:end;justify-self:center;z-index:3;background:#110e1eda;border-radius:6px;padding:2px 6px;margin-bottom:2px;pointer-events:none}
  #app:has(.arena)>.combat-summary>*:not(.risk){grid-column:1/-1}
 }
+.map p.omen{background:linear-gradient(105deg,#372849,#152039);border-left:3px solid #bf97e9;margin:0;border-radius:6px;padding:10px 14px;text-align:left;line-height:1.4}
+.omen b{color:#f5d095}
+.map .route-node:only-child{max-width:65%}
+.place .boss-win{color:#a9ffce}
+.hero-profile .hard-road{display:block;margin:12px auto;padding:12px;max-width:460px;border:1px solid #947259;border-radius:10px;background:#291d26;color:#ffd7ab;cursor:pointer}
+.hard-road input{width:19px;height:19px;vertical-align:middle;accent-color:#ae572a}

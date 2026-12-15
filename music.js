@@ -11,7 +11,7 @@ const soundtrack = (() => {
     dragon:'Devourer of Stars'
   };
   function cue(state) {
-    if(state.screen==='event')return ['mirror','caravan','fountain','shrine'][state.eventId||0];
+    if(state.screen==='event')return ['mirror','caravan','fountain','shrine','shrine','caravan'][state.eventId||0];
     if(state.screen!=='battle')return state.screen;
     if(state.enemy.pair)return 'duo';
     if(state.kind==='boss')return ['grove','radiant','dragon'][state.act-1]+(state.enemy.phase===2?'2':'');

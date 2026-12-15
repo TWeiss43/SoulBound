@@ -1,4 +1,4 @@
-// Run node tests/balance-archetypes.cjs [sample count] [seed offset] [launch|sample] [hero IDs, e.g. 012] [competent|imperfect]
+// Run node tests/balance-archetypes.cjs [sample count] [seed offset] [launch|sample] [hero IDs, e.g. 012] [competent|imperfect] [hard]
 const fs=require('node:fs');
 const html=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const engine=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)].map(m=>m[1]).find(x=>x.includes('function start(i)'));
@@ -18,7 +18,7 @@ const strategy = imperfect ? policy
   .replace('play(options[0].i)', 'play(options[options.length>1 && Math.random()<.15?1:0].i)')
   .replace('Math.random()*2}', 'Math.random()*5}')
   .replace('12:0)]).sort', '12:0)+Math.random()*10]).sort') : policy;
-const compile = new Function('document','localStorage','Math',engine+strategy);
+const compile = new Function('document','localStorage','Math',engine+(process.argv[7]==='hard'?'\nhardRoad=true;':'')+strategy);
 const documentStub = {getElementById:()=>({innerHTML:''}),querySelector:()=>null};
 for(const hero of Array.from(heroes,Number)){
   for(const style of (sample || process.argv[4]==='launch' ? launchStyles[hero] : [0,1,2])){
@@ -37,7 +37,7 @@ for(const hero of Array.from(heroes,Number)){
           for(const k of result.acquired) cards[k]=(cards[k]||0)+1;
         }else console.log(JSON.stringify({hero,diff,style,seed,...result}));
       }
-      console.log(JSON.stringify({hero,diff,style,count,offset,totals,...(sample?{cards,imperfect}:{})}));
+      console.log(JSON.stringify({hero,diff,style,count,offset,totals,...(sample?{cards,imperfect,...(process.argv[7]==='hard'?{hardRoad:true}:{})}:{})}));
     }
   }
 }
