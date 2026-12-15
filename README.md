@@ -1,8 +1,12 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.17](https://tweiss43.github.io/SoulBound/) · [Latest balance report](ROSTER_BALANCE.md)
+[Play version 1.19](https://tweiss43.github.io/SoulBound/) · [Latest balance report](ROSTER_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three acts, Standard plus five character-specific Ascensions.
+
+## Version 1.19
+
+Each of the 138 cards has its own illustration. Check damage and block previews before playing, skip boss introductions and Echo sequences, or adjust combat speed under How to play & audio. The optional guide covers the first three battles. Deck sorting leaves draw order unchanged. Run history keeps up to 30 completed runs in this browser.
 
 ## Beta hosting
 Enable GitHub Pages in Settings → Pages, deploy from branch `main`, folder `/ (root)`. Expected URL: https://tweiss43.github.io/SoulBound/ (verify deployment before sharing).

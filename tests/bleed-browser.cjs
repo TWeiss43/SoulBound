@@ -15,7 +15,7 @@ const assert=require('node:assert/strict');
     const step=ms=>{now+=ms;next(now)};
     const setup=()=>{
       start(1);beginBattle('fight');
-      s.enemy.pattern=[['bleed',5]];s.enemy.next=0;
+      s.enemy.name='Test foe';s.enemy.pattern=[['bleed',5]];s.enemy.next=0;
       s.hand=['thread'];s.charge=7;render();
     };
     const drops=new Set();
@@ -31,7 +31,7 @@ const assert=require('node:assert/strict');
     const silk=pixels.some((v,i)=>i%4===0&&v>170&&pixels[i+1]<100&&pixels[i+3]>100);
     step(170);step(900);
     const thread=[silk,s.enemy.bleed,...drops];
-    ultimate();step(510);step(900);
+    ultimate();step(910);step(900);
     const binding=s.enemy.bleed;
     drops.clear();
     end();step(305);step(900);
