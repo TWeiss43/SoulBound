@@ -12,3 +12,31 @@ console.log(regressions+' mystery and save regression cases passed');
 
 const expansionStore={};
 const expansionChecks=new Function('document','localStorage',scripts.find(x=>x.includes('function start(i)'))+'\n'+"let n=0;function assert(v,m){if(!v)throw Error(m);n++}for(let hero=0;hero<6;hero++){localStorage.setItem('soulboundMastery1',JSON.stringify(Array(6).fill(-1)));difficulty=0;start(hero);choose('fight',0);s.enemy.pair=[0,1];let cards=rewardCards();assert(expansionCards[cards[0]]?.tier==='legendary','locked reward');localStorage.setItem('soulboundMastery1',JSON.stringify(Array.from({length:6},(_,i)=>i===hero?5:-1)));cards=rewardCards();assert(expansionCards[cards[0]]?.tier==='mythical'&&expansionCards[cards[0]].hero===hero,'secret reward');assert(art('',false).includes('mastered'),'skin');assert(showCard('guard','').includes('Awakening:'),'progress');s.awakening={guard:100};assert(showCard('guard','').includes('awakened-card'),'awake');assert(showCard(cards[0],'').includes('rarity-mythical'),'rarity');}return n;")({getElementById:()=>({innerHTML:''}),querySelector:()=>null},{getItem:k=>expansionStore[k]??null,setItem:(k,v)=>expansionStore[k]=v});console.log(expansionChecks+' expansion assertions passed');
+
+const assert=require('node:assert/strict');
+new Function('document','localStorage','assert',scripts.find(x=>x.includes('function start(i)'))+'\n'+`
+  start(0);
+  s.screen='shop';
+  s.deck=Array(10).fill('jab');
+  s.gold=29;
+  assert.match(encounter(),/Remove a card · 30 gold — Requires 30 gold/);
+  removeCard(0);
+  assert.equal(s.deck.length,10);
+  assert.equal(s.gold,29);
+  s.gold=30;
+  assert.match(encounter(),/Remove a card · 30 gold<\\/summary>/);
+  removeCard(0);
+  assert.equal(s.gold,0);
+  assert.equal(s.deck.length,9);
+  s.gold=75;
+  removeCard(0);
+  assert.equal(s.gold,75);
+  s.removed=false;
+  removeCard(0);
+  assert.equal(s.gold,45);
+  s.removed=false;
+  removeCard(0);
+  assert.equal(s.deck.length,8);
+  assert.equal(s.gold,45);
+`)({getElementById:()=>({}),querySelector:()=>null},{getItem:()=>null,setItem:()=>{}},assert);
+console.log('Card removal price, one per shop and minimum deck size passed');

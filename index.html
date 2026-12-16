@@ -76,6 +76,7 @@ const expansionCards={"legend0_0":{"hero":0,"tier":"legendary","unlock":0},"lege
 // The original cards anchor each build. The extended pool adds complementary
 // mechanics without reducing the chance of seeing a core card to one in twelve.
 const ECHO_COST=9;
+const REMOVAL_COST=30;
 const signatureCards={};
 function signature(hero,id,name,tier,art,cost,hit,block,effect={},hits=1){
   const parts=[];
@@ -694,7 +695,7 @@ function win(){
     if(!combatTotals().taken)s.journey.perfect++;
   }
 s.prizeGold=(s.kind==='elite'?45:s.kind==='boss'?80:22)+(s.relic.includes('Amber Coin')?8:0);
-  if(s.enemy.trait!=null)s.prizeGold+=25;s.gold+=s.prizeGold;s.lastArtifact=null;if(s.kind==='elite'||s.kind==='boss')grantArtifact();s.potions??=[];if(s.potions.length<3&&runRandom()<(s.kind==='elite'?.65:.35))s.potions.push(sh(Object.keys(potions))[0]);if(s.enemy.rival!=null)s.trials=(s.trials||0)+1;s.reward=s.enemy.rival!=null?taleIDs(s.hero):rewardCards();s.screen='reward';render()}function reward(k){if(s.screen!=='reward'||(k&&!s.reward.includes(k)))return;if(k){s.deck.push(k);discover('cards',k);if(expansionCards[k])announceDiscovery(expansionCards[k].tier.toUpperCase()+' CARD ACQUIRED: '+C[k][0],expansionCards[k].tier==='mythical'?'celestial':'gold')}advance()}function heal(){s.hp=Math.min(s.max,s.hp+Math.floor(s.max*.3));advance()}function upgrade(i){if(s.screen!=='rest'||!Number.isInteger(i)||!s.deck[i]||up(s.deck[i]))return;s.deck[i]+='+';advance()}function removeCard(i){if(s.screen!=='shop'||!Number.isInteger(i)||i<0||i>=s.deck.length||s.gold<60||s.deck.length<=8||s.removed)return;s.gold-=60;s.deck.splice(i,1);s.removed=true;render()}function buy(k){if(s.screen!=='shop'||s.gold<45||typeof k!=='string'||!card(k))return;s.shopStock??=['pierce','ward','storm','curse','mend'];if(!s.shopStock.includes(k))return;s.gold-=45;s.deck.push(k);discover('cards',k);render()}function buyPotion(){if(s.screen!=='shop')return;s.potions??=[];if(s.gold<30||s.potions.length>=3)return;s.gold-=30;s.potions.push(sh(Object.keys(potions))[0]);render()}const events=[['Whispering Mirror','Trade 9 HP for Overclock','Recover 8 HP'],['Wandering Merchant','Pay 20 gold for a random potion','Receive 10 gold'],['Ancient Fountain','Restore 15 HP','Gain 25 gold'],['Echo Shrine','Trade 6 HP for a random ability','Upgrade a random unupgraded card'],
+  if(s.enemy.trait!=null)s.prizeGold+=25;s.gold+=s.prizeGold;s.lastArtifact=null;if(s.kind==='elite'||s.kind==='boss')grantArtifact();s.potions??=[];if(s.potions.length<3&&runRandom()<(s.kind==='elite'?.65:.35))s.potions.push(sh(Object.keys(potions))[0]);if(s.enemy.rival!=null)s.trials=(s.trials||0)+1;s.reward=s.enemy.rival!=null?taleIDs(s.hero):rewardCards();s.screen='reward';render()}function reward(k){if(s.screen!=='reward'||(k&&!s.reward.includes(k)))return;if(k){s.deck.push(k);discover('cards',k);if(expansionCards[k])announceDiscovery(expansionCards[k].tier.toUpperCase()+' CARD ACQUIRED: '+C[k][0],expansionCards[k].tier==='mythical'?'celestial':'gold')}advance()}function heal(){s.hp=Math.min(s.max,s.hp+Math.floor(s.max*.3));advance()}function upgrade(i){if(s.screen!=='rest'||!Number.isInteger(i)||!s.deck[i]||up(s.deck[i]))return;s.deck[i]+='+';advance()}function removeCard(i){if(s.screen!=='shop'||!Number.isInteger(i)||i<0||i>=s.deck.length||s.gold<REMOVAL_COST||s.deck.length<=8||s.removed)return;s.gold-=REMOVAL_COST;s.deck.splice(i,1);s.removed=true;render()}function buy(k){if(s.screen!=='shop'||s.gold<45||typeof k!=='string'||!card(k))return;s.shopStock??=['pierce','ward','storm','curse','mend'];if(!s.shopStock.includes(k))return;s.gold-=45;s.deck.push(k);discover('cards',k);render()}function buyPotion(){if(s.screen!=='shop')return;s.potions??=[];if(s.gold<30||s.potions.length>=3)return;s.gold-=30;s.potions.push(sh(Object.keys(potions))[0]);render()}const events=[['Whispering Mirror','Trade 9 HP for Overclock','Recover 8 HP'],['Wandering Merchant','Pay 20 gold for a random potion','Receive 10 gold'],['Ancient Fountain','Restore 15 HP','Gain 25 gold'],['Echo Shrine','Trade 6 HP for a random ability','Upgrade a random unupgraded card'],
 ['The Hollow Bell','Pay 5 HP for 40 gold','Gain 2 maximum HP and heal 2'],
 ['Smuggler’s Crossing','Spend 30 gold for a fire potion','Collect 16 gold']];function resolveMystery(i){if(s.screen!=='event'||![0,1].includes(i))return;let e=s.eventId||0;if(e===0){if(i===0){if(s.hp<=9)return;s.hp-=9;s.deck.push('spark')}else s.hp=Math.min(s.max,s.hp+8)}if(e===1){if(i===0){if(s.gold<20||(s.potions||[]).length>=3)return;s.gold-=20;(s.potions??=[]).push(sh(Object.keys(potions))[0])}else s.gold+=10}if(e===2){if(i===0)s.hp=Math.min(s.max,s.hp+15);else s.gold+=25}if(e===3){if(i===0){if(s.hp<=6)return;s.hp-=6;s.deck.push(sh(pool())[0])}else{let j=sh(s.deck.map((k,j)=>up(k)?-1:j).filter(j=>j>=0))[0];if(j!==undefined)s.deck[j]+='+'}}if(e===4){
   if(i===0){if(s.hp<=5)return;s.hp-=5;s.gold+=40}
@@ -800,13 +801,13 @@ function encounter(){
   if(place==='shop'){
     const stock=s.shopStock||['pierce','ward','storm','curse','mend'];
     const full=(s.potions||[]).length>=3;
-    const reason=s.removed?'Already removed a card':s.deck.length<=8?'Keep at least 8 cards':s.gold<60?'Requires 60 gold':'';
+    const reason=s.removed?'Already removed a card':s.deck.length<=8?'Keep at least 8 cards':s.gold<REMOVAL_COST?`Requires ${REMOVAL_COST} gold`:'';
     content=`<div class="counter"><b>◈ ${s.gold} gold</b>
       ${btn(full?'Potions full':'Random potion · 30 gold','buyPotion()','',s.gold<30||full)}
       ${btn('Leave shop','advance()')}</div>
       <h3>Cards for sale · 45 gold each</h3>
       <div class="hand">${stock.map(k=>showCard(k,`buy('${k}')`,s.gold<45)).join('')}</div>
-      <details class="service"><summary>Remove a card · 60 gold${reason?' — '+reason:''}</summary>
+      <details class="service"><summary>Remove a card · ${REMOVAL_COST} gold${reason?' — '+reason:''}</summary>
       <div class="hand">${s.deck.map((k,i)=>showCard(k,`removeCard(${i})`,!!reason)).join('')}</div></details>`;
   }else if(place==='rest'){
     const amount=Math.min(s.max-s.hp,Math.floor(s.max*.3));
