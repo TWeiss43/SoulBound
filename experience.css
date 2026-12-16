@@ -136,3 +136,65 @@ dialog.story-page{width:min(91vw,530px);padding:20px;text-align:left;background:
 .award.earned small{color:#9ef2bb}
 .award.earned progress{accent-color:#82d1a1}
 .award-notice{position:fixed;z-index:5000;pointer-events:none;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;border:1px solid #b79753;background:#15101df5;color:#ffe1a0;padding:9px 16px;border-radius:12px;box-shadow:0 4px 16px #0009;font-weight:bold;text-align:center}
+
+/* Title screen */
+body:has(.night-title){background:#060710;color:#e6e1da;min-height:100dvh;isolation:isolate}
+body:has(.night-title)::before{content:"";position:absolute;inset:0 0 auto;height:clamp(330px,32vw,610px);z-index:-1;background:linear-gradient(180deg,#06071280,#0b0b1faf 50%,#060710 99%),url(realms.png) center 50% / max(110vw,1110px) auto no-repeat}
+#app:has(.night-title){max-width:900px;text-align:center;padding-top:max(32px,env(safe-area-inset-top))}
+.night-title h1{font:500 clamp(35px,9.6vw,80px)/1 Georgia,serif;color:#ffe1a6;letter-spacing:.07em;text-transform:uppercase;text-shadow:0 3px 9px #000,0 0 28px #a67c5666;margin:0}
+.night-title small{display:block;font:600 clamp(11px,2vw,15px) system-ui;letter-spacing:.41em;color:#e4daef;margin:10px 0 23px}
+.night-title nav{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.night-title button,#app:has(.night-title) .daily button,.hero-slot .hero-profile button,.continue-run{background:linear-gradient(#211e30,#100f1b);border:1px solid #70607a;color:#f3e7d8;border-radius:6px;font-size:14px;padding:10px 16px;min-height:44px}
+#app .continue-run,.hero-slot .hero-profile .hero-confirm{background:linear-gradient(#583929,#2b1919);color:#ffe3ad;border-color:#bf9256;font-weight:bold;margin:14px auto 0}
+.select-title{display:flex;align-items:center;gap:18px;color:#efdbb3;font:normal 20px Georgia,serif;letter-spacing:.06em;margin:25px 0 14px}
+.select-title::before,.select-title::after{content:"";height:1px;background:linear-gradient(90deg,transparent,#997545);flex:1}
+.select-title::after{transform:rotate(180deg)}
+.night-roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.hero-slot .choice{display:flex;gap:14px;align-items:center;background:#10111c;background:radial-gradient(ellipse 46% 145% at 5% 80%,color-mix(in srgb,var(--ink) 21%,#0b0a14),transparent),linear-gradient(105deg,#171726f7,#0e0e18);margin:0;padding:5px 16px 5px 5px;color:#c7c3d4;font-size:13px;border:1px solid #3a374a;border-left:2px solid var(--ink);border-radius:7px;box-shadow:0 6px 15px #0005}
+.hero-slot .select-art{width:78px;height:82px;margin:0;filter:drop-shadow(0 4px 5px #050512)}
+.hero-slot b{color:var(--ink)}
+.hero-slot .choice b{font:600 21px Georgia,serif;display:block;margin-bottom:5px}
+.hero-slot .choice small{margin-left:auto;color:#eee0cb;font:600 12px system-ui;white-space:nowrap}
+.hero-slot .hero-profile{background:#11111d;border-color:#59506a;padding:16px;font-size:14px}
+.hero-slot .hero-profile select{background:#201d2b;color:#fff;border:1px solid #655777;padding:8px;max-width:100%}
+#app:has(.night-title) .daily{background:linear-gradient(115deg,#161224,#0f111c);border:1px solid #40374e;font-size:14px;max-width:none;margin:18px 0 8px}
+#app:has(.night-title) button:is(:hover,:focus-visible),.hero-slot:has(.hero-profile) .choice{border-color:var(--ink,#f6cb8e);box-shadow:0 0 18px #9785ce2e}
+.edition{font-size:11px;letter-spacing:.13em;color:#9992ac}
+@media(max-width:730px){
+ .night-roster{grid-template-columns:1fr;gap:7px}
+ .night-title nav{display:grid;grid-template-columns:1fr 1fr}
+ .night-title button{font-size:13px;padding:7px 4px}
+ .hero-slot .select-art{width:62px;height:66px}
+ .hero-slot .choice{gap:9px;padding-right:10px}
+ .hero-slot .choice b{font-size:18px}
+ .select-title{margin:18px 0 12px;font-size:18px}
+ .night-title h1{font-size:min(10.6vw,60px)}
+}
+@media(max-width:355px){.hero-slot .choice{gap:6px;font-size:12px}.hero-slot .select-art{width:48px}}
+/* Story lighting and typography */
+.passage,.place .offers>p:first-child:not(.boss-win),.tale>p:first-of-type,.boss-memory p{font:17px/1.48 Georgia,serif;color:#f5e9d8;max-width:60ch;margin:12px auto}
+.story-page .chapter{position:relative;isolation:isolate;overflow:hidden}
+.story-page .chapter img{position:relative;z-index:1}
+.story-lit{--glow:#f3cc84}
+.story-lit:is(.tale,.boss-memory),dialog.story-lit{border-color:var(--glow)}
+.story-lit .chapter:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,var(--glow),transparent 64%);opacity:.45}
+.story-lit .chapter:after{content:"";position:absolute;width:1.2em;height:1.2em;left:50%;top:50%;transform:translate(-50%,-50%) scale(5);border:1px solid var(--glow);border-radius:50%;opacity:.18;box-shadow:0 0 10px var(--glow)}
+@media(prefers-reduced-motion:no-preference){
+ .story-lit .chapter:after{animation:story-wave 1.5s ease-out}
+ .story-lit .chapter img{animation:story-entrance 1.55s ease-out}
+ .story-lit:is(.boss-memory,.tale),.story-lit .legend,.story-lit .passage,.story-lit .offers>p:first-child{animation:story-light 1.25s ease-out}
+ .story-lit .chapter:before{animation:story-light 1.5s ease-out}
+}
+@keyframes story-wave{from{opacity:.9;transform:translate(-50%,-50%) scale(.6)}}
+@keyframes story-entrance{from{transform:translateY(7%) scale(.89);filter:brightness(.5) drop-shadow(0 0 15px var(--glow))}45%{filter:brightness(1.25) drop-shadow(0 0 12px var(--glow))}}
+@keyframes story-light{0%{text-shadow:0 0 18px var(--glow);filter:brightness(1.6)}}
+@media(prefers-reduced-motion:no-preference){
+ .story-lit .chapter .story-dust{position:absolute;inset:0;z-index:2;pointer-events:none}
+ .story-dust i{position:absolute;left:var(--x);top:100%;background:var(--glow);border-radius:50%;box-shadow:0 0 7px var(--glow);width:3px;height:3px;opacity:0;animation:drift-story 1.7s ease-out var(--wait)}
+ .story-dust[data-shape="1"] i{width:1px;height:36%;border-radius:0;transform-origin:bottom}
+ .story-dust[data-shape="2"] i{height:7px;border-radius:100% 0}
+ .story-dust[data-shape="3"] i{height:8px;border-radius:0;clip-path:polygon(0 0,100% 28%,50% 100%)}
+ .story-dust[data-shape="4"] i{width:6px;height:9px;border-radius:70% 20%}
+ .story-dust[data-shape="5"] i{height:2px;width:10px}
+}
+@keyframes drift-story{0%{opacity:0}25%{opacity:.9}to{translate:var(--drift) -210px;rotate:var(--spin);opacity:0}}

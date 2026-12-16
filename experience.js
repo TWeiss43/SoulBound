@@ -186,7 +186,7 @@ function enrich(){
   }
 }
 const renderGame=render;
-render=()=>{renderGame();enrich();announceAchievements()};
+render=()=>{renderGame();enrich();encounterCue();announceAchievements()};
 document.addEventListener('DOMContentLoaded',()=>{
   const speed=document.getElementById('battle-speed'),guide=document.getElementById('guidance');
   speed.value=String(battleSpeed());
@@ -208,4 +208,49 @@ function announceAchievements(){
   document.querySelector('.award-notice')?.remove();
   document.body.append(notice);
   setTimeout(()=>notice.remove(),3400);
+}
+
+// Story cues are presentation only. Keep them separate from the campaign RNG.
+function bossNumber(id=bossIndex()){return trialBosses.flat().indexOf(id)}
+const storyColors=['#ac90ff','#ed667f','#efba66','#74d7ff','#80e1ac','#8a9cff','#b292fc','#5acbcc','#e05a65'];
+const bossColors=['#7ad58c','#badd9a','#d78afa','#ffd881','#64b4f0','#ff8144','#b292fc','#5acbcc','#e05a65'];
+function playStory(el,kind,id,variation=0){
+  const boss=kind==='boss'||kind==='release';
+  el.style.setProperty('--glow',(boss?bossColors:storyColors)[id]);
+  el.classList.add('story-lit');
+  const chapter=el.querySelector('.chapter');
+  if(chapter&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const dust=document.createElement('div');
+    dust.className='story-dust';
+    dust.dataset.shape=id%6;
+    dust.setAttribute('aria-hidden','true');
+    for(let n=0;n<18;n++){
+      const particle=document.createElement('i');
+      const drift=(n*19+variation*23)%81-40;
+      particle.style.cssText=`--x:${(n*41+id*7)%100}%;--wait:${(n*17+variation*5)%43/40}s;--drift:${drift}px;--spin:${id%6===1?drift/4:drift*5}deg`;
+      dust.append(particle);
+    }
+    chapter.append(dust);
+  }
+  document.dispatchEvent(new CustomEvent('story-cue',{detail:{kind,id,variation}}));
+}
+document.addEventListener('toggle',e=>{
+  const el=e.target;
+  if(!el.open)return;
+  if(el.matches('.boss-memory'))playStory(el,'boss',bossNumber(+el.dataset.boss));
+  if(el.matches('.tale[data-scene]'))playStory(el,'duel',s.hero,rivalIndex());
+},true);
+let lastStory;
+function encounterCue(){
+  const el=$.querySelector('.place');
+  if(!el){lastStory=null;return}
+  const token=[s.journey?.id,s.act,s.floor,s.screen].join('/');
+  if(token===lastStory)return;
+  lastStory=token;
+  const name=el.dataset.place;
+  if(name==='reward'){
+    if(s.kind==='boss')playStory(el,'release',bossNumber());
+    else if(s.enemy?.rival!=null)playStory(el,'return',s.hero,s.enemy.rival);
+  }else if(s.screen==='event')playStory(el,'mystery',s.eventId||0);
+  else if(['victory','dead','convergence','evolve'].includes(name))playStory(el,name,s.hero);
 }

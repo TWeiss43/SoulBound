@@ -1,8 +1,14 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.24](https://tweiss43.github.io/SoulBound/) · [Latest balance report](SOVEREIGNS_BALANCE.md)
+[Play version 1.25](https://tweiss43.github.io/SoulBound/?v=1.25) · [Latest balance report](SOVEREIGNS_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.25
+
+The darker title screen puts saved runs above the hero portraits. Select Enable audio for story cues. The effects slider controls their volume. The game respects the device’s reduced motion preference.
+
+Each hero has three opening variants with a shared objective and ending. Trial bosses have their own victory scenes, and optional duels resolve without changing the main story. Revisit the prologue and boss preview from the map or replay discovered boss stories in the Codex. This release keeps the 1.24 combat rules and save format.
 
 ## Version 1.24
 
