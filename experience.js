@@ -91,7 +91,7 @@ function quickGuide(){
   const hints=[
     s.turn?'Block resets every turn. Spend your energy, then end your turn.':s.energy<3?'The damage forecast updates as you play. End your turn to refill energy.':'Tap a card to play it. Red numbers show damage after armor. Blue shows block.',
     'Read the enemy intent. Use block against attacks and attack when they guard.',
-    'Cards charge your Echo. Tap Echo to see its power or unleash it at 10/10.'
+    'Cards charge your Echo. Tap Echo to see its power or unleash it at '+ECHO_COST+'/'+ECHO_COST+'.'
   ];
   tip.innerHTML='<b>'+j.fights+'/3</b><span>'+hints[j.fights-1]+'</span><button>Skip guide</button>';
   tip.querySelector('button').onclick=()=>{
@@ -124,7 +124,7 @@ function battleView(){
     if(tags.length)button.querySelector('.type').insertAdjacentHTML('afterend','<span class="projection">'+tags.join(' ')+'</span>');
     if(view.lethal&&!button.disabled)button.classList.add('finisher');
   });
-  if(s.charge===10){
+  if(s.charge===ECHO_COST){
     const charge=$.querySelector('.echo-button');
     charge.classList.add('primed');charge.textContent='Echo ready';
   }

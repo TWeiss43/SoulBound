@@ -8,9 +8,9 @@ assert.equal(new Set(chronicles.flatMap(c=>c[0])).size,18);
 for(let h=0;h<6;h++){
  start(h);const page=s.passage;
  resume();assert.equal(s.passage,page);
- beginBattle('fight');s.charge=9;
+ beginBattle('fight');s.charge=8;
  const before=JSON.stringify(s);ultimate();assert.equal(JSON.stringify(s),before);
- s.charge=10;ultimate();assert.equal(s.charge,0);
+ s.charge=9;ultimate();assert.equal(s.charge,0);
  for(let act=1;act<4;act++){
   s.act=act;s.screen='event';s.eventId=(h+act)%6;
   takeTrial();
@@ -48,4 +48,4 @@ assert.deepEqual(daily(),daily());
 assert.equal(localStorage.getItem('soulbound04'),regular);
 resume();assert.equal(s.hero,2);
 `)({getElementById:()=>({}),querySelector:()=>null},{getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v},assert);
-console.log('18 openings, 10-charge casts, story fights, elite traits, Endless, daily seeds and saves passed.');
+console.log('18 openings, 9-charge casts, story fights, elite traits, Endless, daily seeds and saves passed.');

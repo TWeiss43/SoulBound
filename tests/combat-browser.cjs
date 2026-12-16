@@ -14,7 +14,7 @@ const assert=require('node:assert/strict');
       window.prepare=(hero,key)=>{
         start(hero);beginBattle('fight');
         s.enemy.hp=500;s.enemy.max=500;s.enemy.pattern=[['attack',12]];s.enemy.next=0;
-        s.energy=4;s.hand=[key,'jab'];s.charge=10;window.hits=0;render();
+        s.energy=4;s.hand=[key,'jab'];s.charge=9;window.hits=0;render();
       };
     });
     const settled=()=>page.waitForFunction(()=>!document.querySelector('canvas.action'));
@@ -49,7 +49,7 @@ const assert=require('node:assert/strict');
     for(let i=0;i<=15;i++){
       await page.evaluate(i=>{
         prepare(i%6,'jab');
-        if(i===15)s.enemy.pair=[4,9];
+        if(i===15){s.enemy.pair=[4,9];s.enemy.name=wilds[0][0]}
         else s.enemy.name=E[i][0];
         render();
       },i);

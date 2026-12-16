@@ -100,7 +100,7 @@ let busy=false;
 function animate(kind,args){
   if(busy || s.screen!=='battle')return;
   const enemy=kind==='end',ult=kind==='ultimate',id=kind==='play'?s.hand[args[0]]:null;
-  if(kind==='play'&&(!id||card(id)[1]>s.energy)||ult&&s.charge<10)return;
+  if(kind==='play'&&(!id||card(id)[1]>s.energy)||ult&&s.charge<ECHO_COST)return;
   const arena=document.querySelector('.arena');
   const speed=battleSpeed();
   const key=id?.replace('+',''),extra=expansionCards[key],score=resonance.scores.get(key);
@@ -129,9 +129,9 @@ function animate(kind,args){
     return actions[kind](...args);
   }
   const foeType=enemy&&!s.enemy.pair?E.find(e=>e[0]===s.enemy.name)?.[3]:'';
-  const ranged=['windmage','void_mage','ranger','sky_drake','boss_celestial_dragon'].includes(foeType);
-  const leap=['griffin','wolf','astral_stalker','boss_radiant_champion'].includes(foeType);
-  const magic={ranger:'arrow',windmage:'storm',void_mage:'gravity',sky_drake:'mirror',boss_celestial_dragon:'storm',
+  const ranged=['stump','falcon','lantern','salamander','windmage','void_mage','ranger','sky_drake','boss_celestial_dragon'].includes(foeType);
+  const leap=['mantis','lion','panther','griffin','wolf','astral_stalker','boss_radiant_champion'].includes(foeType);
+  const magic={boar:'iron',mantis:'bloom',stump:'bloom',lion:'time',falcon:'storm',brass:'iron',panther:'gravity',lantern:'mirror',salamander:'iron',ranger:'arrow',windmage:'storm',void_mage:'gravity',sky_drake:'mirror',boss_celestial_dragon:'storm',
     boss_grove_guardian:'bloom',boss_radiant_champion:'time',wolf:'mirror',astral_stalker:'gravity',
     crystal_golem:'mirror',stone_golem:'storm',shieldbreaker:'iron',griffin:'time',knight:'storm'};
   const spell=ranged||(!enemy&&s.hero>=3&&attack)||ult||!!extra||['collapse','prism','storm','gravity','drain','thread','sew','curse','reflect','freeze','delay','harvest'].includes(key);

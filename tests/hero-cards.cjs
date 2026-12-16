@@ -38,14 +38,14 @@ for(let h=0;h<6;h++){
     beginBattle('elite',[0,1]);
     s.enemy.hp=1000;
     const id=k+plus;
-    s.hand=[id];s.energy=5;s.charge=0;
+    s.draw=s.deck.slice();s.hand=[id];s.energy=5;s.charge=0;
     const markup=showCard(id,'');
     assert(exists(markup.match(/src="([^"]+)"/)[1]),id);
     assert(!markup.includes('undefined'));
     const hp=s.enemy.hp,block=s.block;
     play(0);
     assert.equal(s.screen,'battle');
-    assert(s.charge>0&&s.charge<=10);
+    assert(s.charge>0&&s.charge<=9);
     assert(s.hp<=s.max);
     assert([s.str,s.energy,s.block,s.hp,s.weak,s.enemy.bleed,s.enemy.hp].every(Number.isFinite),id);
     if(signatureCards[k]){

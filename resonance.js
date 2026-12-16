@@ -16,7 +16,7 @@ const resonance=(()=>{
   }
   function opponent(e,move){
     const family=e.rival!=null?[0,5,1,3][e.rival]:move==='bleed'?1:Math.max(0,E.findIndex(row=>row[0]===e.name))%6;
-    const index=204+(e.rival!=null?15+e.rival:Math.max(0,E.findIndex(row=>row[0]===e.name)));
+    const index=204+(e.rival!=null?E.length+e.rival:Math.max(0,E.findIndex(row=>row[0]===e.name)));
     return {index,family,voice:.72+(index%11)*.05,count:3+index%5,tier:s.kind==='boss'?3:s.kind==='elite'?2:1,form:move==='guard'?'ward':move==='buff'?'focus':'strike'};
   }
   const arc=Math.PI*2;

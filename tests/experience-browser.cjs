@@ -11,7 +11,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
     document.querySelector('.arrival').click();
     const guide=document.querySelector('.battle-guide b').textContent;
     document.querySelector('.battle-guide button').click();
-    s.charge=10;render();ultimate();
+    s.charge=9;render();ultimate();
     document.querySelector('.skip-echo').click();
     const deck=s.deck.join();
     showDeck();

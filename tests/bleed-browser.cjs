@@ -16,7 +16,7 @@ const assert=require('node:assert/strict');
     const setup=()=>{
       start(1);beginBattle('fight');
       s.enemy.name='Test foe';s.enemy.pattern=[['bleed',5]];s.enemy.next=0;
-      s.hand=['thread'];s.charge=10;render();
+      s.hand=['thread'];s.charge=9;render();
     };
     const drops=new Set();
     const proto=CanvasRenderingContext2D.prototype,curve=proto.bezierCurveTo;

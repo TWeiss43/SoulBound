@@ -1,8 +1,24 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.22](https://tweiss43.github.io/SoulBound/) · [Latest balance report](TRIAL_BALANCE.md)
+[Play version 1.23](https://tweiss43.github.io/SoulBound/) · [Latest balance report](ECHO_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.23
+
+Echo now takes nine charges. Both original and alternate ultimates use the same threshold. A stored ten-charge meter resumes at nine and is immediately ready.
+
+There are six regular enemies per Trial. The Grove adds Briar Boar, Jade Mantis and Hollow Stump. Trial II adds Sunmane Lion, Gale Seer and Brass Warden. Trial III adds Dusk Prowler, Abyss Lantern and Ember Salamander.
+
+The 36 artifacts include nine three-piece sets. Each piece keeps its individual effect. The third piece activates both set bonuses at the start of every fight.
+
+|New set|Pieces|Two pieces|Three pieces also grant|
+|---|---|---|---|
+|Phoenix Pyre|Cinder Ring, Ashen Mantle, Phoenix Feather|2 enemy bleed|1 regeneration|
+|Moonlit Tide|Tide Pearl, Mist Compass, Foamglass|4 block|1 energy and 1 card|
+|Dawn Chorus|Chime of Dawn, Bronze Bell, Silent Reed|2 Echo charges|1 strength and 3 block|
+
+Three independent artifacts round out the collection. Wayfarer’s Cup heals 5 HP below half health. Giant’s Key adds one opening energy against elites and bosses. Fox Brooch gives one strength when you start combat with at least 50 gold.
 
 ## Version 1.22
 

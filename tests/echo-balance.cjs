@@ -18,7 +18,7 @@ for(let hero=0;hero<6;hero++){
       s.enemy.hp=500;
       assert.equal(s.charge,path===1?(bonus.charge||0):0);
       const opening=[s.block,s.str,s.energy,s.regen,s.enemy.bleed];
-      s.charge=10;
+      s.charge=9;
       ultimate();
       return {opening,block:s.block-opening[0],damage:500-s.enemy.hp};
     }
