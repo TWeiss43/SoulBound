@@ -119,3 +119,20 @@ dialog.story-page{width:min(91vw,530px);padding:20px;text-align:left;background:
 .info-dialog .relic-entry{border-left:3px solid #5c546e;padding:5px 10px;color:#b3acc4;font-size:14px;margin:7px 0}
 .info-dialog .relic-entry.owned{border-color:#efbd61;background:#efbd6112;color:#fff3d5}
 .info-dialog .relic-entry.owned b{color:#ffda85}
+.codex-nav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.codex-nav button{font-size:14px;padding:8px 10px}
+.boss-memory{border:1px solid #806947;border-radius:10px;background:#151222;padding:6px 12px;margin:6px 0}
+.boss-memory summary{cursor:pointer;color:#ffdb93;font-weight:bold;text-align:left}
+.boss-memory img{object-fit:contain;vertical-align:middle;margin-right:10px}
+.boss-memory p{line-height:1.5}
+.award-tier{margin:8px 0;text-align:left;border-radius:10px;background:#131427;border:1px solid #52415c}
+.award-tier summary{cursor:pointer;padding:13px;font-weight:bold;color:#f3ce82}
+.award-tier:nth-of-type(1) summary{color:#91e7c3}
+.award-tier:nth-of-type(3) summary{color:#ff997c}
+.award{padding:12px;border-top:1px solid #49405b;display:grid;grid-template-columns:1fr auto;gap:6px}
+.award span,.award progress{grid-column:1/-1}
+.award progress{width:100%;height:6px;accent-color:#d69551}
+.award.earned{background:#24504b55}
+.award.earned small{color:#9ef2bb}
+.award.earned progress{accent-color:#82d1a1}
+.award-notice{position:fixed;z-index:5000;pointer-events:none;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;border:1px solid #b79753;background:#15101df5;color:#ffe1a0;padding:9px 16px;border-radius:12px;box-shadow:0 4px 16px #0009;font-weight:bold;text-align:center}

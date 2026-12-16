@@ -38,10 +38,20 @@ const assert=require('node:assert/strict');
   for(const [i,key] of ['grove','radiant','dragon'].entries()){
    await page.evaluate(i=>{start(0);s.act=i+1;beginBattle('fight')},i);
    await wait('fight'+(i+1));
-   await page.evaluate(()=>beginBattle('boss'));
+   await page.evaluate(()=>{s.bossRoll=0;beginBattle('boss')});
    await wait(key);
    await page.evaluate(()=>{s.enemy.phase=2;render()});
    await wait(key+'2');
+  }
+  for(const [i,key] of ['hart','moth','scarab','pyre','depths','regent'].entries()){
+    await page.evaluate(i=>{
+      s.act=1+Math.floor(i/2);
+      s.bossRoll=(1+i%2)*3**(s.act-1);
+      beginBattle('boss');
+    },i);
+    await wait(key);
+    await page.evaluate(()=>{s.enemy.phase=2;render()});
+    await wait(key+'2');
   }
   await page.evaluate(()=>beginBattle('elite'));
   await wait('elite');
@@ -54,11 +64,11 @@ const assert=require('node:assert/strict');
   await page.evaluate(()=>{render();render()});
   await page.waitForTimeout(200);
   const tracks=await page.evaluate(()=>played);
-  assert.equal(tracks.length,26);
+  assert.equal(tracks.length,38);
   assert(tracks.every(t=>t.duration>19&&t.rms>.05&&t.rms<.25));
   await page.evaluate(()=>document.querySelector('#sb-audio').click());
   await page.waitForFunction(()=>document.querySelector('#sb-audio').textContent==='Enable audio');
   assert.deepEqual(errors,[]);
-  console.log('Passed 26 looping cues, decoded levels, phase changes, rerenders and mute.');
+  console.log('Passed 38 looping cues, decoded levels, phase changes, rerenders and mute.');
  }finally{await browser.close()}
 })()

@@ -7,7 +7,9 @@ const soundtrack = (() => {
     evolve:'Two Horizons', dead:'Last Ember', victory:'Daybreak',
     convergence:'The Rift Opens', duo:'Bound in Battle',
     fight1:'Briar Run', fight2:'Above the Clouds', fight3:'Starfall',
-    elite:'Iron Pursuit', grove:'Roots of Wrath', radiant:'Crown of Dawn',
+    elite:'Iron Pursuit', hart:'A Forest Kneels',moth:'Wings of Sleep',scarab:'The Sapphire Vault',
+    pyre:'Flight of Embers',depths:'Blackwater Hymn',regent:'The Empty Throne',
+    grove:'Roots of Wrath', radiant:'Crown of Dawn',
     dragon:'Devourer of Stars',rook:'The Gilded Flock',current:'Beneath the Pale Tide'
   };
   function cue(state) {
@@ -16,7 +18,7 @@ const soundtrack = (() => {
     if(state.enemy.rival===0)return 'rook';
     if(state.enemy.rival===1)return 'current';
     if(state.enemy.pair)return 'duo';
-    if(state.kind==='boss')return ['grove','radiant','dragon'][state.act-1]+(state.enemy.phase===2?'2':'');
+    if(state.kind==='boss')return (state.enemy.theme||['grove','radiant','dragon'][state.act-1])+(state.enemy.phase===2?'2':'');
     return state.kind==='elite'?'elite':'fight'+state.act;
   }
   const volume=document.getElementById('sb-music');

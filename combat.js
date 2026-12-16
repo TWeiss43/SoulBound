@@ -129,9 +129,10 @@ function animate(kind,args){
     return actions[kind](...args);
   }
   const foeType=enemy&&!s.enemy.pair?E.find(e=>e[0]===s.enemy.name)?.[3]:'';
-  const ranged=['stump','falcon','lantern','salamander','windmage','void_mage','ranger','sky_drake','boss_celestial_dragon'].includes(foeType);
-  const leap=['mantis','lion','panther','griffin','wolf','astral_stalker','boss_radiant_champion'].includes(foeType);
-  const magic={boar:'iron',mantis:'bloom',stump:'bloom',lion:'time',falcon:'storm',brass:'iron',panther:'gravity',lantern:'mirror',salamander:'iron',ranger:'arrow',windmage:'storm',void_mage:'gravity',sky_drake:'mirror',boss_celestial_dragon:'storm',
+  const ranged=['boss_regent','boss_moth','boss_depths','stump','falcon','lantern','salamander','windmage','void_mage','ranger','sky_drake','boss_celestial_dragon'].includes(foeType);
+  const leap=['boss_hart','boss_pyre','mantis','lion','panther','griffin','wolf','astral_stalker','boss_radiant_champion'].includes(foeType);
+  const magic={boss_hart:'bloom',boss_moth:'mirror',boss_scarab:'iron',
+    boss_pyre:'time',boss_depths:'storm',boss_regent:'gravity',boar:'iron',mantis:'bloom',stump:'bloom',lion:'time',falcon:'storm',brass:'iron',panther:'gravity',lantern:'mirror',salamander:'iron',ranger:'arrow',windmage:'storm',void_mage:'gravity',sky_drake:'mirror',boss_celestial_dragon:'storm',
     boss_grove_guardian:'bloom',boss_radiant_champion:'time',wolf:'mirror',astral_stalker:'gravity',
     crystal_golem:'mirror',stone_golem:'storm',shieldbreaker:'iron',griffin:'time',knight:'storm'};
   const spell=ranged||(!enemy&&s.hero>=3&&attack)||ult||!!extra||['collapse','prism','storm','gravity','drain','thread','sew','curse','reflect','freeze','delay','harvest'].includes(key);

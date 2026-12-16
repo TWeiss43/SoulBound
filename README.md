@@ -1,8 +1,22 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.23](https://tweiss43.github.io/SoulBound/) · [Latest balance report](ECHO_BALANCE.md)
+[Play version 1.24](https://tweiss43.github.io/SoulBound/) · [Latest balance report](SOVEREIGNS_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.24
+
+Each new run rolls one final boss per Trial. Read Boss story on the map to preview the encounter. Saved runs keep their lineup, including campaigns started before this release. Each new boss has its own portrait, two-phase battle, story and original music for both phases.
+
+|Trial|Original boss|New bosses|
+|---|---|---|
+|I|Grove Guardian|Ivory Hart, Vesper Queen|
+|II|Radiant Champion|Sapphire Scarab, Cinderwing|
+|III|Celestial Dragon|Tide Leviathan, Hollow Regent|
+
+Choose Achievements on the title screen or open the Codex through the in-game help menu. Easy, Medium and Hard each have ten goals. All are available on Standard from a fresh profile. Best results persist across attempts. Progress is local to this browser and device. Existing Codex discoveries, mastery and retained run history count where recorded. Prior unrecorded actions such as peak block cannot be reconstructed.
+
+The Codex includes all 36 artifacts, nine sets, regular enemies and a boss gallery with stories unlocked on encounter. Echo still costs nine charges.
 
 ## Version 1.23
 

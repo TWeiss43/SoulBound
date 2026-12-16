@@ -186,7 +186,7 @@ function enrich(){
   }
 }
 const renderGame=render;
-render=()=>{renderGame();enrich()};
+render=()=>{renderGame();enrich();announceAchievements()};
 document.addEventListener('DOMContentLoaded',()=>{
   const speed=document.getElementById('battle-speed'),guide=document.getElementById('guidance');
   speed.value=String(battleSpeed());
@@ -195,3 +195,17 @@ document.addEventListener('DOMContentLoaded',()=>{
   guide.onchange=()=>{remember('guide',guide.checked);if(!guide.checked)$.querySelector('.battle-guide')?.remove();else if(s.screen==='battle'&&!$.querySelector('.battle-guide'))quickGuide()};
   enrich();
 });
+
+// Import completed journeys once. New records are checked after each rendered action.
+achievementProgress(recentRuns());
+function announceAchievements(){
+  const {fresh}=achievementProgress();
+  if(!fresh.length)return;
+  const notice=document.createElement('aside');
+  notice.className='award-notice';
+  notice.setAttribute('role','status');
+  notice.textContent='Achievement earned · '+fresh.join(' · ');
+  document.querySelector('.award-notice')?.remove();
+  document.body.append(notice);
+  setTimeout(()=>notice.remove(),3400);
+}
