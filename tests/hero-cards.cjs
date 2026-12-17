@@ -53,8 +53,8 @@ for(let h=0;h<6;h++){
       assert.equal(s.energy,5-card(k)[1]+(effect.energy||0));
       assert.equal(s.exhaust.includes(id),!!effect.exhaust);
       assert.equal(s.hand.length,effect.draw||0);
-      assert.equal(s.block-block,card(k)[4]+(plus&&card(k)[4]?3:0));
-      if(card(k)[3])assert(hp-s.enemy.hp>=hits*(card(k)[3]+s.str+(plus?(hits>1?1:3):0)),id);
+      assert.equal(s.block-block,card(k)[4]+(plus&&card(k)[4]?5:0));
+      if(card(k)[3])assert(hp-s.enemy.hp>=hits*(card(k)[3]+s.str+(plus?(hits>1?2:5):0)),id);
     }
   }
 }

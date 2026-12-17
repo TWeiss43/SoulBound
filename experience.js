@@ -82,7 +82,10 @@ function incoming(){
     if(move==='guard'&&s.act===1)action+=' and heals up to 4 HP';
     if(move==='buff'&&s.act===2)action+=' and 6 block';
   }
-  return action+(bleed?' + '+bleed+' bleed':'')+(total>=s.hp?' · Lethal':total?' · '+Math.min(s.max,s.hp-total+Math.min(s.regen,regenCaps[s.act-1]))+' HP after turn':'');
+  const heal=regenerationHeal(s.hp-total);
+  return action+(bleed?' + '+bleed+' bleed':'')+(total>=s.hp?' · Lethal':
+    (s.regen?' · Regen +'+heal+' HP':'')+(total||heal?' · '+(s.hp-total+heal)+' HP after turn':''));
+
 }
 function quickGuide(){
   const j=s.journey;
@@ -117,9 +120,16 @@ function battleView(){
     if(view.armor>0)tags.push('<b>−'+view.armor+' armor</b>');
     if(view.guard)tags.push('<b>+'+view.guard+' block</b>');
     if(view.heal)tags.push('<b class="gain">+'+view.heal+' HP</b>');
+    if(view.regen)tags.push('<b class="gain">+'+view.regen+' regen</b>');
+    if(view.strength)tags.push('<b>+'+view.strength+' strength</b>');
+    if(view.draw)tags.push('<b>Draw '+view.draw+'</b>');
+    if(view.energy)tags.push('<b>+'+view.energy+' energy</b>');
+    if(view.charge>1)tags.push('<b>+'+view.charge+' Echo</b>');
     if(view.bleed)tags.push('<b class="loss">+'+view.bleed+' bleed</b>');
     const [move,power]=intent();
     const reduction=Math.min(view.weak,Math.max(0,power-s.weak));
+    if(view.weak&&!['attack','bleed'].includes(move)&&['delay','gravity'].includes(s.hand[i].replace('+','')))
+      tags.push('<b>−'+view.weak+' next attack</b>');
     if(reduction&&['attack','bleed'].includes(move))tags.push('<b>−'+reduction+' atk</b>');
     if(tags.length)button.querySelector('.type').insertAdjacentHTML('afterend','<span class="projection">'+tags.join(' ')+'</span>');
     if(view.lethal&&!button.disabled)button.classList.add('finisher');

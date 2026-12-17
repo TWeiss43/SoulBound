@@ -1,8 +1,18 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.25](https://tweiss43.github.io/SoulBound/?v=1.25) · [Latest balance report](SOVEREIGNS_BALANCE.md)
+[Play version 1.26](https://tweiss43.github.io/SoulBound/?v=1.26) · [Latest balance report](SOVEREIGNS_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.26
+
+Upgraded cards display their new totals. Single hits gain 5 damage, multi-hit cards gain 2 damage per hit, and printed base block increases by 5. Utility upgrades include 3 regeneration on Living Seed, 4 cards drawn by Read the Omen and 3 energy from Overclock. Existing upgraded cards automatically use the new values.
+
+Iris heals from regeneration after a surviving enemy acts, provided she survives the attack and bleed. The healing caps are 12, 9 and 40 HP per turn in Trials I, II and III. Regeneration-based attacks use the full stack. Her Nature’s Wrath card deals base damage plus five times regeneration. The alternate ultimate of the same name deals nine times regeneration and heals up to 8 HP.
+
+Next-attack reduction lasts through non-attacking turns. Frozen Moment prevents even attacks over 99. Cards finish drawing before entering the discard pile, and enemy armor reactions follow awakened bonuses. The linked balance report predates these changes. No difficulty tuning was applied.
+
+Run `node tests/card-contracts.cjs` to compare visible text with combat outcomes, `node tests/card-timing.cjs` for interactions across turns and `node tests/forecast.cjs` to check previews.
 
 ## Version 1.25
 

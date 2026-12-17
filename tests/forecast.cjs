@@ -22,7 +22,9 @@ for(const key of Object.keys(C))for(const suffix of ['','+']){
   play(0);
   assert.deepEqual(f,{hit:500-s.enemy.hp,lethal:false,armor:3-s.enemy.block,
     guard:s.block-before.block,bleed:s.enemy.bleed-before.enemy.bleed,
-    heal:s.hp-before.hp,weak:s.weak-before.weak},id);
+    heal:s.hp-before.hp,weak:s.weak-before.weak,
+    regen:s.regen-before.regen,strength:s.str-before.str,draw:s.hand.length,
+    energy:s.energy-before.energy+card(id)[1],charge:s.charge-before.charge},id);
 }
 `)({getElementById:()=>({}),querySelector:()=>null},Object.assign(storage,{
   getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v

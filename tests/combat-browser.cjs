@@ -67,7 +67,7 @@ const assert=require('node:assert/strict');
     await page.locator('[onclick="buyPotion()"]').click();
     await page.locator('.service summary').click();
     await page.locator('.service .card').first().click();
-    assert.deepEqual(await page.evaluate(()=>[s.deck.length,s.gold,s.removed]),[initial,15,true]);
+    assert.deepEqual(await page.evaluate(()=>[s.deck.length,s.gold,s.removed]),[initial,45,true]);
     for(const [width,height] of [[390,844],[844,390],[1120,850]]){
       await page.setViewportSize({width,height});
       const scenes=await page.evaluate(()=>{

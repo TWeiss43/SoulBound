@@ -113,7 +113,7 @@ function animate(kind,args){
       return;
     }
     if(!score)return;
-    const blocked=attack&&!!prediction.armor&&(!prediction.hit||armor>=n*(card(id)[3]+s.str+up(id)));
+    const blocked=attack&&!!prediction.armor&&(!prediction.hit||n<count&&armor>=n*(card(id)[3]+s.str));
     document.dispatchEvent(new CustomEvent('card-impact',{detail:{score,n,blocked,speed}}));
   }
   if(speed)arena?.querySelector('.arrival')?.remove();
@@ -151,8 +151,7 @@ function animate(kind,args){
   const [x,y]=center(body),[tx,ty]=center(victim),size=body.offsetHeight;
   const dest=guard?x:tx,reach=attack&&!spell?Math.max(0,Math.abs(tx-x)-size*.64):size*.07;
   const blocked=enemy ? power<=s.block+s.weak :
-    attack && id && card(id)[3]>0 && key!=='quake' && !signatureCards[key]?.effect.breakGuard &&
-    (card(id)[3]+s.str+up(id)*(count>1?1:3))*count<=s.enemy.block;
+    attack && prediction && prediction.armor>0 && prediction.hit===0;
   const wind=ult?840:heavy?295:spell?235:guard?145:leap?270:215;
   const gap=count===2?166:116,final=wind+(count-1)*gap,duration=final+(heavy?400:guard?235:315)+(prediction?.lethal?135:0);
   const canvas=document.createElement('canvas'),g=canvas.getContext('2d');
