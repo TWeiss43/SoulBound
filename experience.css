@@ -198,3 +198,6 @@ body:has(.night-title)::before{content:"";position:absolute;inset:0 0 auto;heigh
  .story-dust[data-shape="5"] i{height:2px;width:10px}
 }
 @keyframes drift-story{0%{opacity:0}25%{opacity:.9}to{translate:var(--drift) -210px;rotate:var(--spin);opacity:0}}
+/* Show the whole Story Duel offer before committing to a fight. */
+#app .place .tale .hand{height:auto;flex-wrap:wrap;justify-content:center;overflow:visible}
+#app .place .tale .card{height:auto;min-height:166px;min-width:0;flex:0 1 126px}

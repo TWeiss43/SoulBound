@@ -1,8 +1,19 @@
 # Soulbound: Echoes of Fate
 
-[Play version 1.26](https://tweiss43.github.io/SoulBound/?v=1.26) · [Latest balance report](SOVEREIGNS_BALANCE.md)
+[Play version 1.27](https://tweiss43.github.io/SoulBound/?v=1.27) · [Latest balance report](SOVEREIGNS_BALANCE.md)
 
 Browser-based roguelike deckbuilding game. Six heroes, three Trials, Standard plus five character-specific Ascensions.
+
+## Version 1.27
+
+Shops offer seven distinct cards, including one hero technique. Story Duels and secret bosses preview five choices. The three exclusive story cards stay available alongside two rotating hero cards. Pick one after winning. Both sources avoid repeating rotating cards from their previous offer where possible.
+
+|Chance per visit or duel|Legendary|Mythical|
+|---|---:|---:|
+|Shop|20%|5%|
+|Story Duel or secret boss|30%|10%|
+
+Each offer includes at most one of these special cards. Mythicals unlock separately for each hero after clearing Ascensions 1, 2 and 4. Until the first unlock, or in daily runs, the mythical chance goes to legendary cards. Existing saves retain their shop stock and duel choices.
 
 ## Version 1.26
 
